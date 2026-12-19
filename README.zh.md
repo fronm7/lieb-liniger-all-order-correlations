@@ -1,6 +1,6 @@
 # 排斥型 Lieb–Liniger 气体的任意阶局域关联：Fredholm 生成函数与大阶渐近
 
-[English](README.md) · [论文 I（PDF）](papers/identity/identity.pdf) · [论文 II（PDF）](papers/high-order/high-order.pdf) · [文献记录](LITERATURE.md)
+[项目主页](https://fronm7.github.io/lieb-liniger-all-order-correlations/) · [English](README.md) · [论文 I（PDF）](papers/identity/identity.pdf) · [论文 II（PDF）](papers/high-order/high-order.pdf) · [文献记录](LITERATURE.md)
 
 **预印本草稿 · v0.1.3 · 2026 年 12 月 19 日**
 **作者：** [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)<br>

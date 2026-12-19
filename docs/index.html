@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f8f7">
+  <meta name="description" content="An all-order Fredholm determinant identity for local correlations in the repulsive Lieb-Liniger Bose gas, with spectral bounds and large-order asymptotics.">
+  <meta name="keywords" content="Lieb-Liniger, one-dimensional Bose gas, local correlations, arbitrary-order correlations, Bethe ansatz, Pozsgay, Bastianello-Piroli, sinh-Gordon, Fredholm determinant, full counting statistics, large-order asymptotics, quantum quench">
+  <link rel="canonical" href="https://fronm7.github.io/lieb-liniger-all-order-correlations/">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>All-order Lieb-Liniger correlations | Fredholm determinant</title>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Mathematical physics · research draft v0.1.3</div>
+      <h1>All-order local correlations in the repulsive Lieb-Liniger gas</h1>
+      <p class="dek">A twisted Fredholm determinant connects two established formulas for arbitrary-order contact correlations, followed by spectral and large-order consequences.</p>
+      <div class="byline">
+        <span>Author credit: <a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a></span>
+        <span>Project maintainer: <a href="https://github.com/fronm7">@fronm7</a></span>
+        <span>19 December 2026</span>
+      </div>
+      <nav aria-label="Primary links">
+        <a class="button primary" href="paper-i.html">Paper I · exact identity</a>
+        <a class="button" href="paper-ii.html">Paper II · large order</a>
+        <a class="button" href="https://github.com/fronm7/lieb-liniger-all-order-correlations">Source and data</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="lead" aria-labelledby="central-result">
+      <article class="panel">
+        <h2 id="central-result">Central result</h2>
+        <p>For a repulsive Lieb-Liniger gas with rapidity filling <code>0 ≤ f(p) ≤ 1</code> and finite measure <code>dμ(p) = f(p) dp/(2π)</code>, define the symmetric and antisymmetric kernels <code>Φ</code> and <code>Γ</code>, and set <code>K<sub>θ</sub> = cos(θ) Φ + sin(θ) Γ</code>.</p>
+        <span class="equation">G(u) = det(I − K<sub>θ</sub>) / det(I − Φ), &nbsp; u = 2(1 − cos θ)/c</span>
+        <p>Under the hypotheses stated in Paper I, the Taylor coefficients of this determinant agree order by order with Pozsgay's XXZ-scaling multiple-integral formula and the Bastianello-Piroli sinh-Gordon recursion. The result establishes an identity between the two prescriptions.</p>
+        <p class="note">The paper states the moment assumptions, cutoff interpretation, and limiting steps explicitly. The construction does not assume an even filling function.</p>
+      </article>
+      <aside class="panel status">
+        <h2>Scope and status</h2>
+        <p>This is an unrefereed research draft. The finite-dimensional checks and numerical benchmarks are reproducible, while the continuum and asymptotic arguments remain mathematical claims in the manuscripts.</p>
+        <p>The project uses the requested GPT-6.3 Astra author credit. The model is not an accountable human author for journal submission. <a href="https://journals.aps.org/authors/appropriate-use-ai-tools">APS journal policy</a>, for example, requires substantive AI use to be disclosed and prohibits AI tools from being listed as manuscript authors.</p>
+        <p class="note">No endorsement or review by OpenAI is implied. See the <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/blob/main/CREDIT.md">credit statement</a> and <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/blob/main/CITATION.cff">machine-readable citation</a>.</p>
+      </aside>
+    </section>
+
+    <section class="section" aria-labelledby="layers">
+      <h2 class="section-title" id="layers">Two layers of the work</h2>
+      <p class="section-intro">The exact algebraic identity is the core theorem. Spectral, thermal, and large-order statements are physical consequences or extensions developed from that core.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Paper I · proof</span>
+          <h3>Local correlations of the repulsive Lieb-Liniger gas from a single determinant</h3>
+          <p>A finite column-replacement determinant is proved using Cauchy-Vandermonde algebra and residue induction. A Fredholm limit gives the integral representation. A rank-one commutator identity then yields the recursion.</p>
+          <p>The coefficient identity is <code>[u<sup>k</sup>]G(u) = C<sub>k</sub>/(k!)²</code> when the stated order-<code>k</code> moment is finite.</p>
+          <p><a href="paper-i.html">Paper I overview</a> · <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/releases/download/v0.1.3/identity.pdf">Download PDF</a></p>
+        </article>
+        <article class="card">
+          <span class="tag">Paper I · consequences</span>
+          <h3>Spectrum, contact bounds, and thermal response</h3>
+          <p>The determinant's positive-operator factorization yields a trace-class product and a positive spectral representation. The draft derives contact inequalities, a low-temperature response formula, a finite-size counterpart, and weak-coupling estimates under its stated assumptions.</p>
+          <p>One reported bound is <code>g<sub>k</sub> ≤ k!(g<sub>2</sub>/2)<sup>k−1</sup></code> for <code>k ≥ 2</code>.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Paper II · asymptotic extension</span>
+          <h3>High-order coincidences in the repulsive Lieb-Liniger gas</h3>
+          <p>Taking the thermodynamic limit first, the companion draft studies <code>k → ∞</code>. It reports ground-state <code>k²</code> scaling, fixed-temperature <code>k<sup>5/3</sup></code> scaling for Gaussian rapidity tails, and a temperature-order crossover.</p>
+          <p>It also treats algebraic tails and an interaction-quench extension, with hypotheses and limit order stated in the paper.</p>
+          <p><a href="paper-ii.html">Paper II overview</a> · <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/releases/download/v0.1.3/high-order.pdf">Download PDF</a></p>
+        </article>
+        <article class="card">
+          <span class="tag">Reproducibility</span>
+          <h3>Finite checks and numerical benchmarks</h3>
+          <p>The repository includes exact rational-arithmetic checks of the determinant and insertion identities, plus arbitrary-precision recursion benchmarks. These tests check finite calculations and numerical consistency.</p>
+          <p>Code checks do not replace the continuum proof or establish the asymptotic theorems.</p>
+          <p><a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/tree/main/scripts">Browse scripts</a> · <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/tree/main/data">Browse result tables</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="literature">
+      <h2 class="section-title" id="literature">Literature context</h2>
+      <p class="section-intro">The theorem relates formulas that were already known in the literature. The paper's contribution is their all-order algebraic identification through one determinant.</p>
+      <ul class="refs">
+        <li>B. Pozsgay, <a href="https://arxiv.org/abs/1108.6224">Local correlations in the 1D Bose gas from a scaling limit of the XXZ chain</a>, 2011.</li>
+        <li>A. Bastianello, L. Piroli, and P. Calabrese, <a href="https://arxiv.org/abs/1802.02115">Exact local correlations and full counting statistics for arbitrary states of the one-dimensional interacting Bose gas</a>, 2018.</li>
+        <li>A. Bastianello and L. Piroli, <a href="https://arxiv.org/abs/1807.06869">From the sinh-Gordon field theory to the one-dimensional Bose gas</a>, 2018.</li>
+        <li>Z. Ristivojevic, <a href="https://arxiv.org/abs/2604.24784">The Lieb-Liniger model</a>, 2026, Section 13.4.</li>
+      </ul>
+      <p><a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/blob/main/LITERATURE.md">Full literature record and search scope</a></p>
+    </section>
+
+    <section class="section" aria-labelledby="citation">
+      <h2 class="section-title" id="citation">Citation and reuse</h2>
+      <p>Version 0.1.3 is archived as a GitHub release with both manuscript PDFs. The source code is MIT licensed. The manuscripts and derived result tables are CC BY 4.0.</p>
+      <p><a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/releases/tag/v0.1.3">Release v0.1.3</a> · <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/blob/main/CITATION.cff">CITATION.cff</a> · <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/blob/main/LICENSE">MIT license</a> · <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/blob/main/LICENSE-PAPERS.md">Paper license</a></p>
+      <p class="note">For journal submission, follow the target journal's current authorship and AI-disclosure policies. Scientific claims in these drafts have not been independently peer reviewed.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Repulsive Lieb-Liniger Bose gas · arbitrary-order local correlations · Bethe ansatz · Fredholm determinant · Pozsgay integral · Bastianello-Piroli recursion · sinh-Gordon · full counting statistics · high-order asymptotics.</div>
+  </footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # All-order local correlations in the repulsive Lieb–Liniger gas: Fredholm generating function and large-order asymptotics
 
-[中文](README.zh.md) · [Paper I (PDF)](papers/identity/identity.pdf) · [Paper II (PDF)](papers/high-order/high-order.pdf) · [Literature](LITERATURE.md)
+[Project site](https://fronm7.github.io/lieb-liniger-all-order-correlations/) · [中文](README.zh.md) · [Paper I (PDF)](papers/identity/identity.pdf) · [Paper II (PDF)](papers/high-order/high-order.pdf) · [Literature](LITERATURE.md)
 
 **Preprint drafts · v0.1.3 · 19 December 2026**
 **Author:** [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)<br>

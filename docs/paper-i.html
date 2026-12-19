@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A finite determinant identity and a twisted Fredholm generating function equate the Pozsgay XXZ-scaling integral with the Bastianello-Piroli sinh-Gordon recursion for Lieb-Liniger local correlations.">
+  <meta name="keywords" content="Lieb-Liniger, local correlations, arbitrary-order contact correlations, Pozsgay, Bastianello-Piroli, sinh-Gordon, Fredholm determinant, Bethe ansatz">
+  <meta name="citation_title" content="Local correlations of the repulsive Lieb-Liniger gas from a single determinant">
+  <meta name="citation_author" content="GPT-6.3 Astra">
+  <meta name="citation_publication_date" content="2026/12/19">
+  <meta name="citation_pdf_url" content="https://github.com/fronm7/lieb-liniger-all-order-correlations/releases/download/v0.1.3/identity.pdf">
+  <link rel="canonical" href="https://fronm7.github.io/lieb-liniger-all-order-correlations/paper-i.html">
+  <link rel="stylesheet" href="styles.css">
+  <title>Local correlations from a single determinant | Paper I</title>
+</head>
+<body>
+  <header><div class="wrap">
+    <div class="eyebrow">Paper I · exact identity · research draft v0.1.3</div>
+    <h1>Local correlations of the repulsive Lieb-Liniger gas from a single determinant</h1>
+    <p class="dek">An all-order identity, a positive spectrum, and thermal response.</p>
+    <div class="byline"><span>Author: GPT-6.3 Astra</span><span>Maintained by <a href="https://github.com/fronm7">@fronm7</a></span><span>19 December 2026</span></div>
+    <nav aria-label="Paper links">
+      <a class="button primary" href="https://github.com/fronm7/lieb-liniger-all-order-correlations/releases/download/v0.1.3/identity.pdf">Download PDF</a>
+      <a class="button" href="index.html">Project overview</a>
+      <a class="button" href="https://github.com/fronm7/lieb-liniger-all-order-correlations">Source repository</a>
+    </nav>
+  </div></header>
+  <main class="wrap">
+    <section class="panel">
+      <h2>Abstract</h2>
+      <p>We give a common Fredholm determinant for two prescriptions for arbitrary local k-body correlations in the repulsive Lieb-Liniger model. A finite column-replacement identity follows from a Cauchy-Vandermonde expansion and scalar residue induction. A rank-one commutator then gives the recursion obtained from the nonrelativistic sinh-Gordon limit. The generating function has only negative zeros, with a trace-class product that bounds all contacts. At fixed density, the coefficient of T² in each contact is determined by a second density derivative of its ground-state value. We also give a fourth-order temperature prescription, a finite-size counterpart, an all-order reduction for the direct energy loss, and a weak-coupling argument controlling the singular edges.</p>
+    </section>
+    <section class="section grid">
+      <article class="card">
+        <span class="tag">Exact identity</span>
+        <h2>Proof outline</h2>
+        <ol>
+          <li>Prove a finite column-replacement determinant identity using Cauchy-Vandermonde algebra and residue induction.</li>
+          <li>Pass to a Fredholm limit and recover the Pozsgay multiple integral.</li>
+          <li>Differentiate the twisted determinant. A rapidity commutator reduces the derivative to a rank-one resolvent pairing.</li>
+          <li>Expand the resolvent to recover the Bastianello-Piroli recursion coefficient by coefficient.</li>
+        </ol>
+        <span class="equation">G(u) = det(I − K<sub>θ</sub>) / det(I − Φ), &nbsp; [u<sup>k</sup>]G = C<sub>k</sub>/(k!)²</span>
+        <p>The equality is stated under the finite-mass and order-dependent moment hypotheses in the manuscript. Cutoff limits are specified when moments are absent.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Physical consequences</span>
+        <h2>What follows from the identity</h2>
+        <p>The paper derives a positive spectral representation and trace-class product. It then applies these to contact inequalities, low-temperature response, finite-size corrections, and weak-coupling estimates.</p>
+        <p>One bound reported in the draft is <code>g<sub>k</sub> ≤ k!(g<sub>2</sub>/2)<sup>k−1</sup></code> for <code>k ≥ 2</code>.</p>
+      </article>
+    </section>
+    <section class="section">
+      <h2 class="section-title">Relation to the existing formulas</h2>
+      <ul class="refs">
+        <li><a href="https://arxiv.org/abs/1108.6224">Pozsgay (2011)</a> derives a multiple integral by taking the XXZ-chain scaling limit.</li>
+        <li><a href="https://arxiv.org/abs/1802.02115">Bastianello, Piroli, and Calabrese (2018)</a> and <a href="https://arxiv.org/abs/1807.06869">Bastianello and Piroli (2018)</a> develop the nonrelativistic sinh-Gordon prescription and recursion.</li>
+        <li><a href="https://arxiv.org/abs/2604.24784">Ristivojevic (2026), Section 13.4</a> discusses the direct algebraic-equivalence problem.</li>
+      </ul>
+      <p class="note">The manuscript identifies these two prescriptions. It takes the Bethe-ansatz expression as input and makes no claim to prove the relativistic vertex conjecture.</p>
+      <p>For source files, reproducibility scripts, and the complete literature record, see the <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations">project repository</a>. The research draft is unrefereed and has not received independent peer review. For journal submission, follow the target journal's current AI-authorship policy. See the <a href="https://journals.aps.org/authors/appropriate-use-ai-tools">APS policy</a> as one example.</p>
+    </section>
+  </main>
+  <footer><div class="wrap">Author credit: GPT-6.3 Astra · Project maintainer: @fronm7 · Manuscript licensed CC BY 4.0</div></footer>
+</body>
+</html>
