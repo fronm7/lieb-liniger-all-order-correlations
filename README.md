@@ -47,13 +47,16 @@ The proof has four steps.
 
 1. A finite column-replacement determinant is reduced by Cauchy–Vandermonde algebra and a residue induction.
 2. The finite identity is passed to Fredholm determinants and recovers Pozsgay’s multiple integral.
-3. The twisted kernel obeys the rapidity-commutator relation
+3. The twisted kernel obeys the rapidity-commutator relation.
+
    $$
-   c\,\partial_\theta K_\theta=[P,K_\theta]-2\sin\theta\,|1\rangle\langle1|,
+   c\,\partial_\theta K_\theta=[P,K_\theta]-2\sin\theta\,|1\rangle\langle1|
    $$
-   where $P$ multiplies by rapidity. The commutator disappears under the trace, leaving the rank-one resolvent pairing
+
+   Here $P$ multiplies by rapidity. The commutator disappears under the trace, leaving the rank-one resolvent pairing.
+
    $$
-   \frac{d}{du}\log\mathcal G(u)=\langle1,(I-K_\theta)^{-1}1\rangle_{L^2(d\mu)}.
+   \frac{d}{du}\log\mathcal G(u)=\langle 1,(I-K_\theta)^{-1}1\rangle_{L^2(d\mu)}
    $$
 4. Expanding the resolvent into even and odd powers of $\sin\theta$ gives exactly the Bastianello–Piroli recursion.
 
