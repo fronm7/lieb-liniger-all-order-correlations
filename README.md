@@ -40,7 +40,7 @@ The $(k!)^2$ normalization makes $\mathcal G$ a Bessel-type generating function.
 
 **Title:** *Local correlations of the repulsive Lieb–Liniger gas from a single determinant*
 
-Two exact representations of local $k$-body correlations were known. Pozsgay obtained a $k$-fold integral from the XXZ scaling limit [J. Stat. Mech. P11017 (2011)]. Bastianello, Piroli and Calabrese obtained a recursion from the nonrelativistic sinh-Gordon limit [Phys. Rev. Lett. 120, 190601 (2018); J. Stat. Mech. 113104 (2018)]. Ristivojevic identifies their direct algebraic equivalence as an open problem in the Lieb–Liniger review [J. Phys. A 59, 373001 (2026), Sec. 13.4]. The detailed references and search record are in [LITERATURE.md](LITERATURE.md).
+Two exact representations of local $k$-body correlations were known. Pozsgay obtained a $k$-fold integral from the XXZ scaling limit [J. Stat. Mech. P11017 (2011), arXiv:1108.6224]. Bastianello, Piroli and Calabrese obtained a recursion from the nonrelativistic sinh-Gordon limit [Phys. Rev. Lett. 120, 190601 (2018), arXiv:1802.02115; J. Stat. Mech. 113104 (2018), arXiv:1807.06869]. Ristivojevic identifies their direct algebraic equivalence as an open problem in the Lieb–Liniger review [J. Phys. A 59, 373001 (2026), arXiv:2604.24784, Sec. 13.4]. The detailed references and search record are in [LITERATURE.md](LITERATURE.md).
 
 The proof has four steps.
 

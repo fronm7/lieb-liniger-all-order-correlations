@@ -40,7 +40,7 @@ $$
 
 **题目：** *Local correlations of the repulsive Lieb–Liniger gas from a single determinant*
 
-此前已有两套任意阶局域关联表示。Pozsgay 从 XXZ 链标度极限得到 $k$ 重积分（J. Stat. Mech. P11017, 2011）。Bastianello、Piroli 和 Calabrese 从 sinh-Gordon 场论的非相对论极限得到递推（Phys. Rev. Lett. 120, 190601, 2018；J. Stat. Mech. 113104, 2018）。Ristivojevic 在 Lieb–Liniger 综述（J. Phys. A 59, 373001, 2026，第 13.4 节）中把两者的直接代数等价性列为开放问题。详细文献和检索记录见 [LITERATURE.md](LITERATURE.md)。
+此前已有两套任意阶局域关联表示。Pozsgay 从 XXZ 链标度极限得到 $k$ 重积分（J. Stat. Mech. P11017, 2011；arXiv:1108.6224）。Bastianello、Piroli 和 Calabrese 从 sinh-Gordon 场论的非相对论极限得到递推（Phys. Rev. Lett. 120, 190601, 2018；arXiv:1802.02115；J. Stat. Mech. 113104, 2018；arXiv:1807.06869）。Ristivojevic 在 Lieb–Liniger 综述（J. Phys. A 59, 373001, 2026；arXiv:2604.24784；第 13.4 节）中把两者的直接代数等价性列为开放问题。详细文献和检索记录见 [LITERATURE.md](LITERATURE.md)。
 
 证明分为四步。
 
