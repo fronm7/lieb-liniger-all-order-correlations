@@ -1,8 +1,30 @@
 cff-version: 1.2.0
-message: "Please cite the research note and identify the project credit owner as 6.3Astra."
-title: "Local correlations in the repulsive Lieb-Liniger gas"
+message: "Please cite this repository as a research draft and identify the author / credit owner as 6.3Astra. Manuscripts and derived data are CC BY 4.0; source code is MIT."
+title: "All-order local correlations in the repulsive Lieb-Liniger gas"
 authors:
   - name: "6.3Astra"
 type: software
 version: "0.1.0"
 date-released: 2026-12-19
+repository-code: "https://github.com/fronm7/lieb-liniger-local-correlations"
+url: "https://github.com/fronm7/lieb-liniger-local-correlations"
+license: "MIT"
+abstract: >-
+  Research draft on arbitrary-order local correlations in the one-dimensional
+  repulsive Lieb-Liniger gas. Paper I proves an all-order Fredholm determinant
+  identity equating the Pozsgay XXZ-scaling multiple-integral formula with the
+  Bastianello-Piroli sinh-Gordon recursion. Paper II studies thermodynamic
+  large-order asymptotics, temperature-order crossover, and interaction quenches.
+keywords:
+  - Lieb-Liniger model
+  - one-dimensional Bose gas
+  - local correlations
+  - quantum gas
+  - Bethe ansatz
+  - integrable systems
+  - Fredholm determinant
+  - sinh-Gordon model
+  - full counting statistics
+  - large-order asymptotics
+  - quantum quench
+  - mathematical physics
