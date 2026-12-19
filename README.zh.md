@@ -11,21 +11,18 @@
 ## 结果概览
 
 - **论文 I** 证明 Pozsgay 的 XXZ 标度极限多重积分与 Bastianello–Piroli 的 sinh-Gordon 递推在任意阶等价，并把它们统一到同一个扭曲 Fredholm 行列式。
-- **论文 I** 还给出正谱表示、固定填充态下的关联不等式、低温响应以及
-  $$
-  g_k\le k!\left(\frac{g_2}{2}\right)^{k-1},\qquad k\ge2.
-  $$
+- **论文 I** 还给出正谱表示、固定填充态下的关联不等式、低温响应以及上界 $g_k\le k!\left(\frac{g_2}{2}\right)^{k-1}$（$k\ge2$）。
 - **论文 II** 研究先取热力学极限、再令 $k\to\infty$ 的行为，包括基态 $k^2$ 标度、固定正温下的 $k^{5/3}$ 标度、温度–阶数交叉、代数快度尾和相互作用淬火。
 - **核验代码** 包含精确有理数测试、高精度递推基准，以及网格、精度、有限尺寸、热态、交叉区和淬火数据表。
 
 ## 核心对象
 
-对填充函数 $0\le f(p)\le1$，定义 $d\mu(p)=f(p)\,dp/(2\pi)$，并在 $L^2(\mathbb R,d\mu)$ 上定义
+对填充函数 $0\le f(p)\le1$，定义 $d\mu(p)=f(p)\;\mathrm{d}p/(2\pi)$，并在 $L^2(\mathbb R,d\mu)$ 上定义
 
 $$
 \Phi(p,q)=\frac{2c}{c^2+(p-q)^2},\qquad
 \Gamma(p,q)=\frac{2(p-q)}{c^2+(p-q)^2},\qquad
-K_\theta=\cos\theta\,\Phi+\sin\theta\,\Gamma.
+K_\theta=\cos\theta\;\Phi+\sin\theta\;\Gamma.
 $$
 
 令 $R=(I-\Phi)^{-1}$，则密度为 $n=\langle1,R1\rangle_{L^2(d\mu)}$。取 $u=2(1-\cos\theta)/c$，论文 I 证明
@@ -52,7 +49,7 @@ $$
 **3. 扭曲核的迹恒等式。** 扭曲核满足快度乘法算符 $P$ 的对易子关系。
 
 $$
-c\,\partial_\theta K_\theta=[P,K_\theta]-2\sin\theta\,|1\rangle\langle1|
+c\;\partial_\theta K_\theta=[P,K_\theta]-2\sin\theta\;|1\rangle\langle1|
 $$
 
 其中 $P$ 是快度乘法算符。对数行列式求导时，对易子项在迹下消失，留下秩一预解式配对：
@@ -74,19 +71,25 @@ $$
 
 论文 II 先取热力学极限，再在固定密度和耦合下研究 $k\to\infty$。
 
-- **基态：**
-  $$
-  g_k=A_\gamma\,(k!)^2\gamma^k k^{-1/4}e^{-h k^2}
-  \left(1+O_\gamma(k^{-2})\right)，
-  $$
-  其中速率 $h$ 和振幅 $A_\gamma$ 由论文中的单区间静电问题和涨落行列式给出。
-- **固定正温和高斯快度尾：**
-  $$
-  -\log g_k=E_0(c^2/T)^{1/3}k^{5/3}
-  -D_*(c^2/T)^{2/3}k^{4/3}-2k\log k+O(k).
-  $$
-  其中 $O(k)$ 项的完整系数在定理中给出。
-- **交叉区和非平衡态：** 研究温度–阶数联合标度、代数快度尾，以及相互作用淬火后的局域关联。强耦合凝聚态淬火结果使用论文中明确写出的假设和联合极限顺序。
+**基态。**
+
+$$
+g_k=A_\gamma\;(k!)^2\gamma^k k^{-1/4}e^{-h k^2}
+\left(1+O_\gamma(k^{-2})\right)
+$$
+
+其中速率 $h$ 和振幅 $A_\gamma$ 由论文中的单区间静电问题和涨落行列式给出。
+
+**固定正温和高斯快度尾。**
+
+$$
+-\log g_k=E_0(c^2/T)^{1/3}k^{5/3}
+-D_*(c^2/T)^{2/3}k^{4/3}-2k\log k+O(k)
+$$
+
+其中 $O(k)$ 项的完整系数在定理中给出。
+
+**交叉区和非平衡态。** 研究温度–阶数联合标度、代数快度尾，以及相互作用淬火后的局域关联。强耦合凝聚态淬火结果使用论文中明确写出的假设和联合极限顺序。
 
 - [论文 II PDF](papers/high-order/high-order.pdf)
 - [论文 II LaTeX 源码](papers/high-order/)
