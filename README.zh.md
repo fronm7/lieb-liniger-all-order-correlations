@@ -17,12 +17,12 @@
 
 ## 核心对象
 
-对填充函数 $0\le f(p)\le1$，定义 $d\mu(p)=f(p)\;\mathrm{d}p/(2\pi)$，并在 $L^2(\mathbb R,d\mu)$ 上定义
+对填充函数 $0\le f(p)\le1$，定义 $d\mu(p)=f(p)\mathrm{d}p/(2\pi)$，并在 $L^2(\mathbb R,d\mu)$ 上定义
 
 $$
 \Phi(p,q)=\frac{2c}{c^2+(p-q)^2},\qquad
 \Gamma(p,q)=\frac{2(p-q)}{c^2+(p-q)^2},\qquad
-K_\theta=\cos\theta\;\Phi+\sin\theta\;\Gamma.
+K_\theta=(\cos\theta)\Phi+(\sin\theta)\Gamma.
 $$
 
 令 $R=(I-\Phi)^{-1}$，则密度为 $n=\langle1,R1\rangle_{L^2(d\mu)}$。取 $u=2(1-\cos\theta)/c$，论文 I 证明
@@ -49,7 +49,7 @@ $$
 **3. 扭曲核的迹恒等式。** 扭曲核满足快度乘法算符 $P$ 的对易子关系。
 
 $$
-c\;\partial_\theta K_\theta=[P,K_\theta]-2\sin\theta\;|1\rangle\langle1|
+c\partial_\theta K_\theta=[P,K_\theta]-2\sin(\theta)|1\rangle\langle1|
 $$
 
 其中 $P$ 是快度乘法算符。对数行列式求导时，对易子项在迹下消失，留下秩一预解式配对：
@@ -74,7 +74,7 @@ $$
 **基态。**
 
 $$
-g_k=A_\gamma\;(k!)^2\gamma^k k^{-1/4}e^{-h k^2}
+g_k=A_\gamma(k!)^2\gamma^k k^{-1/4}e^{-h k^2}
 \left(1+O_\gamma(k^{-2})\right)
 $$
 

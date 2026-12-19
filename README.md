@@ -17,12 +17,12 @@ This repository studies arbitrary-order local correlations in the one-dimensiona
 
 ## The central object
 
-For a filling $0\le f(p)\le1$, define $d\mu(p)=f(p)\;\mathrm{d}p/(2\pi)$ and let the following operators act on $L^2(\mathbb R,d\mu)$:
+For a filling $0\le f(p)\le1$, define $d\mu(p)=f(p)\mathrm{d}p/(2\pi)$ and let the following operators act on $L^2(\mathbb R,d\mu)$:
 
 $$
 \Phi(p,q)=\frac{2c}{c^2+(p-q)^2},\qquad
 \Gamma(p,q)=\frac{2(p-q)}{c^2+(p-q)^2},\qquad
-K_\theta=\cos\theta\;\Phi+\sin\theta\;\Gamma.
+K_\theta=(\cos\theta)\Phi+(\sin\theta)\Gamma.
 $$
 
 With $R=(I-\Phi)^{-1}$, the density is $n=\langle 1,R1\rangle_{L^2(d\mu)}$. Setting $u=2(1-\cos\theta)/c$, Paper I proves
@@ -32,7 +32,7 @@ $$
 =\sum_{k\ge0}\frac{n^k g_k}{(k!)^2}u^k,\qquad g_0=1.
 $$
 
-The $(k!)^2$ normalization makes $\mathcal G$ a Bessel-type generating function. The Laplace transform $\int_0^\infty e^{-t}\mathcal G(ut)\;\mathrm{d}t$ has coefficients $n^k g_k/k!$, the factorial-moment normalization used in short-interval counting statistics.
+The $(k!)^2$ normalization makes $\mathcal G$ a Bessel-type generating function. The Laplace transform $\int_0^\infty e^{-t}\mathcal G(ut)\mathrm{d}t$ has coefficients $n^k g_k/k!$, the factorial-moment normalization used in short-interval counting statistics.
 
 ## Paper I — Fredholm identity and spectral bounds
 
@@ -49,7 +49,7 @@ The proof has four steps.
 **3. Twisted-kernel trace identity.** The twisted kernel obeys the rapidity-commutator relation.
 
 $$
-c\;\partial_\theta K_\theta=[P,K_\theta]-2\sin\theta\;|1\rangle\langle1|
+c\partial_\theta K_\theta=[P,K_\theta]-2\sin(\theta)|1\rangle\langle1|
 $$
 
 Here $P$ multiplies by rapidity. The commutator disappears under the trace, leaving the rank-one resolvent pairing.
@@ -74,7 +74,7 @@ Paper II takes the thermodynamic limit first and then studies $k\to\infty$ at fi
 **Ground state.**
 
 $$
-g_k=A_\gamma\;(k!)^2\gamma^k k^{-1/4}e^{-h k^2}
+g_k=A_\gamma(k!)^2\gamma^k k^{-1/4}e^{-h k^2}
 \left(1+O_\gamma(k^{-2})\right)
 $$
 
