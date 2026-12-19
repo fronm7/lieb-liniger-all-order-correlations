@@ -1,0 +1,117 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,bm,booktabs,graphicx,enumitem}
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage[svgnames]{xcolor}
+\usepackage{microtype,fancyhdr,hyperref,cleveref}
+\definecolor{ink}{HTML}{152C42}
+\definecolor{teal}{HTML}{006B69}
+\definecolor{muted}{HTML}{405A73}
+\hypersetup{colorlinks,linkcolor=teal,citecolor=teal,urlcolor=teal,pdfauthor={6.3Astra},pdftitle={High-order coincidences in the repulsive Lieb--Liniger gas}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\color{muted}REPULSIVE LIEB--LINIGER GAS}
+\rhead{\small\color{muted}HIGH-ORDER ASYMPTOTICS}
+\cfoot{\small\color{muted}\thepage}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist{nosep,leftmargin=1.6em}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\bR}{\mathbb R}
+\newcommand{\bC}{\mathbb C}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cW}{\mathcal W}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\ones}{\mathbf 1}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\Doi}[1]{\href{https://doi.org/#1}{doi:\,#1}}
+\newcommand{\Arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:\,#1}}
+\allowdisplaybreaks[2]
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{teal}\bfseries COMPANION NOTE}\hfill{\small\color{muted}19 December 2026 \enspace / \enspace v0.1.0}
+\par\medskip
+\noindent{\LARGE\bfseries\color{ink} High-order coincidences in the\\[3pt] repulsive Lieb--Liniger gas\par}
+\medskip
+\noindent{\large\color{muted}Ground-state, thermal and algebraic rapidity tails\par}
+\medskip\noindent{\small Credit owner: 6.3Astra \enspace / \enspace CC BY 4.0 \hfill Research draft, not peer reviewed}\par\bigskip
+
+
+\input{01-reduction}
+\input{02-ground}
+\input{03-thermal}
+\input{04-crossover}
+\input{05-edge}
+\input{06-power}
+
+\begin{thebibliography}{99}
+\bibitem{Note}
+\emph{Local correlations of the repulsive Lieb--Liniger gas from a
+single determinant}, accompanying research draft (19 December 2026).
+See the file \texttt{identity.pdf}, especially Secs.~2--5.
+\bibitem{Poz}
+B. Pozsgay, Local correlations in the 1D Bose gas from a scaling limit
+of the XXZ chain, \emph{J. Stat. Mech.} P11017 (2011).
+\Arx{1108.6224}.
+\bibitem{BPC}
+A. Bastianello, L. Piroli and P. Calabrese, Exact local correlations
+and full counting statistics for arbitrary states of the one-dimensional
+interacting Bose gas, \emph{Phys. Rev. Lett.} \textbf{120}, 190601 (2018).
+\Arx{1802.02115}.
+\bibitem{BP}
+A. Bastianello and L. Piroli, From the sinh-Gordon field theory
+to the one-dimensional Bose gas. Exact local correlations and full
+counting statistics, \emph{J. Stat. Mech.} 113104 (2018).
+\Arx{1807.06869}.
+\bibitem{YY}
+C. N. Yang and C. P. Yang, Thermodynamics of a one-dimensional system
+of bosons with repulsive delta-function interaction,
+\emph{J. Math. Phys.} \textbf{10}, 1115 (1969).
+\Doi{10.1063/1.1664947}.
+\bibitem{KKN}
+V. A. Kazakov, I. K. Kostov and N. Nekrasov, D-particles,
+matrix integrals and KP hierarchy, \emph{Nucl. Phys. B}
+\textbf{557}, 413 (1999). \Arx{hep-th/9810035}.
+\bibitem{BGK}
+G. Borot, A. Guionnet and K. K. Kozlowski, Large-$N$ asymptotic
+expansion for mean field models with Coulomb gas interaction,
+\emph{Int. Math. Res. Not.} \textbf{2015}, 10451 (2015).
+\Arx{1312.6664}.
+\bibitem{DLMF}
+NIST Digital Library of Mathematical Functions,
+\href{https://dlmf.nist.gov/20.2}{Sec.~20.2},
+\href{https://dlmf.nist.gov/20.5}{Sec.~20.5} and
+\href{https://dlmf.nist.gov/5.17}{Sec.~5.17}.
+\bibitem{Lyons}
+R. Lyons, Determinantal probability. Basic properties and conjectures,
+\emph{Proc. ICM 2014}, vol.~IV. \Arx{1406.2707}.
+\bibitem{Quench}
+J. De Nardis, B. Wouters, M. Brockmann and J.-S. Caux, Solution
+for an interaction quench in the Lieb--Liniger Bose gas,
+\emph{Phys. Rev. A} \textbf{89}, 033601 (2014).
+\Arx{1308.4310}.
+\bibitem{Loss}
+I. Bouchoule and J. Dubail, Breakdown of Tan's relation in lossy
+one-dimensional Bose gases, \emph{Phys. Rev. Lett.} \textbf{126},
+160603 (2021). \Arx{2011.13250}.
+\end{thebibliography}
+\end{document}

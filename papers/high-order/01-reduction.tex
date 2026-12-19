@@ -1,0 +1,113 @@
+\begin{abstract}
+\noindent
+How fast does the normalized local correlation of $k$ bosons
+decrease as $k$ grows in thermal equilibrium? For the repulsive Lieb--Liniger gas we reduce
+this question to a Cauchy determinant ensemble with a controlled
+relative error. At zero temperature we obtain a multiplicative
+asymptotic equivalent, including a conformal modulus and a fluctuation
+determinant. At any fixed positive temperature the leading power in
+$-\log g_k$ changes from $k^2$ to $k^{5/3}$. We compute also the
+$k^{4/3}$ and $k\log k$ terms and the linear coefficient. A solved variational
+problem describes temperatures of order $1/k$. A second window at
+$1/k^2$ changes the contact by a finite factor. Algebraic rapidity
+tails have a different law. These results take the thermodynamic limit first.
+\end{abstract}
+
+\section{What controls a high-order contact?}\label{sec:start}
+We use $\hbar=2m=k_{\rm B}=1$ and
+$H=\int [(\partial_x\Psi^\dagger)(\partial_x\Psi)
++c(\Psi^\dagger)^2\Psi^2]\dd x$ with $c>0$.
+The observable is
+\[
+ g_k=n^{-k}\av{(\Psi^\dagger)^k\Psi^k},\qquad n>0.
+\]
+It is a normalized density correlation. For fixed $k$ the probability
+of exactly $k$ particles in a sufficiently short interval of length
+$\ell$ starts with $(n\ell)^k g_k/k!$ \cite{BPC,BP}. This fixed-order
+statement alone does not justify taking $k\to\infty$ at fixed $\ell$.
+The problem here concerns the local coefficients themselves.
+
+Let $0\le f(p)\le1$ be a rapidity filling of finite nonzero mass and
+$\dd\mu=f(p)\dd p/(2\pi)$. On $L^2(\mu)$ put
+\begin{equation}\label{eq:kernels}
+ A(p,q)=\frac{1}{c+\ii(p-q)},\quad B=A^{\mathsf T},\quad
+ \Phi=A+B,\quad D_0=\det(I-\Phi),\quad
+ n=\int(I-\Phi)^{-1}\ones\,\dd\mu .
+\end{equation}
+Both $A$ and $B$ are positive trace class by Laplace representation,
+and the row-sum bound is $\|\Phi\|\le\eta<1$.
+The input from the accompanying note \cite[Theorems 1.1 and 4.1]{Note}
+is the following identity for the contacts of \cite{Poz,BPC,BP}.
+For $u=(2-t-t^{-1})/c$,
+\begin{equation}\label{eq:spec}
+ \sum_{k\ge0}\frac{n^k g_k}{(k!)^2}u^k=
+ \frac{\det(I-tA-t^{-1}B)}{D_0}=\prod_j(1+u\lambda_j).
+\end{equation}
+If $a_j$ are the positive eigenvalues of $A$ and the $\lambda_j$
+are also in decreasing order, then
+\begin{equation}\label{eq:ordered}
+ \lambda_j=\frac{cy_j}{(1-y_j)^2},\quad
+ 0<a_j\le y_j\le a_j+\eta y_j^2,\quad y_j\le\eta,\qquad
+ \prod_j\frac{\lambda_j}{ca_j}=D_0^{-1}.
+\end{equation}
+Only this input is needed from the note. It follows by counting
+upward crossings of $yI-A-y^2B$ on $(0,1)$, followed by trace-norm
+approximation. For slow tails the observable is understood as a limit
+of finite-volume eigenstates with converging empirical root measures
+or, equivalently under those hypotheses, by rapidity truncation.
+
+\begin{theorem}[Reduction with relative error]\label{thm:reduce}
+Write $e_k(a)$ for the elementary symmetric sum of degree $k$ in
+the $a_j$ and
+\begin{align}
+ V_c(d)&=\log(1+c^2/d^2),\\
+ J_k&=\int_{\bR^k}\exp\left(-\sum_{i<j}V_c(p_i-p_j)\right)
+                       \prod_i\dd\mu(p_i)=k!c^k e_k(a).\label{eq:J}
+\end{align}
+Then
+\begin{equation}\label{eq:transfer}
+ g_k=\frac{k! J_k}{n^k D_0}(1-\delta_k),\qquad
+ 0\le\delta_k\le \min\left\{1-D_0,\,
+       C_\eta(k+1)\frac{e_{k+1}(a)}{e_k(a)}\right\},
+ \qquad \delta_k\to0 .
+\end{equation}
+For compact support the error is exponentially small.
+\end{theorem}
+\begin{proof}
+The Cauchy determinant of $[c A(p_i,p_j)]$ is the pair product in
+\eqref{eq:J}. The Fredholm series gives the last equality there.
+Write $b_j=\lambda_j/(ca_j)$. From \eqref{eq:ordered},
+$1\le b_j$ and $1-b_j^{-1}\le C_\eta a_j$, for example by
+$1-a_j/y_j\le\eta y_j$ and $y_j\le a_j/(1-\eta^2)$.
+Choose a $k$-subset $S$ with probability $\prod_{j\in S}a_j/e_k(a)$.
+Then $1-\delta_k=\mathbb E\prod_{j\notin S}b_j^{-1}$ lies in $[D_0,1]$,
+and
+$\delta_k\le C_\eta\mathbb E\sum_{j\notin S}a_j
+ =C_\eta(k+1)e_{k+1}(a)/e_k(a)$.
+For any $m\le k$, summing only over indices beyond the first $m$
+counts each $(k+1)$-subset at least $k+1-m$ times. Hence
+\[
+ (k+1-m)e_{k+1}(a)\le e_k(a)\sum_{j>m}a_j .
+\]
+Take $m=\lfloor k/2\rfloor$. On an interval of diameter $D$ the
+eigenvalue tail is bounded by
+$\Tr(A)[D^2/(D^2+c^2)]^m$. Indeed the Schur complement after
+conditioning the kernel at a point $x$ is
+$A(p,q)\chi_x(p)\overline{\chi_x(q)}$ with
+$\chi_x(p)=\ii(p-x)/(c+\ii(p-x))$. Iterate at distinct points and
+use the residual trace to bound the best rank-$m$ error.
+\end{proof}
+In particular $1\le n^k g_k/(k!J_k)\le D_0^{-1}$ even at finite $k$.
+The same comparison applies to a sequence of measures with $D_0$
+bounded away from zero. For such sequences it is the two inequalities,
+rather than a uniform relative error, that we will use.
+
+\paragraph{Overview of the methods.}
+The integral \eqref{eq:J} is closely related to the eigenvalue gas
+of the Hoppe model \cite{KKN}. Compact support gives a two-conductor
+problem. The expansion for fixed hard edges is in the general scope
+of \cite{BGK}. Below we prove the prefactor directly using a change
+of variables and integration by parts. At positive temperature the
+effective interval grows with $k$ and a fixed-support expansion is
+insufficient. A shrinking-kernel estimate will instead give matching
+upper and lower bounds.

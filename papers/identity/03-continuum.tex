@@ -1,0 +1,121 @@
+\section{From matrices to the two continuum formulas}\label{sec:continuum}
+\subsection{Analyticity and convergence}
+On $L^2(\mu)$ introduce the two kernels
+\begin{equation}\label{eq:AB}
+ A(p,q)=\frac{1}{c+\ii(p-q)},\quad B(p,q)=\frac{1}{c-\ii(p-q)},\quad
+ \cK_\theta=t A+t^{-1}B,\qquad t=e^{\ii\theta}.
+\end{equation}
+Both $A$ and $B$ are positive trace class. For example,
+$A(p,q)=\int_0^\infty e^{-cs}e^{-\ii ps}e^{\ii qs}\dd s$
+is a Gram integral of rank-one operators with integrable trace norm.
+In particular $\Tr A=\Tr B=\mu(\bR)/c$. We have $\Phi=A+B$ and
+$\Gamma=\ii(A-B)$. The row sum $\int\phi(p-q)\dd\mu(q)$ tends to zero
+at infinity and is continuous. At every point it is strictly less than
+one because $f\le1$, $\int\phi\,\dd q/(2\pi)=1$, and $f=1$ almost
+everywhere would have infinite mass. Its maximum is some $\eta<1$.
+The Schur test gives $\|\Phi\|\le\eta$, in particular
+$D_0=\det(I-\Phi)>0$.
+
+Transposition interchanges $t$ and $1/t$. Thus
+$\det(I-tA-t^{-1}B)$ descends to an entire function of
+$u=(2-t-t^{-1})/c$. To see this also at $t=\pm1$, use
+$t=\pm e^s$ there. The determinant is even in $s$ and $u-u(\pm1)$
+has a simple zero as a function of $s^2$.
+For later use the Fredholm series converges locally uniformly under
+weak convergence of finite positive measures, including convergence
+of their total masses. Its $m$th term is an integral of a bounded
+continuous determinant against $\mu^{\otimes m}$ divided by $m!$,
+bounded in modulus by $m^{m/2}(M\mu(\bR))^m/m!$ for any common
+kernel bound $M$ on the chosen compact set. On compact $u$-sets both
+roots $t$ remain bounded away from zero and infinity. The series
+therefore gives local uniform convergence in $u$, including Taylor
+coefficients when the limiting denominator is nonzero.
+
+\subsection{The multiple integral}
+For $\mu_m=\sum_i w_i\delta_{p_i}$ with positive weights take
+$D_{ii}=1/w_i$ in \eqref{eq:physical}. Write $W_d=\diag(w_i)$,
+$V_{ij}=p_i^{j-1}$ and $\Phi_m=[\phi(p_i-p_j)]W_d$. Then
+$G_0^{-1}V=W_d(I-\Phi_m)^{-1}V$. Multiplying by $G_0^{-1}$ and
+expanding the untouched identity columns yields
+\begin{equation}
+ \frac{\det G_0[S;p]}{\det G_0}=
+ \left(\prod_{i\in S}w_i\right)
+ \det\!\left[\big((I-\Phi_m)^{-1}V\big)_{i,j}\right]_{i\in S,\,1\le j\le |S|}.
+\end{equation}
+The product with $F_c(S)$ is symmetric in the selected points and
+vanishes at repetitions, so the sum over subsets is precisely the
+discrete integral \eqref{eq:poz}.
+
+On compact support, approximate by partition masses at representative
+points. Row sums converge uniformly on the support interval, by
+uniform continuity. For each continuous dressed $h_j$, substitution
+of its sampled values in the discrete equation has residual tending
+uniformly to zero. The discrete inverse is uniformly bounded in the
+sup norm by the row-sum bound. This proves convergence of the
+dressed columns and thus of \eqref{eq:poz}. For unbounded support
+let $P_L$ be projection onto $[-L,L]$ in $L^2(\mu)$. Then
+$P_L\Phi P_L\to\Phi$ in operator norm by compactness. The cutoff
+columns $(I-P_L\Phi P_L)^{-1}P_L p^j$ converge in $L^2$ and hence
+$L^1$ under the moment condition of \cref{thm:main}. The pair
+factor in \eqref{eq:poz} is bounded. Expanding the determinant and
+telescoping each product passes to the limit. Without moments, the
+determinant itself still supplies the cutoff limit.
+
+\subsection{The recursive formula}
+First take compact support and let $P$ multiply by $p$.
+The twist was chosen so that its derivative differs from a commutator
+by rank one,
+\begin{equation}\label{eq:comm}
+ \partial_\theta\cK_\theta=c^{-1}[P,\cK_\theta]
+      -\frac{2\sin\theta}{c}\ones\otimes\ones .
+\end{equation}
+Indeed $d\,\phi(d)/c=\psi(d)$ and $d\,\psi(d)/c=2/c-\phi(d)$.
+Cyclicity of the trace eliminates the commutator against the resolvent.
+Near $u=0$ this gives
+\begin{equation}\label{eq:logder}
+ \partial_u\log\cG(u)=\int [(I-\cK_\theta)^{-1}\ones](p)\,\dd\mu(p).
+\end{equation}
+At $\theta=0$ the removable value is used. Cutoffs extend
+\eqref{eq:logder} to all finite masses by trace-norm convergence
+of the compressed $A,B$ and norm convergence of the resolvents near
+zero. This step avoids an unbounded commutator.
+
+Set $s=\sin\theta$, $s^2=X(2-X)$, and solve formally near zero with
+\[
+ (I-\cK_\theta)^{-1}\ones=O(X)+s E(X),\qquad
+ O=\sum_{j\ge0}b_{2j+1}X^j,\qquad s^2 E=\sum_{j\ge1}b_{2j}X^j .
+\]
+Separating even and odd parts gives
+\[
+ [I-(1-X)\Phi]O=\ones+\Gamma(s^2 E),\qquad
+ [I-(1-X)\Phi](s^2 E)=X(2-X)\Gamma O.
+\]
+These are exactly \eqref{eq:bpa}--\eqref{eq:bpb}. The integral of the
+odd part vanishes because transposition sends $\theta$ to $-\theta$
+and the scalar matrix element has the same vector on both sides.
+This uses no parity assumption on $f$. Integrating \eqref{eq:logder}
+with $\cG(0)=1$ proves \eqref{eq:bp} and completes the proof of
+\cref{thm:main}.
+
+\subsection{A direct thermodynamic limit without polynomial moments}
+Suppose a sequence of repulsive finite-volume eigenstates has
+empirical root measures $\nu_L=L^{-1}\sum_i\delta_{p_i}$ converging
+weakly as finite measures to $\nu=\rho_{\rm p}(p)\dd p$.
+For the Gaudin diagonal in \cref{sec:finite}, the exact quadrature
+measure is
+\begin{equation}
+ \mu_L=\sum_i D_{ii}^{-1}\delta_{p_i}
+       =\frac{\nu_L}{1+\phi*\nu_L}
+       \ \longrightarrow\
+       \frac{\nu}{1+\phi*\nu}=\frac{f(p)}{2\pi}\dd p .
+\end{equation}
+Local uniform convergence of the convolutions follows from boundedness
+and uniform continuity of $\phi$, and tightness controls the tails.
+The last equality uses $2\pi\rho_{\rm t}=1+\phi*\nu$ and
+$f=\rho_{\rm p}/\rho_{\rm t}$ \cite{Poz,HP}. For a physical limiting
+filling this proves convergence of all fixed-order contacts directly
+from the finite-volume expression, even for algebraic rapidity tails.
+It requires no convergence of higher energy moments. In particular,
+this argument justifies the cutoff prescription for states obtained
+in this way. It does not exchange the limits of infinite order and
+infinite volume.

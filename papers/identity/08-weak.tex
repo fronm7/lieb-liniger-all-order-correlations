@@ -1,0 +1,197 @@
+\section{The singular ground-state limit at weak coupling}\label{sec:weak}
+Pozsgay \cite[Sec.~6.1]{Poz} left the ground-state limit from the
+multiple integral for future work. The coefficient below is known from
+Bogoliubov theory \cite[Sec.~V]{GS}. We derive it from the exact
+determinant. The point of this argument is to control the singular
+edges. Replacing the scattering kernel by a delta function at a filled
+interval would give a noninvertible dressing equation.
+
+\begin{theorem}\label{thm:weak}
+At $T=0$ and every fixed order $k$,
+\begin{equation}\label{eq:weak}
+ g_k=1-\frac{k(k-1)}{\pi}\sqrt{\gamma}+o(\sqrt{\gamma}),
+             \qquad\gamma=c/n\downarrow0.
+\end{equation}
+More precisely, for $z$ in a fixed sufficiently small complex disk,
+$\cG(z/n)=I_0(2\sqrt z)-(\sqrt\gamma/\pi)\,
+ z^2\partial_z^2 I_0(2\sqrt z)+o(\sqrt\gamma)$ locally uniformly.
+\end{theorem}
+
+\subsection{The limiting inverse}
+Set $\alpha=\sqrt{\gamma}/2$, $x=p/(2\sqrt{cn})$, $q=Q/(2\sqrt{cn})$,
+$v=2\sqrt z$. Work on $I=(-q,q)$ in $L^2(\dd x)$ with extension
+by zero and restriction understood. Let $P_s$ be the whole-line
+Poisson operator of symbol $e^{-s|\xi|}$, and $\cH$ the Hilbert
+transform of symbol $-\ii\operatorname{sgn}\xi$.
+Products of Fourier multipliers below are formed \emph{before}
+restriction. We use bilinear integrals $(f,g)=\int_I fg$ in analytic
+identities and the usual complex norm in estimates. The scaled
+operator and its limit are
+\begin{align}
+ L_{\alpha,v}
+ &=\frac{I-(1-\alpha^2 v^2/2)P_\alpha
+       -\alpha v(1-\alpha^2v^2/4)^{1/2}\cH P_\alpha}{\alpha},
+ & L_v&=|D|-v\cH,\qquad |D|=\cH\partial_x .
+\end{align}
+Write $S_{\alpha,v}=L_{\alpha,v}^{-1}$, $S_\alpha=S_{\alpha,0}$.
+Then \eqref{eq:logder} and normalization say
+\begin{equation}\label{eq:weakscale}
+ \partial_z\log\cG(z/n)=\frac2\pi(1,S_{\alpha,v}1),\qquad
+ \frac2\pi(1,S_\alpha1)=1.
+\end{equation}
+For the moment let $1/2\le q\le2$ be arbitrary. The form of $L_0$
+uses zero extensions of finite $\int|\xi||\widehat h|^2\dd\xi$.
+Compactly supported smooth tests are dense in this domain by a slight
+dilation toward the center followed by mollification. Write
+$\ell(x)=\sqrt{q^2-x^2}$ on $I$, zero outside,
+$R(t)=I_1(t)/I_0(t)$ in this section only, and $r=R(vq)$.
+The function
+\begin{equation}\label{eq:hweak}
+ h_v(x)= e^{v x}\int_{-q}^x e^{-v y}\,
+                 \frac{-q r-y}{\ell(y)}\,\dd y
+ \quad(x\in I)
+\end{equation}
+vanishes at both ends by the integral representations of $I_0,I_1$.
+In fact $h_v=g_v\ell$ with $g_v$ smooth up to the endpoints,
+$g_v(q)=1+r,\ g_v(-q)=1-r$. The quotient is uniformly smooth
+for small complex $v$, by integration of the convergent local
+square-root expansions. Such functions have finite form energy
+(their Fourier transforms decay as $O((1+|\xi|)^{-3/2})$ by splitting
+at distance $|\xi|^{-1}$ from each edge and integrating by parts).
+The elementary principal values
+$\cH(1/\ell)=0$ and $\cH(-x/\ell)=1$ on $I$ follow by
+$y=q\cos t$ in the Cauchy integral for the arcsine law.
+Thus $L_v h_v=1$. In particular $h_0=\ell$, and integrating
+$h_v'-v h_v=(-qr-x)/\ell$ gives
+\begin{equation}
+ (1,h_v)=\pi q r/v,\qquad (1,h_0)=\pi q^2/2 .
+\end{equation}
+
+\subsection{Control of the edge error}
+Below all bounds are uniform on the indicated compact range of $q$
+and a small closed disk of $v$. Write $d(x)=q-|x|$. The positive
+form $L_{\alpha,0}$ dominates multiplication by $b/(d+\alpha)$
+for some fixed $b>0$. Indeed its quadratic form is the sum of
+the nonnegative Poisson difference form on $I$ and the mass leaking
+outside $I$ divided by $\alpha$. Integrating the Poisson kernel
+over the nearer exterior half-line gives the bound. Hence
+$S_{\alpha,v}$ is uniformly bounded for small $v$, and the real part
+of the form of $L_{\alpha,v}$ is bounded below by half the form of
+$L_{\alpha,0}$ after shrinking the disk. Define
+\[
+ e_v=1-L_{\alpha,v}h_v,\qquad e_0=1-L_{\alpha,0}\ell .
+\]
+We establish
+\begin{align}
+ |e_0(x)|&\le C\alpha(d+\alpha)^{-3/2},\quad
+ \|\sqrt{d+\alpha}\,e_0\|_2=O(\sqrt{\alpha}),\label{eq:e0weak}\\
+ e_v&=g_v e_0+O_{L^2}\big(\alpha\sqrt{\log(2/\alpha)}\big),
+ \qquad \|S_{\alpha,v} e_v\|_2=o(\sqrt{\alpha}).
+ \label{eq:errweak}
+\end{align}
+For \eqref{eq:e0weak} use the Poisson extension
+$P_\alpha\ell=\Re\sqrt{q^2-(x+\ii\alpha)^2}-\alpha$,
+verified by its boundary values and decay at infinity. Expand the
+square root for $d\ge 2\alpha$, and bound it directly nearer the edge.
+For the first estimate in \eqref{eq:errweak}, the difference between
+the $v$-dependent terms in the two operators acting on $h_v$
+is bounded in norm by a constant times
+$\alpha+\|(1-P_\alpha)h_v\|_2=O(\alpha\sqrt{\log(2/\alpha)})$.
+For the other terms commute $g_v$ through
+$m_\alpha(D)=|D|-(1-P_\alpha)/\alpha$.
+A smooth compact extension of $g_v$ with uniformly bounded derivatives
+can be used. In Fourier variables
+\[
+ |m_\alpha(\xi+\eta)-m_\alpha(\xi)|
+ \le|\eta|\big[\min(1,\alpha|\xi|)+\alpha|\eta|\big].
+\]
+Convolving with the rapidly decreasing transform of $g_v$ proves
+the same bound for the commutator acting on $\ell$. This argument
+is valid distributionally before restricting, since the individual
+whole-line $|D|\ell$ need not be square integrable.
+
+For the last estimate of \eqref{eq:errweak}, coercivity and weighted
+Cauchy--Schwarz bound the $L_{\alpha,0}$ energy of
+$w_\alpha=S_{\alpha,v} e_v/\sqrt\alpha$ by a constant.
+The symbol of $L_{\alpha,0}$ dominates a constant times
+$\min(|\xi|,\alpha^{-1})$. Along any sequence $\alpha\downarrow0$
+the high-frequency $L^2$ tails are therefore uniformly small after
+discarding finitely many indices. The supports are bounded, giving
+subsequential strong compactness in $L^2$. Every limit has finite
+$|D|$ form energy by frequency truncation. Against smooth interior
+tests the right side $e_v/\sqrt\alpha$ tends to zero by
+\eqref{eq:e0weak}--\eqref{eq:errweak}. The transposed operators converge
+on these tests in $L^2$ by Fourier domination. The limit solves
+$L_v w=0$ and is zero by density and coercivity. For varying $q,v$
+pass first to convergent subsequences and use interior tests of the
+limiting interval. This proves the uniform little-oh claim. The same
+argument applies to $S_\alpha g_v e_0$ and to the transposed problems.
+
+For real or small complex $v$, the exact inverse identity is
+\begin{equation}\label{eq:weakerror}
+ (1,S_{\alpha,v}1)-(1,h_v)
+  =(h_{-v},(L_v-L_{\alpha,v})h_v)+(e_{-v},S_{\alpha,v}e_v).
+\end{equation}
+Let $b_v=1-r^2$. In the last term replacement of $e_{\pm v}$ by
+$g_{\pm v}e_0$ costs $o(\alpha)$ by the weighted estimates. Replacing
+$S_{\alpha,v}$ by $S_\alpha$ also costs $o(\alpha)$ by the resolvent
+identity, the last estimate in \eqref{eq:errweak} and boundedness of
+$L_{\alpha,v}-L_{\alpha,0}$. Commuting $g_v$ past $S_\alpha$ has
+this same cost. Indeed $[L_{\alpha,0},g_v]$ is uniformly bounded by
+the Lipschitz constant of its Fourier symbol and the first Fourier
+moment of the smooth extension of $g_v$, and the commutator of the
+inverse places an $S_\alpha$ on either side.
+Finally $g_{-v}g_v-b_v=O(d)$, so
+$\|\sqrt{d+\alpha}(g_{-v}g_v-b_v)e_0\|_2=O(\alpha)$.
+We have proved
+\begin{equation}
+ (e_{-v},S_{\alpha,v}e_v)=b_v(e_0,S_\alpha e_0)+o(\alpha).
+\end{equation}
+\subsection{A finite remainder after normalization}
+Subtract $b_v$ times \eqref{eq:weakerror} at $v=0$ from that identity
+at $v$. After division by $\alpha$ the difference of the first terms
+on its right tends to
+\begin{align}
+ &\tfrac12\int_I
+   \left[(h_{-v}'+v h_{-v})(h_v'-v h_v)-b_v(\ell')^2\right]\dd x
+   =-q r^2 .\label{eq:weakfinite}
+\end{align}
+Here the singular terms must be subtracted \emph{before} integration.
+For the $m_\alpha$ part, use
+$m_\alpha(\xi)/(\alpha\xi^2)=\int_0^1(1-t)e^{-t\alpha|\xi|}\dd t$
+to pair first derivatives with a Poisson operator. Near each endpoint
+decompose the derivatives of $h_{\pm v}$ into the corresponding endpoint
+value of $g_{\pm v}$ times a localized $\ell'$ and a continuous
+remainder vanishing at the endpoint. Use disjoint cutoffs for the
+two ends. Equal-endpoint singular pairings cancel exactly since both
+products of endpoint amplitudes are $b_v$. Opposite-endpoint pairings
+vanish in the limit by separation and $L^1$ integrability. All other
+terms converge by the approximate identity on the continuous
+remainders. For the odd part use $\cH|D|=-\partial_x$ with
+$(1-P_\alpha)/\alpha=\int_0^1 |D|P_{t\alpha}\dd t$
+and integrate by parts. The last part uses $P_\alpha\to I$.
+Inserting \eqref{eq:hweak} makes the subtracted integrand
+$-r^2$ before the factor $1/2$, proving \eqref{eq:weakfinite}.
+
+At $v=0$ the unsubtracted error is $O(\alpha\log(2/\alpha))$
+by \eqref{eq:e0weak} and coercivity. Consequently the density
+constraint selects a unique $q\in[1/2,2]$ for all sufficiently small
+$\alpha$ by monotonicity, with $q-1=O(\alpha\log(2/\alpha))$.
+Combining the preceding estimates gives
+\begin{equation}
+ (1,S_{\alpha,v}1)=\pi q r/v+
+             (1-r^2)\frac{\pi}{2}(1-q^2)-\alpha q r^2+o(\alpha).
+\end{equation}
+The derivative of $qR(vq)/v$ is $q(1-R(vq)^2)$.
+Thus the terms linear in the shift of $q$ cancel, and its square
+is $o(\alpha)$. From \eqref{eq:weakscale},
+\[
+ \partial_z\log\cG(z/n)=2R(v)/v-(2\alpha/\pi)R(v)^2+o(\alpha).
+\]
+For $F(z)=I_0(2\sqrt z)$ the first term is $(\log F)'$ and
+$(z^2 F''/F)'=R(v)^2$ by the Bessel equation. Integrate from zero,
+use $2\alpha=\sqrt\gamma$, then extract the coefficients by analyticity
+and the uniform bound in a small complex disk. This proves \cref{thm:weak}.
+In particular the limiting contact is one, despite a nontrivial
+limiting auxiliary spectrum. This argument is for fixed $k$ and
+does not bound the remainder uniformly as $k\to\infty$.

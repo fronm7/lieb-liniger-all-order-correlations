@@ -1,0 +1,247 @@
+\section{The joint limit of low temperature and high order}\label{sec:cross}
+Return to a thermal state with fixed $n,c>0$. The ground-state
+pseudoenergy $e$ vanishes at $\pm Q$ and is negative on $(-Q,Q)$.
+Write $W_+(p)=\max(e(p),0)$, $w(p)=\max(-e(p),0)$, and
+$v=e'(Q)>0$. In this section the dimensional edge corresponding
+to the map in \eqref{eq:theta} is
+\[
+ B(h)=c\max X_h,\qquad B(h_0)=Q,\qquad
+ \rho_h=\mathrm{Law}\{c X_h(V)\},\quad V\sim\mathrm{Unif}[0,\pi].
+\]
+In particular $V_c*\rho_h=2h$ on $[-B(h),B(h)]$. A prime on $B$
+will mean an $h$-derivative. Define
+\begin{equation}\label{eq:average}
+ m(h)=\int W_+(x)\dd\rho_h(x)
+     =\frac{1}{\pi}\int_0^\pi W_+(cX_h(u))\dd u .
+\end{equation}
+
+\begin{theorem}[Crossover and its solution]\label{thm:cross}
+Let $k T_k\to s$ with $T_k\to0$. If $0<s<\infty$, then
+\begin{align}
+ \lim_{k\to\infty}\frac{-\log g_k(n,c,T_k)}{k^2}
+ &=\mathcal J(s)
+ =\min_{\rho\in\mathcal P(\bR)}
+ \left\{\frac12\iint V_c(x-y)\dd\rho(x)\dd\rho(y)
+          +\frac1s\int W_+(x)\dd\rho(x)\right\}.
+ \label{eq:variational}
+\end{align}
+Here $\mathcal P(\bR)$ denotes the probability measures. There is a unique $h=h(s)\in(0,h_0)$ with
+\begin{equation}\label{eq:scalar}
+ m'(h)=-2s .
+\end{equation}
+The unique minimizer and the value are
+\begin{equation}\label{eq:crossover}
+ \boxed{\displaystyle
+ \rho^{(s)}=\frac1s\int_0^s \rho_{h(t)}\,\dd t,\qquad
+ \mathcal J(s)=\frac2{s^2}\int_0^s(s-t)h(t)\dd t.}
+\end{equation}
+The limit of $-\log g_k/k^2$ at $s=0$ is $\mathcal J(0)=h_0$.
+At $s=\infty$ it is zero. More precisely
+\begin{align}
+ \mathcal J(s)&=h_0-\frac{\pi^2s^2}{12 v^2 B'(h_0)^2}+O(s^4)
+                         &&(s\downarrow0),\label{eq:smallS}\\
+ \mathcal J(s)&=E_0(c^2/s)^{1/3}-D_*(c^2/s)^{2/3}
+              +(E_2c^2-\nu_0)/s+o(s^{-1})
+                         &&(s\to\infty),\label{eq:largeS}
+\end{align}
+where $\nu_0$ is the ground chemical potential. In particular
+$\mathcal J$ is strictly decreasing. If $T_k\to0$ with $kT_k\to\infty$,
+then $-\log g_k\sim E_0 k^2(c^2/(kT_k))^{1/3}$.
+\end{theorem}
+
+\subsection{The variational limit}
+The expansion in \cite[Sec.~5]{Note} implies
+$\|e_T-e\|_\infty=O(T^2)$ at fixed density. Consequently
+$-T\log f_T=W_++O(T)$ uniformly. The denominator $D_0(T)$ tends
+to its strictly positive ground value by dominated convergence.
+For $0<s<\infty$, \eqref{eq:transfer} reduces the limit to the
+ordinary logarithmic integral principle for \eqref{eq:J}.
+Here are details for the unbounded domain. Set $W_k=-\log f_{T_k}/k$.
+For an upper bound on the integral, reserve $\exp(-\sum x_i^2)$
+as an integrable reference weight. The remaining external field
+$W_k-x^2/k$ converges locally uniformly to $W_+/s$ and dominates
+$\alpha x^2-C$ for fixed $\alpha>0$. Truncating $V_c$ from above
+at $M$ changes the empirical diagonal by $M/(2k)$ in the energy
+per $k^2$. Nearly minimizing empirical measures of the truncated
+energy are tight. Weak compactness and then $M\to\infty$ give the
+lower bound on the limiting negative log. For the reverse inequality
+sample independently from a smooth compactly supported trial probability
+density and apply Jensen. Its entropy costs only $O(k)$. Such trials
+approximate any finite-energy competitor by truncation, renormalization
+and convolution with a smooth approximate identity. The pair energy
+converges by \eqref{eq:ft} and the field by its quadratic growth.
+The same argument at $kT_k\to0$ forces support in $[-Q,Q]$, since
+the field tends uniformly to infinity on compact exterior sets and
+is bounded below by $-o(1)$ after reserving the reference weight.
+For recovery first shrink the support into the interior, then smooth.
+Shrinking by a factor $r<1$ increases $V_c$ by at most $-2\log r$.
+The case $T_k=0$ itself follows from \cref{thm:zero}.
+
+For $s_k=k T_k\to\infty$ put $\epsilon=(c^2/s_k)^{1/3}$.
+Replacing the filling by $\exp(-p^2/T_k)$ costs $O(k/T_k+k)$ in
+the log, which is $o(k^2\epsilon)$. Scale $p=(cs_k)^{1/3}x$.
+Jensen with $\rho_0$ from \cref{sec:thermal} gives one bound.
+For the other use \eqref{eq:dualbound} with $\delta=1/k$ and a
+Gaussian smoothing of $\rho_0$ of width $\epsilon^2$, dropping the
+nonnegative short interaction. Here $\delta=O(\epsilon^3)$ and
+the diagonal error is $O(k\log k)$. The smoothed function satisfies
+$x^2+2\pi h\ge a^2+(x^2-a^2)_+-O(\epsilon^4)$, which controls
+the volume. Equation \eqref{eq:inverse} at leading order now gives
+the asserted equivalent.
+
+\subsection{A convexity fact for the moving conductors}
+The following step ensures that solving \eqref{eq:scalar} selects
+a positive density for every $s$. No convexity assumption on the
+exterior dressed dispersion will be needed. Write $P_c$ for convolution
+with $c/[\pi(c^2+x^2)]$. From the ground equation,
+\begin{equation}\label{eq:field}
+ W_+(p)=p^2-\nu_0+(I-P_c)w(p),\qquad
+ m(h)=\frac{c^2}{2}\sum_{j\ge1}\frac{1}{\sinh^2(jh)}
+           -\nu_0+\int_{-Q}^Q w(x)(I-P_c)\rho_h(x)\dd x .
+\end{equation}
+The second moment follows by expanding \eqref{eq:producttheta}
+as $\sum_{j\ge1}\sin(2ju)/\sinh(jh)$ and using orthogonality.
+The first term in $m$ is strictly convex. We claim that the integral
+is convex for $0<h<h_0$.
+
+Let $v_-(y,h)$ be the inverse of the increasing branch of $X_h$
+through the origin, $|y|<B(h)/c$. The normal derivative on the
+outer face of the upper slit in \cref{lem:map} gives
+\begin{equation}\label{eq:charge}
+ (I-P_c)\rho_h(x)=\frac{2}{\pi c}\,\partial_y v_-(x/c,h).
+\end{equation}
+Indeed the outer normal derivative, in the upward direction, is
+$\pi(P_c\rho_h-\rho_h)$ by the logarithmic potential, and
+$-2/(c X_h'(v_-))$ by the conformal map. We show
+\begin{equation}\label{eq:wave}
+ \partial_h^2 v_-=(B'(h)/c)^2\partial_y^2 v_-,\qquad
+ \partial_y^3 v_->0 .
+\end{equation}
+
+For a verification write $X=X_h(z)$ and $L=\partial_z X$.
+The theta heat equation gives $\partial_h X=XL+L'/4$,
+where primes on $L$ mean $z$-derivatives. The elliptic function $L$
+has one double pole with principal coefficient $-1/2$ and is even
+around that pole. Thus
+\begin{equation}
+ (L')^2=-8L^3+\beta L^2+2dL+\ell,\qquad
+ L''=-12L^2+\beta L+d.
+\end{equation}
+One can subtract the cubic and quadratic principal parts in the
+first identity and then the simple polynomial in $L$. The remainder
+is holomorphic elliptic, hence constant. At the positive maximum
+of $X$, $L=0$, so $\ell=16(B'(h)/c)^2$.
+At fixed $y=X(z)$,
+\[
+ \partial_h v_-=-y-\frac{L'}{4L},\qquad
+ \left.\partial_h L\right|_y=L^2+\frac{L''}{4}-\frac{(L')^2}{4L}.
+\]
+Differentiating the first expression once more, using
+$\partial_h L'|_y=3LL'+L'''/4-L''L'/(4L)$, gives
+$\partial_h^2 v_-=-\ell L'/(16L^3)$, the first identity of
+\eqref{eq:wave}. The cubic has roots $A>0,-D<0,-E\le-D$.
+Indeed $L(0)>0$ and $L(\pi/2)<0$ are stationary values by symmetry
+and \eqref{eq:producttheta}. These are the only real-axis stationary
+points modulo the period, since $L'$ has one triple pole and its
+third zero at the remaining half-period relative to that pole.
+The cubic is positive between the two stationary values and negative
+above the positive root. The remaining root is therefore less than
+or equal to the negative stationary value. For $0<L<A$ this gives
+\[
+ \frac{LL''}{(L')^2}=\tfrac12
+ \left(\frac L{L-A}+\frac L{L+D}+\frac L{L+E}\right)<1 .
+\]
+Consequently $\partial_y^3 v_-=(3(L')^2-LL'')/L^5>0$,
+also at the origin by the strict maximum of $L$ there.
+Equations \eqref{eq:charge}--\eqref{eq:wave} prove the claimed convexity.
+
+It follows that $m''(h)>0$ on $(0,h_0)$. At $h_0$ the function and
+its first derivative vanish, by the square-root edge estimate below.
+At $h\downarrow0$ the first term of \eqref{eq:field} diverges and
+the integral is nonnegative. This proves uniqueness and existence
+in \eqref{eq:scalar}.
+\subsection{Verification of the minimizer}
+Let $\Sigma_s=\int_0^s\rho_{h(t)}\dd t$ have total mass $s$.
+The supports are nested, so the interaction of the conductor
+measures at two times $t,r$ is $2h(\max(t,r))$.
+The probe average of $F_s=V_c*\Sigma_s+W_+$ on $\rho_{h(r)}$
+is therefore
+\begin{equation}
+ \int F_s\,\dd\rho_{h(r)}=\int_0^s2h(\max(t,r))\dd t+m(h(r)).
+\end{equation}
+For $0<r<s$ its derivative vanishes by \eqref{eq:scalar}. For smaller
+intervals inside $[-Q,Q]$ the potential is already constant by the
+conductor property and $W_+=0$. The common value is
+$\ell_s=2\int_0^s h(t)\dd t$.
+
+We justify explicitly the passage from these averages to pointwise
+equality on the support. For $Q\le y\le b_s=B(h(s))$, the positive
+half of the conductor density of radius $y$ has form
+$K(y,x)/\sqrt{y-x}$ for $Q\le x<y$, with $K$ smooth and strictly
+positive on the closed triangle. This follows from the simple extrema
+of $X_h$ and the nonzero derivative of $B$. The potential $F_s$ is
+even and continuous, by boundedness and continuity of the conductor
+potentials, so $g=F_s-\ell_s$ obeys
+$\int_Q^y K(y,x)g(x)\dd x/\sqrt{y-x}=0$.
+Apply this Abel integral once more with kernel $(z-y)^{-1/2}$
+and interchange integrations. The resulting kernel is
+\[
+ H(z,x)=\int_0^1
+ \frac{K(x+t(z-x),x)}{\sqrt{t(1-t)}}\dd t,\qquad H(x,x)=\pi K(x,x)>0.
+\]
+Differentiating in $z$ and using the bounded derivative of $H$
+gives $|g(z)|\le C\int_Q^z|g(x)|\dd x$, proving $g=0$.
+If $|x|>b_s$, take $r>s$ such that $|x|=B(h(r))$.
+The equality just proved at time $r$ gives
+\[
+ F_s(x)-\ell_s=\int_s^r[2h(t)-(V_c*\rho_{h(t)})(x)]\dd t>0.
+\]
+The last inequality follows from strict decrease of the pair kernel
+to the right of its support and evenness. Thus $F_s$ satisfies
+the full variational inequalities, and strict positivity of
+\eqref{eq:ft} proves uniqueness. The energy
+$\tfrac12\iint V_c\dd\Sigma_s\dd\Sigma_s+\int W_+\dd\Sigma_s$
+has derivative $\ell_s$ by the same nesting calculation, and starts
+at zero. This proves \eqref{eq:crossover}. In particular
+$\mathcal J(s)=2\int_0^1(1-u)h(su)\dd u$ is strictly decreasing.
+
+\subsection{Matching the two ends}
+Let $d=h_0-h$, $b_1=-B'(h_0)>0$. The heat equation at the
+maximum gives $c X_{h_0}''=4B'(h_0)$. The two equal contributions
+near the maximum and minimum of the map yield
+\begin{equation}
+ m(h)=\frac{4\sqrt{2}\,v b_1}{3\pi}\,d^{3/2}+O(d^{5/2}),\qquad
+ s=\frac{\sqrt{2}\,v b_1}{\pi}\sqrt d+O(d^{3/2}).
+\end{equation}
+Indeed the local exterior displacement is
+$b_1(d-2u^2)$ to leading order after centering at an extremum,
+and the positive part of the energy is $v$ times this displacement
+to leading order. Analytic coordinates at the two nondegenerate
+extrema make the expansion a convergent series in $d$ times $d^{3/2}$
+for small $d>0$, justifying differentiation. Substitution in
+\eqref{eq:crossover} gives \eqref{eq:smallS}. Independently,
+if a smooth leading logarithm $-k^2 h_0(n)$ is inserted formally
+in the fixed-order curvature formula of \cite{Note}, the largest
+term is $k^4 T^2 K(\partial_n h_0)^2/(12 v_{\rm s}^2)$.
+Since $\partial_n Q=\pi/K$ and $v^2=K v_{\rm s}^2$, this agrees
+with \eqref{eq:smallS}. The derivation by the variational problem
+does not assume interchange of these limits.
+
+For the opposite limit, the bounded remainder $(I-P_c)w$ in
+\eqref{eq:field} tends to zero at infinity. Rescale $x=p/(cs)^{1/3}$
+in \eqref{eq:variational}, with $\epsilon=(c^2/s)^{1/3}$.
+After adding $\nu_0/s$ the energy is $\mathcal E_\epsilon$ up
+to the expectation of that remainder divided by $s$.
+The expectation tends to zero both for the smooth trials
+in \eqref{eq:macro} and for minimizers. Indeed bounded energy divided
+by $\epsilon$ gives a bounded second moment in rescaled variables.
+By Fourier truncation and Fatou, each subsequential weak limit has
+an $L^2$ density and leading energy at least $E_0$. The trial
+$\rho_0$ shows the limit must be $\rho_0$, which has no atom at
+zero. Thus mass in every fixed unscaled compact interval vanishes.
+The expansion of $\inf\mathcal E_\epsilon$ through order
+$\epsilon^3$ follows from \eqref{eq:macro} and the dual bound
+\eqref{eq:dualbound} for continuous measures with $\delta=0$,
+no diagonal subtraction, and the same smoothed $h$.
+The loss in the minimum of $x^2+2\pi h$ is $O(\epsilon^4)$.
+Optimizing the cubic term as before proves \eqref{eq:largeS}.

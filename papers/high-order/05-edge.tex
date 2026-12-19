@@ -1,0 +1,204 @@
+\section{When the ratio to the ground-state contact first changes}\label{sec:edge}
+The macroscopic limit of \cref{thm:cross} sees no change in
+$-\log g_k/k^2$ when $kT\to0$. The contact itself is more sensitive.
+Recall $b_1=-B'(h_0)>0$ and $v=e'(Q)$.
+\begin{theorem}[The $k^{-2}$ temperature window]\label{thm:edge}
+For $k^2 T_k\to t\in[0,\infty)$ at fixed $n,c>0$,
+\begin{equation}\label{eq:edge}
+ \lim_{k\to\infty}\frac{g_k(n,c,T_k)}{g_k(n,c,0)}
+       =\exp\left(\frac{\pi^2 t^2}{12 v^2 b_1^2}\right).
+\end{equation}
+\end{theorem}
+In particular the quadratic coefficient in the macroscopic small-$s$
+rate \eqref{eq:smallS} survives exponentiation at this finer scale.
+A rate limit with an $o(k^2)$ error would not imply \eqref{eq:edge}.
+
+\subsection{Legendre integrals with rounded endpoints}
+Continue the analytic change of variables $p=c\chi(x)$ from
+\cref{sec:zero} to $\Omega=[-1-\eta,1+\eta]$ for small fixed $\eta>0$.
+One has $c\chi'(1)=c\chi'(-1)=b_1$. Indeed the two preimages of
+$c X_{h_0}$ near its maximum have separation $\theta$ when
+$x=\cos\theta$ by the quantile definition. Their displacements
+are $\pm\theta/2+O(\theta^2)$, so $Q-c\chi(x)\sim b_1\theta^2/2$.
+Define $w_k(x)=f_{T_k}(c\chi(x))$ on $\Omega$, $w_0=\ones_{[-1,1]}$
+and $\delta w=w_k-w_0$. The evenness, simple zeros and uniform
+$O(T^2)$ pseudoenergy estimate of \cite{Note} imply
+\begin{align}
+ |\delta w(x)|&\le C e^{-d k^2 ||x|-1|}, \qquad d>0,\label{eq:wbound}\\
+ w_k\big(\pm(1+y/k^2)\big)&\longrightarrow (1+e^{y/\lambda})^{-1},
+ \qquad \lambda=t/(v b_1).
+\end{align}
+For $t=0$ the second limit is a step for $y\ne0$.
+
+Let $P_j$ be the ordinary Legendre polynomial and let
+$U(x)=(\sqrt{j+1/2}\,P_j(x))_{0\le j<k}$. The ratio of the
+Vandermonde-square integrals with weights $w_k,w_0$ is
+\begin{equation}
+ \det(I+E_++E_-),\quad E_\pm=\int_{\Omega\cap\{\pm x>0\}}
+                         \delta w(x)U(x)U(x)^{\mathsf T}\dd x
+ \label{eq:gramedge}
+\end{equation}
+by the Gram identity. We claim its limit is $\exp(\pi^2\lambda^2/12)$.
+Uniformly for $j\le k$,
+\[
+ |P_j(\pm(1+y/k^2))|
+ \le\sum_{l=0}^j\binom{j}{l}\binom{j+l}{l}
+                        \left(\frac{|y|}{2k^2}\right)^l
+ \le\sum_{l\ge0}\frac{|y|^l}{(l!)^2}\le e^{2\sqrt{|y|}} .
+\]
+Together with \eqref{eq:wbound} this bounds both trace norms by
+a constant, and makes the tail $|y|>R$ negligible uniformly as
+$R\to\infty$. In particular weights with the same edge limit and
+bound give matrices differing by $o(1)$ in trace norm.
+The product $E_+ E_-$ has trace norm $o(1)$. On bounded edge
+windows use the Christoffel--Darboux identity
+$|U(x)^{\mathsf T}U(z)|=O_R(k)$ for points at opposite ends, since
+$|x-z|$ is bounded away from zero. The double integral then costs
+$O_R(k^3/k^4)$. The remaining part is controlled by the trace tails.
+The determinant in \eqref{eq:gramedge} therefore factorizes up to
+$o(1)$ into the two one-end determinants.
+
+For $\lambda>0$ replace only the right edge, on $[-1,\infty)$, by
+\[
+ \widetilde w_k(x)=\frac1{1+((1+x)/2)^L},\qquad L=2k^2/\lambda .
+\]
+It satisfies the required bounds on $\Omega$ and has the prescribed
+right-edge limit. The change on $[-1,0]$ and the tail beyond
+$1+\eta$ have vanishing trace cost. For the latter use
+$|P_j(x)|\le(2x)^j$ for $x\ge1$ and integrate the power tail, since
+$L$ grows quadratically. On mapping $[-1,1]$ to $[0,1]$ the
+one-edge ratio is exactly the ratio of Hankel determinants with
+entries $\pi/[L\sin(\pi(i+j+1)/L)]$ and $1/(i+j+1)$,
+$0\le i,j<k$. This follows by a beta integral for $L>2k$.
+The trigonometric Cauchy determinant, obtained by writing sines
+as differences of exponentials, makes the ratio
+\[
+ \frac{\prod_{i<j}\operatorname{sinc}^2(\pi(i-j)/L)}
+      {\prod_{i,j}\operatorname{sinc}(\pi(i+j+1)/L)},\qquad
+ \operatorname{sinc} z=\sin(z)/z .
+\]
+Its log is $\pi^2 k^4/(6L^2)+O(k^6/L^4)$ because
+$\sum_{i,j}[(i+j+1)^2-(i-j)^2]=k^4$. Squaring the limit gives
+the claim. For $\lambda=0$ both matrices tend to zero by domination.
+
+\subsection{Why the analytic two-body weight leaves this limit unchanged}
+Write $\mathbb P^0_k$ and $\mathbb P^w_k$ for the normalized polynomial
+ensembles with squared Vandermonde and weights $w_0,w_k$ on $\Omega$.
+We show
+\begin{equation}\label{eq:indep}
+ \mathbb E^w_k e^{X^{\mathsf T}W X}
+          -\mathbb E^0_k e^{X^{\mathsf T}W X}\longrightarrow0 ,
+\end{equation}
+using the analytic Chebyshev expansion from \cref{sec:zero} also
+on $\Omega$. All estimates are for sufficiently small fixed $\eta$.
+
+\paragraph{Smooth probes.}
+For a fixed polynomial $P$ with small real coefficients let
+$g(x)=e^{\ii P(x)}$ and $G=\int_{-1}^1 g UU^{\mathsf T}$.
+The matrix is within $1/2$ of the identity in operator norm after
+shrinking the coefficients. By the Gram identity the characteristic
+function for the perturbed ensemble equals
+\[
+ \det G\,\frac{\det(I+G^{-1}\int_\Omega g\,\delta w\,UU^{\mathsf T})}
+                    {\det(I+E_++E_-)} .
+\]
+The two perturbations inside the last determinants differ by $o(1)$
+in trace norm. In fact for $|y|\le R$ at either edge,
+$\|(G-g(x)I)U(x)\|=o_R(k)$. For polynomial $g$ of fixed degree $l$
+all but the top $l$ coordinates vanish by exact polynomial expansion
+in the Legendre basis. Each remaining coordinate is $O_{l,R}(\sqrt k)$
+by bandedness of multiplication by a polynomial and the previous
+edge estimate, also for the fixed number of degrees above $k$.
+Uniform polynomial approximation on $\Omega$ proves the assertion
+for $g$. On the tails use the trace bound as in \eqref{eq:gramedge}.
+Thus the joint characteristic functions of any fixed finite set
+of $X_j$ under the two laws differ by $o(1)$ near zero.
+
+\paragraph{Exponential integrability.}
+We give details so that only bounded tests have been used in the
+preceding comparison. For $\|X\|_\delta^2=\sum_{j\ge1}e^{-\delta j}X_j^2$
+and small fixed $\delta>0$, choose $p>1$ close to one and $b>0$
+small. The proof of \eqref{eq:tilt} applied to the coefficient matrix
+$pW+2b\diag(e^{-\delta j})$ shows
+\begin{equation}\label{eq:strength}
+ \sup_k\mathbb E^0_k
+     \exp\{pX^{\mathsf T}WX+2b\|X\|_\delta^2\}<\infty .
+\end{equation}
+Only exponential decay and the strict spectral gap of $I-M$ were
+used there. The same holds for $p=0$ with $b$ small.
+Take $\eta$ small enough that
+$\sup_{x\in\Omega}\sum e^{-\delta j}T_j(x)^2<\infty$.
+
+To extend the bounds to $\mathbb P_k^w$, bound the interior weight
+by one and sum the unnormalized integral over the number $m$ of
+exterior points in $\Omega$. For prescribed distinct exterior points
+the conditional law on the inside under this enlarged weight is the
+projection ensemble for the subspace of polynomials of degree $<k$
+vanishing at those points. Indeed its basis consists of degree
+$<k-m$ polynomials multiplied by the polynomial with those $m$
+roots. By stochastic domination for nested projections
+\cite[Sec.~3]{Lyons}, it can be coupled to the ordinary $k$-point
+Legendre ensemble as a subset. Adding back $m$ exterior points
+therefore changes $\|X-X^{\rm Legendre}\|_\delta$ by at most $C m$
+in the sense that their distance is at most $Cm$. Since $W$ is
+bounded as a bilinear form in this weighted norm for small $\delta$,
+Young's inequality and \eqref{eq:strength} bound the conditional
+expectation of $\exp\{p X^{\mathsf T}W X+b\|X\|_\delta^2\}$ by
+$C\exp(C_b m^2)$. This argument works also with $p=0$.
+The exterior mass at count $m$, divided by the original hard-interval
+integral, is $e_m(E_{\rm out})$ with
+$E_{\rm out}=\int_{\Omega\setminus[-1,1]}w_k UU^{\mathsf T}$,
+by the Gram identity with an extra variable marking exterior points.
+These masses satisfy
+\begin{equation}\label{eq:outtail}
+ e_m(E_{\rm out})\le C\exp[-c_1m^2\log(2+m)]
+\end{equation}
+with positive constants independent of $k$. In fact the first $l$
+Taylor coefficients of $U$ at each endpoint span a space of
+dimension at most $2l$. Outside this space the residual trace
+is bounded by
+\[
+ C\int_0^\infty e^{-d y}
+  \left(\sum_{j\ge l}\frac{y^j}{(j!)^2}\right)^2\dd y
+ \le C\frac{C_1^{2l}(2l)!}{(l!)^4},
+\]
+using the exponential majorant above after factoring out
+$y^l/(l!)^2$. This is at most $\exp(-c_2 l\log l)$ for large $l$.
+At least $\lceil m/2\rceil$ indices in any $m$-subset exceed
+$2\lfloor m/4\rfloor$. Bounding their elementary sum by the
+corresponding power of this tail trace, and the rest by the full
+trace, gives \eqref{eq:outtail}. Thus the conditional bounds sum
+uniformly over $m$, and the denominator is bounded below by
+\eqref{eq:gramedge}. This proves exponential integrability for the
+two laws with either $p>1$ or $p=0$.
+
+The bound for $p=0$ ensures tightness of all finite collections
+and analyticity of their limiting characteristic functions. Thus
+agreement near zero implies equality of all subsequential laws for
+the two ensembles, taken along a common subsequence. Exponential
+decay of $W$ and tightness of $\|X\|_\delta$ allow truncation of the
+quadratic form with an error tending to zero in probability uniformly
+in $k$. The $p>1$ bound supplies uniform integrability of its exponential.
+This proves \eqref{eq:indep} without assuming independence of the
+linear statistics and endpoint process.
+
+\subsection{Return to the physical filling}
+The restriction to $c\chi(\Omega)$ has negligible cost. For any
+positive filling measure the integral $J_k$ relative to the
+unnormalized product measure has pair factors at most one.
+The contribution with at least one point beyond this larger interval
+is at most $k\mu_{\rm out}(\bR)J_{k-1}$ with the unrestricted
+$J_{k-1}$. Here $\mu_{\rm out}(\bR)\le C e^{-d' k^2}$ by the exterior
+energy gap and the quadratic tail. Uniformly $J_k/J_{k-1}\ge
+C_0e^{-C_1 k}$ by integrating the last point against a uniform
+probability on a fixed interior interval and applying Jensen, since
+$\int_{\bR} V_c<\infty$ and $f_{T_k}$ is bounded below there.
+Hence the relative error vanishes. In \eqref{eq:transfer} the
+estimate of the eigenvalue tails is uniform by the same interior
+rank approximation on the larger compact interval, retaining
+the exterior mass in the trace bound. The determinants $D_0$ converge.
+On $\Omega$ the exact change of variables \eqref{eq:jacobi} still
+holds with the extra weight $\prod w_k(x_i)$, since the analytic
+identity for $W$ continues across the endpoints. Combining the
+one-body ratio \eqref{eq:gramedge}, \eqref{eq:indep} and the strictly
+positive limit \eqref{eq:tilt} proves \cref{thm:edge}.

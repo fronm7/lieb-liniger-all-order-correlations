@@ -1,0 +1,263 @@
+\section{Algebraic tails and a quench prediction}\label{sec:power}
+In a stationary state after an interaction quench, or in a gas
+subject to atom losses, the rapidity distribution may have algebraic
+tails \cite{Quench,Loss}. These are tails of Bethe rapidities, not the
+short-distance tail of the momentum distribution. They change even
+the leading scale of the logarithm of a contact.
+
+\begin{theorem}\label{thm:power}
+Suppose $|p|^\alpha f(p)\to d_\pm$ at the two ends of the line,
+where $\alpha>1$, $d_\pm\ge0$ and $d_++d_->0$. Set
+\[
+ B_\alpha=\frac{c^{1/\alpha-1}
+                 (d_+^{1/\alpha}+d_-^{1/\alpha})}{2\sin(\pi/\alpha)} .
+\]
+Then
+\begin{align}
+ \frac{g_{k+1}}{g_k}&\sim\frac{B_\alpha^\alpha}{n} k^{2-\alpha},
+ \label{eq:powerRatio}\\
+ \log g_k&=(2-\alpha)\log k!+
+                  k\log(B_\alpha^\alpha/n)+o(k).
+ \label{eq:power}
+\end{align}
+\end{theorem}
+In particular a symmetric tail $d/p^4$ gives
+$k^2 g_{k+1}/g_k\to 4d/(c^3 n)$.
+For the stationary rapidity law following the ideal-condensate
+quench to finite repulsion, \cite[Appendix~B, Eq.~(B1)]{Quench}
+gives $2\pi\rho_{\rm p}(p)\sim n^2c^2/p^4$.
+Since $f=2\pi\rho_{\rm p}/(1+\phi*\rho_{\rm p})$ and the convolution
+vanishes at infinity, this yields a particularly simple test,
+\begin{equation}\label{eq:quench}
+ \boxed{\displaystyle
+ \lim_{k\to\infty} k^2\,\frac{g_{k+1}^{\rm quench}}{g_k^{\rm quench}}
+ =\frac4\gamma.}
+\end{equation}
+The prediction concerns the stationary representative filling, taking
+the thermodynamic limit at each fixed $k$. The estimate need not be
+uniform in the time after a quench or as the tail amplitude vanishes.
+
+\begin{proof}
+First put $Z(z)=\det(I+zcA)$ for $z>0$. We prove
+\begin{equation}\label{eq:weyl}
+ \log Z(z)\sim \alpha B_\alpha z^{1/\alpha}.
+\end{equation}
+Set $R=(cz)^{1/\alpha}$, $x=p/R$, $\delta=c/R$.
+Interchanging the factors of the determinant after dilation gives
+$Z=\det(I+T_\delta(w_R))$ with $w_R(x)=R^\alpha f(Rx)$ in the
+notation of \eqref{eq:pressure}. On $|x|>\eta>0$ these converge
+in $L^1$ to $d_{\operatorname{sgn} x}|x|^{-\alpha}$.
+
+It remains to bound the central region, since the limiting weight
+is not integrable at zero. The log determinant for the whole weight
+is between the log determinant for a restriction and the sum for
+disjoint pieces. This follows from monotonicity and
+$\det(I+U+V)\le\det(I+U)\det(I+V)$ for nonnegative trace-class
+$U,V$, by factoring $I+U$ and cycling the factors of the remainder.
+In the original $p$ variable partition $|p|\le\eta R$ into unit cells
+indexed by integers $j$. Points in a common cell have pair factor at
+most $q=1/(1+c^2)<1$. By the Cauchy series the log contribution of
+each cell is bounded by
+\[
+ \log\sum_{m\ge0}\frac{v_j^m}{m!}q^{m(m-1)/2}
+ \ \le C_c(1+\log_+^2 v_j),\qquad
+ v_j\le C R^\alpha(1+|j|)^{-\alpha}.
+\]
+This follows by completing a square, with the zero-weight case
+interpreted separately. After division by $R$ the total central cost
+has upper limit $O(\eta(1+|\log\eta|^2))$, tending to zero.
+Equation \eqref{eq:pressure} thus applies after removing the cutoff.
+Finally
+$\int_0^\infty\log(1+a x^{-\alpha})\dd x=
+\pi a^{1/\alpha}/\sin(\pi/\alpha)$ by integration by parts.
+The extra integral over $t$ in $\mathfrak p$ gives $\alpha$,
+which proves \eqref{eq:weyl}.
+
+By \eqref{eq:ordered}, replacing $Z$ by the product
+$\mathcal G(z)=\prod_j(1+z\lambda_j)$ changes its log by a bounded
+amount. Let $N_z$ be a sum of independent Bernoulli variables with
+means $p_j=z\lambda_j/(1+z\lambda_j)$. Its mean is
+$\partial_{\log z}\log\mathcal G(z)\sim B_\alpha z^{1/\alpha}$,
+by convexity and difference quotients at $ze^{\pm h}$ followed by
+$h\downarrow0$. The variance is
+$\sum p_j(1-p_j)\sim B_\alpha z^{1/\alpha}/\alpha$.
+Indeed the derivative of the mean in $z$ is decreasing, so the same
+argument now uses ordinary concavity of the mean as a function of $z$.
+Choose $z=z_k$ with mean $k$. Then $z_k\sim(k/B_\alpha)^\alpha$
+and the variance $V$ tends to infinity.
+
+For $l=0,1$, $\Pr(N_{z_k}=k+l)\sim(2\pi V)^{-1/2}$.
+For completeness the centered characteristic function has modulus
+at most $\exp(-2V\sin^2(t/2))$. At $t=u/\sqrt V$ its logarithm is
+$-u^2/2+O(|u|^3/\sqrt V)$ for bounded $u$, by the sum of third absolute
+centered moments, which is at most $V$. Fourier inversion and dominated
+convergence prove the assertion. Taking the ratio of the two
+probabilities proves $e_{k+1}(\lambda)/e_k(\lambda)\sim z_k^{-1}$.
+Equation \eqref{eq:spec} proves \eqref{eq:powerRatio} and summing
+logarithms proves \eqref{eq:power}.
+\end{proof}
+\subsection{Strong coupling after the condensate quench}
+One can also reverse the order of the two large-parameter limits in
+\eqref{eq:quench}. The following leading coefficient reproduces
+the two- and three-body terms in \cite[Fig.~2]{Quench}.
+\begin{theorem}\label{thm:strongquench}
+For each fixed positive integer $k$, the ideal-condensate stationary
+state at strong final repulsion satisfies
+\begin{equation}\label{eq:strongQ}
+ g_k^{\rm quench}\sim \frac{16^{k-1}}{(2k-1)!}\,\gamma^{1-k}.
+\end{equation}
+In particular the first values for $k=2,3,4$ are
+$8/(3\gamma)$, $32/(15\gamma^2)$ and $256/(315\gamma^3)$.
+\end{theorem}
+\begin{proof}
+Use $x=p/c$ and $\tau=n/c$. The filling in
+\cite[Eq.~(28)]{Quench} is $f_\tau=a_\tau/(1+a_\tau)$, with
+\begin{equation}
+ a_\tau(x)=\sum_{j\ge1}\binom{2j}{j-1}
+              \prod_{\ell=0}^{j}\frac{\tau}{x^2+(\ell/2)^2}
+  =\frac{\tau^2(1+O(\tau))}{x^2(x^2+1/4)} .
+\end{equation}
+The relative error is uniform by the bound on successive ratios.
+Thus $\tau^{-1} f_\tau(x)\dd x/(2\pi)\to\delta_0$ weakly
+by setting $x=\tau y$ and using the integrable bound
+$C/(1+y^2)$. In particular $\Tr\Phi=O(\tau)$ and the two bounds
+following \cref{thm:reduce} are asymptotically identical.
+
+In $J_k$ distinguish the variable of smallest absolute value, say
+$x_1$. There are $k$ possible choices. For $i>1$,
+$V_1$ contributes the factor
+$(x_i-x_1)^2/(1+(x_i-x_1)^2)\le4 x_i^2/(1+x_i^2)$.
+After setting $x_1=\tau y$ and extracting $c^k\tau^{2k-1}$,
+dominated convergence yields
+\begin{align}
+ \frac{J_k}{c^k\tau^{2k-1}}&\longrightarrow k\,I_{k-1},\\
+ I_m&=\int_{\bR^m}\prod_{i<j}\frac{(x_i-x_j)^2}{1+(x_i-x_j)^2}
+           \prod_i\frac{\dd x_i}{2\pi (x_i^2+1/4)(x_i^2+1)}.
+ \label{eq:Im}
+\end{align}
+This step keeps a single central rapidity, while the other variables
+have an integrable limiting weight. To evaluate $I_m$ use Laplace
+factorization of the Cauchy determinant. Then $I_m=m!\,e_m(K)$
+where $K$ on the positive half-line has kernel
+\[
+ e^{-(s+t)/2}\left(\tfrac43 e^{-|s-t|/2}-\tfrac23 e^{-|s-t|}\right).
+\]
+The bracket is the Fourier transform of the rational weight including
+$1/(2\pi)$ in \eqref{eq:Im}. It is the whole-line Green kernel of
+$L=(-\partial_s^2+1/4)(-\partial_s^2+1)$.
+We compute the entire function $\det(I-zK)$ directly.
+
+A zero of this determinant corresponds to a nonzero solution of
+$Ly=z e^{-s} y$ on $s>0$, decaying at $+\infty$ and matching a
+decaying solution of $Ly=0$ on $s<0$ through the third derivative.
+Indeed the whole-line Green integral gives both directions, with
+eigenfunction $e^{-s/2}y$ for $K$. On the left the two allowed modes
+give the conditions $(\partial_s-1/2)(\partial_s-1)y=0$ at $0$
+and the same for its derivative. On the right the two decaying
+solutions are the convergent series
+\[
+ y_a(s)=\sum_{j\ge0}
+ \frac{z^j e^{-(j+a)s}}
+ {\prod_{\ell=1}^j ((\ell+a)^2-1/4)((\ell+a)^2-1)},\qquad
+ a=1/2,1 .
+\]
+This follows by substitution. They span the decaying space since
+the equation is regular singular in $e^{-s}$ at zero, with exponents
+$\pm1/2,\pm1$. There are two negative exponents and the displayed
+solutions have independent positive exponents.
+
+Let $F(z)$ be the $2\times2$ determinant of the two boundary
+conditions on these solutions divided by its value at zero. Then
+$F=\det(I-zK)$. We give details of the possible multiplicity and
+normalization issues. Any zero is real positive by positivity of $K$,
+and multiplicity on the operator side equals the nullity of the boundary
+matrix. A zero of the matrix determinant of order greater than its
+nullity would give a nonzero null vector and a first-order correction
+to that vector solving the boundary conditions to order two.
+This follows by taking a Schur complement of a nonsingular minor.
+Differentiation of the corresponding solution would then give a
+decaying function $\dot y$ with
+$(L-z e^{-s}\ones_{s>0})\dot y=e^{-s}\ones_{s>0}y$ on the line.
+Here the solutions and their derivatives extend to the left by
+matching their values and first derivatives. Pairing with $y$ gives
+the contradiction $0=\int_0^\infty e^{-s}|y|^2\dd s$.
+Thus multiplicities agree. The convergent series have entire order
+at most $1/4$ in $z$ by their factorial denominators, as does their
+boundary determinant. Its genus-zero factorization is therefore the
+trace-class product with value one at zero.
+
+For clarity the normalized boundary coefficient of mode $a=1/2$
+at degree $j$ is $A_j=16^j/[(2j)!(2j+1)!]$, and that of mode
+$a=1$ is $B_j=2\cdot16^j/[(2j+1)!(2j+2)!]$. These expressions
+follow by taking the ratio of successive coefficients after applying
+$(\partial_s-1/2)(\partial_s-1)$. Hence
+\[
+ [z^m]F=\sum_{j+l=m}(1+2l-2j)A_j B_l
+ =\frac{(-16)^m}{(2m+1)!\,(m+1)!^2}.
+\]
+To check the last convolution put $N=2m+1$ and $r=2j$.
+After extracting $2\cdot16^m/[N!(N+2)!]$ the sum is
+$\sum_{r\ {\rm even}}(N-2r)\binom Nr\binom{N+2}{r+1}$.
+Reflection $r\mapsto N-r$ makes this half the alternating sum.
+That sum is the coefficient of $x^{N+1}$ in
+$N(1+x)^3(1-x^2)^{N-1}$, which gives the result.
+As $I_m=m!(-1)^m[z^m]F$, substitution in \eqref{eq:Im}
+and \eqref{eq:transfer} proves \eqref{eq:strongQ}.
+\end{proof}
+Consequently $\gamma k^2g_{k+1}/g_k$ has both iterated limits
+equal to four for the quench state. No uniform exchange for general
+joint paths is inferred here.\subsection{Uniformity in the final coupling}
+\begin{theorem}
+For every fixed $\gamma_0>0$ the stationary condensate quench satisfies
+\[
+ \lim_{k\to\infty}\sup_{\gamma\ge\gamma_0}
+ \left|\frac{\gamma k^2 g_{k+1}}{4g_k}-1\right|=0 .
+\]
+The thermodynamic limit is taken first. This does not assert uniform
+relative accuracy of the fixed-order formula for $g_k$ itself.
+\end{theorem}
+\begin{proof}
+Put $\tau=1/\gamma$ and work in units $c=1$, so $n=\tau$.
+Write $A_\tau$ for the operator in \eqref{eq:kernels}. Remove its
+positive rank-one kernel $A(x,0)A(0,y)$ as in \cref{thm:reduce}.
+After division by $\tau^2$ the residual has the same nonzero spectrum
+as a unit-scale Cauchy operator with filling
+\[
+ w_\tau(x)=\frac{x^2 f_\tau(x)}{\tau^2(1+x^2)} .
+\]
+This follows by absorbing the two conjugate factors $\chi_0$ into
+the measure. Here a weight greater than one is allowed for this
+auxiliary positive operator. Uniformly for $0<\tau\le1/\gamma_0$,
+$w_\tau\le C/(1+x^4)$ and $x^4 w_\tau(x)\to1$ at both infinities.
+Indeed the ratio of successive terms of $a_\tau$ is bounded by
+$C_{\gamma_0}/(x^2+(j+1)^2)$, so the sum divided by its first term
+is bounded and equals $1+O_{\gamma_0}(x^{-2})$ at infinity.
+
+Let $H_\tau(z)$ be the log determinant of identity plus $z$ times
+this scaled residual. The proof of \eqref{eq:weyl} gives uniformly
+$H_\tau(z)\sim4\sqrt2\,z^{1/4}$ as $z\to\infty$.
+Indeed outside the scaled central interval the weights converge in
+$L^1$ uniformly by the tail estimate, and the cell bound inside uses
+only the common envelope. Convex differences in $\log z$ therefore
+give $zH_\tau'(z)\sim\sqrt2\,z^{1/4}$ uniformly.
+
+For the full spectrum $\lambda_j/\tau^2$ define the Bernoulli mean
+$m_\tau(z)=\sum_j z\lambda_j/(\tau^2+z\lambda_j)$.
+Restoring the rank-one term increases the residual mean by at most
+one by eigenvalue interlacing. Replacing the eigenvalues of $A_\tau$
+by $\lambda_j$ increases it by at most $-\log D_0/4$ by
+\eqref{eq:ordered}, since the logistic function has slope at most
+$1/4$. This bound is uniform. The filling series increases with
+$\tau$, so the maximal filling has finite mass and a row-sum bound
+$\eta<1$ valid throughout. Thus $-\log D_0\le\Tr\Phi/(1-\eta)$
+is bounded. In particular the possibly large first eigenvalue does
+not require a bound on $\log(1/\tau)$.
+
+Consequently $m_\tau(z)\sim\sqrt2\,z^{1/4}$ uniformly and concavity
+in $z$ gives $z m_\tau'(z)\sim m_\tau(z)/4$ by difference quotients.
+At mean $k$ the saddle is $z_k\sim k^4/4$ and the variance is
+asymptotic to $k/4$. The Fourier inversion argument above is uniform
+because its bounds depend only on the variance. Hence
+$e_{k+1}(\lambda)/e_k(\lambda)\sim\tau^2/z_k$ uniformly.
+Multiplying by $(k+1)^2/\tau$ proves the result.
+\end{proof}

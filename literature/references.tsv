@@ -1,0 +1,16 @@
+﻿key	doi	title	authors	journal	volume	page	date
+LL	10.1103/physrev.130.1605	Exact Analysis of an Interacting Bose Gas. I. The General Solution and the Ground State	Elliott H. Lieb, Werner Liniger	Physical Review	130	1605-1616	{'date-parts': [[1963, 5, 15]]}
+YY	10.1063/1.1664947	Thermodynamics of a One-Dimensional System of Bosons with Repulsive Delta-Function Interaction	C. N. Yang, C. P. Yang	Journal of Mathematical Physics	10	1115-1122	{'date-parts': [[1969, 7, 1]]}
+P	10.1088/1742-5468/2011/11/p11017	Local correlations in the 1D Bose gas from a scaling limit of the XXZ chain	Balázs Pozsgay	Journal of Statistical Mechanics: Theory and Experiment	2011	P11017	{'date-parts': [[2011, 11, 18]]}
+BP	10.1088/1742-5468/aaeb48	From the sinh-Gordon field theory to the one-dimensional Bose gas: exact local correlations and full counting statistics	Alvise Bastianello, Lorenzo Piroli	Journal of Statistical Mechanics: Theory and Experiment	2018	113104	{'date-parts': [[2018, 11, 1]]}
+BPC	10.1103/physrevlett.120.190601	Exact Local Correlations and Full Counting Statistics for Arbitrary States of the One-Dimensional Interacting Bose Gas	Alvise Bastianello, Lorenzo Piroli, Pasquale Calabrese	Physical Review Letters	120	190601	{'date-parts': [[2018, 5, 10]]}
+R	10.1088/1751-8121/ae6428	The Lieb–Liniger model	Zoran Ristivojevic	Journal of Physics A: Mathematical and Theoretical	59	373001	{'date-parts': [[2026, 9, 16]]}
+HP	10.1103/physreve.103.042121	Integrability breaking in the one-dimensional Bose gas: Atomic losses and energy loss	A. Hutsalyuk, B. Pozsgay	Physical Review E	103	042121	{'date-parts': [[2021, 4, 13]]}
+pan	10.1103/hpfw-sfw1	Local Properties of the Rapidity Distribution in the Lieb-Liniger Model	Miłosz Panfil, Zoran Ristivojevic	Physical Review Letters	135	020408	{'date-parts': [[2025, 7, 11]]}
+dif	10.1103/physreva.106.062216	Method of difference-differential equations for some Bethe-ansatz-solvable models	Zoran Ristivojevic	Physical Review A	106	062216	{'date-parts': [[2022, 12, 26]]}
+GS	10.1088/1367-2630/5/1/379	Local correlations in a strongly interacting one-dimensional Bose gas	D M Gangardt, G V Shlyapnikov	New Journal of Physics	5	79-79	{'date-parts': [[2003, 6, 18]]}
+Strong	10.1088/1367-2630/18/5/055014	Higher-order local and non-local correlations for 1D strongly interacting Bose gas	EJKP Nandani, Rudolf A Römer, Shina Tan, Xi-Wen Guan	New Journal of Physics	18	055014	{'date-parts': [[2016, 5, 26]]}
+BDD	10.21468/scipostphys.9.4.044	The effect of atom losses on the distribution of rapidities in the  one-dimensional Bose gas	Isabelle Bouchoule, Benjamin Doyon, Jerome Dubail	SciPost Physics	9	044	{'date-parts': [[2020, 10, 2]]}
+BD	10.1103/physrevlett.126.160603	Breakdown of Tan’s Relation in Lossy One-Dimensional Bose Gases	I. Bouchoule, J. Dubail	Physical Review Letters	126	160603	{'date-parts': [[2021, 4, 23]]}
+quench	10.1103/physreva.89.033601	Solution for an interaction quench in the Lieb-Liniger Bose gas	Jacopo De Nardis, Bram Wouters, Michael Brockmann, Jean-Sébastien Caux	Physical Review A	89	033601	{'date-parts': [[2014, 3, 3]]}
+KKN	10.1016/s0550-3213(99)00393-4	D-particles, matrix integrals and KP hierarchy	Vladimir A. Kazakov, Ivan K. Kostov, Nikita Nekrasov	Nuclear Physics B	557	413-442	{'date-parts': [[1999, 9]]}

@@ -1,0 +1,83 @@
+\section{Generating the answers from ordinary dressed moments}\label{sec:moments}
+The twisted solver is useful for computation. For symbolic work we
+can also eliminate the twist from the operator inverse. Define
+\begin{equation}
+ B(s,t)=\int e^{sp}\,[R e^{t(\cdot)}](p)\dd\mu(p),\qquad
+ B_{ab}=\int p^a h_b(p)\dd\mu(p).
+\end{equation}
+In this section we use compact support or sufficient exponential moments.
+Statements through any finite order can then be extended by truncation
+where the corresponding moments exist.
+\begin{proposition}[Dual determinant]\label{prop:moments}
+For $\sigma=\theta/c$, $\cG(u)$ equals the Fredholm determinant
+\begin{equation}\label{eq:dual}
+ \det\nolimits_{[0,\sigma]}\left(I+B(s,-t)\right),\qquad
+ \text{with measure }2\sin(ct)\dd t .
+\end{equation}
+For real $0\le\theta\le\pi$ this is an ordinary positive measure in the
+integration variable. For power series one integrates along the straight
+segment. In particular $C_k$ is a universal polynomial in $B_{ab}$
+with $a+b\le 2k-2$, with coefficients depending on $c$.
+\end{proposition}
+\begin{proof}
+Conjugate $\cK_\theta$ by $e^{-\theta P/c}$ on the left and its
+inverse on the right. By \eqref{eq:comm} the new kernel is
+\[
+ \Phi-\int_0^\sigma 2\sin(ct)\,
+                 e^{-tP}\ones\otimes e^{tP}\ones\dd t .
+\]
+Factor out $I-\Phi$ from the complementary operator and interchange
+the two factors of the remaining Gram-type integral by
+$\det(I+AB)=\det(I+BA)$. This proves \eqref{eq:dual}.
+The term of Fredholm order $j$ starts at least at $\sigma^{2j}$,
+while $u=c\sigma^2+O(\sigma^4)$. Expand
+$B(s,-t)=\sum B_{ab}s^a(-t)^b/(a!b!)$ to obtain the assertion.
+In fact the determinant vanishes on coincident rows and columns,
+so the $j$th term only starts at $\sigma^{j(j+1)}$.
+\end{proof}
+For example $C_2=2(B_{02}-B_{11})/c$.
+The same power series uses the moment matrix of \cite{Poz,HP},
+without a separate partial fraction computation for each $k$.
+It is an algebraic formula and can be numerically ill conditioned.
+
+\subsection{Reduction to the equation of state}
+We give the corresponding ground-state construction. It packages
+the moment recursions of \cite{Diff,Review} into an ordinary
+differential equation and the determinant \eqref{eq:dual}.
+Write $q=q(n)$ for the Fermi edge and let
+$A_s(n)=B(0,s)$ at density $n$. In this subsection primes on $A_s,q$
+mean density derivatives at fixed $c$. Then
+\begin{align}
+ A_s''&=s^2 q'^2 A_s,\qquad A_s(0)=0,\quad A_s'(0)=1,
+ \qquad q'^2=\frac{\partial_n^2 (E_0/L)}{2n},\label{eq:ODE}\\
+ B(s,t)&=\frac{s A_s A_t'+t A_s' A_t}{s+t}.
+ \label{eq:integrable}
+\end{align}
+The quotient at $s=-t$ is removable. Thus the ground-state energy
+density \emph{as a function of density} fixes the entire hierarchy
+via linear scalar equations, integrations and a coefficient extraction.
+
+To verify these statements use $z_s^\pm=[R e^{s(\cdot)}](\pm q)/Z(q)$,
+$J_s=(z_s^++z_s^-)/2$, $D_s=(z_s^+-z_s^-)/2$.
+Varying endpoints gives $\partial_n B(s,t)=J_sJ_t+D_sD_t$,
+so $A_s'=J_s$. A uniform translation of the interval gives
+$s A_s=Z(q)^2 D_s/\pi$ and hence $D_s=s q'A_s$.
+The endpoint derivative of $[R e^{s(\cdot)}](q)$ with respect to $q$
+is its translation derivative $s[R e^{s(\cdot)}](q)$ plus twice the
+contribution of extending the opposite endpoint, namely
+$r_0(q,-q)[R e^{s(\cdot)}](-q)/\pi$. The reflected equation
+has the opposite translation sign. Upon addition and division by
+$Z(q)$ the terms proportional to $r_0(q,-q)$ cancel against the
+derivative of $Z(q)$. Consequently $J_s'=s q' D_s$.
+This proves the differential equation. The initial data follow from
+the shrinking interval. Differentiating the right side of
+\eqref{eq:integrable} now gives $J_sJ_t+D_sD_t$, proving it by the
+initial condition. The coefficient of $s^2$ in $A_s$ is $E_0/(2L)$,
+which proves the identity for $q'^2$ directly.
+For example with $P_j=B_{0,2j}$ one obtains
+\begin{equation}
+ P_0=n,\qquad P_j''=2j(2j-1)\,q'^2 P_{j-1},\qquad
+ P_j(0)=P_j'(0)=0\quad(j\ge1).
+\end{equation}
+Only $P_j$ with $j\le k-1$ enter $C_k$. One may compute the finitely
+many $B_{ab}$ by formal polynomial division in \eqref{eq:integrable}.

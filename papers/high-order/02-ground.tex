@@ -1,0 +1,292 @@
+\section{Zero temperature. A multiplicative equivalent}\label{sec:zero}
+For the ground state $f=\ones_{[-Q,Q]}$ put $b=Q/c$. Introduce the
+unique $h>0$ determined by
+\begin{equation}\label{eq:theta}
+ b=\max_{0\le v\le\pi/2} X_h(v),\qquad
+ X_h(z)=\frac12\,\frac{\vartheta_4'(z,e^{-h})}{\vartheta_4(z,e^{-h})}.
+\end{equation}
+Let $\rho_*$ be the probability law of $X_h(v)$ for uniform
+$v$ in $[0,\pi]$. Use $\nu$ for the arcsine law on $[-1,1]$,
+and let $\chi$ be the increasing change of variables pushing $\nu$
+to $\rho_*$. Define the real symmetric smooth kernel
+\begin{equation}\label{eq:W}
+ W(t,u)=\log\frac{\chi(t)-\chi(u)}{t-u}
+          -\frac12\log\left(1+(\chi(t)-\chi(u))^2\right).
+\end{equation}
+The diagonal is filled by continuity. For Chebyshev polynomials
+$T_j(\cos v)=\cos(jv)$ let
+\[
+ W_{ij}=4\iint W(t,u)T_i(t)T_j(u)\dd\nu(t)\dd\nu(u),\qquad
+ M_{ij}=\tfrac12\sqrt{ij}\,W_{ij},\qquad i,j\ge1.
+\]
+The constant $C_{\rm L}$ below is universal. In terms of the Barnes
+function, $C_{\rm L}=\sqrt\pi\,G(1/2)^2$. A product definition
+independent of this notation is given in \eqref{eq:leg}.
+\begin{theorem}[Two hard edges]\label{thm:zero}
+At fixed $\gamma=c/n>0$,
+\begin{equation}\label{eq:zero}
+ \boxed{\displaystyle g_k=
+ \frac{C_{\rm L}}{D_0\,\sqrt{\det(I-M)}}\,
+ (k!)^2\gamma^k k^{-1/4}\,e^{-h k^2}
+       \left(1+O_\gamma(k^{-2})\right).}
+\end{equation}
+The operator $M$ on $\ell^2(\mathbb N)$ is trace class and $I-M$
+is strictly positive. In particular
+$-\log g_k=h k^2-2k\log k+(2-\log\gamma)k-\tfrac34\log k+O_\gamma(1)$.
+\end{theorem}
+The power of $k$ is consistent with the two-hard-edge exponent of
+Borot, Guionnet and Kozlowski \cite[Sec.~1.3 and Cor.~7.2]{BGK}.
+The proof below obtains the constant in directly computable form.
+All constants in \eqref{eq:zero} pertain to a single filled interval.
+
+\subsection{Solving the electrostatic problem}
+For a probability measure $\rho$ on $[-b,b]$ let
+$\mathcal E(\rho)=\frac12\iint V_1(x-y)\dd\rho(x)\dd\rho(y)$.
+For later use we record the Fourier identity with
+$\widehat g(\xi)=\int e^{-\ii x\xi}g(x)\dd x$,
+\begin{equation}\label{eq:ft}
+ V_c(x)=\int_0^c\frac{2s}{x^2+s^2}\dd s,\qquad
+ \widehat V_c(\xi)=2\pi\frac{1-e^{-c|\xi|}}{|\xi|}.
+\end{equation}
+Truncate the $s$ integral at the lower end and then pass to the limit.
+This gives a strictly positive quadratic form on nonzero finite signed
+measures of finite energy, and the Fourier expression with possibly
+infinite value for probability measures. In particular the minimizer
+is unique.
+
+\begin{lemma}\label{lem:map}
+The potential $\frac12 V_1*\rho_*$ equals $h$ throughout $[-b,b]$.
+In particular $\min\mathcal E=h$. The law has a positive analytic
+factor multiplying $(b^2-x^2)^{-1/2}$ up to both endpoints.
+\end{lemma}
+\begin{proof}
+We spell out the conformal construction because a factor of two
+in the conductor potential changes the high-order rate.
+The product formula for $\vartheta_4$ \cite{DLMF} gives
+\begin{equation}\label{eq:producttheta}
+ X_h(v)=\sum_{j\ge1}\frac{2r_j\sin(2v)}
+                         {1-2r_j\cos(2v)+r_j^2},
+ \qquad r_j=e^{-(2j-1)h}.
+\end{equation}
+For each $0<v<\pi/2$ this is positive and strictly decreasing in $h$.
+The maximum tends to zero as $h\to\infty$, and to infinity as
+$h\to0$ by taking $v=\pi/4$. This proves existence and uniqueness
+in \eqref{eq:theta}.
+
+The map $F(z)=X_h(z)+\ii/2$ on the open cylinder
+$z\bmod\pi$, $0<\Im z<h$, has one simple pole at $\ii h/2$.
+Quasiperiodicity gives $F(z+\ii h)=F(z)-\ii$. Each horizontal
+boundary therefore traces one of the slits $[-b,b]\pm\ii/2$ in
+both directions. The derivative is elliptic with a single double pole
+per period cell. It has exactly two zeros counted with multiplicity.
+There are already a maximum and a minimum on the real boundary,
+so these are simple and there are no interior critical points.
+The argument principle applied to $F-w$ gives one preimage for
+every finite $w$ off the slits. The vertical sides cancel and each
+horizontal side has zero winding. An interior preimage of a regular
+slit point would give two preimages of nearby off-slit values, by the
+local inverse at the boundary. An interior preimage of an endpoint
+is likewise excluded by openness. Thus $F$ uniformizes the exterior
+of the two slits, including the point at infinity.
+
+The harmonic function $U(F(z))=h-2\Im z$ takes the values $h,-h$
+on the upper and lower conductors and vanishes at infinity.
+Its normal flux in magnitude from the upper conductor is
+$2\dd v$ on the cylinder boundary. Dividing by $2\pi$ and combining
+both faces yields exactly the pushforward of $\dd v/\pi$ by $X_h$.
+The lower charge is the negative translate. Equivalently, applying
+Green's formula on the slit plane gives
+\begin{equation}
+ U(w)=\int\log\left|\frac{w-x+\ii/2}{w-x-\ii/2}\right|\dd\rho_*(x).
+\end{equation}
+There is no endpoint charge since the inverse has only square-root
+branching. One can also verify this representation by matching the
+distributional Laplacians, then using decay at infinity. Evaluating
+on the upper slit proves the constant-potential property.
+Strict positivity in \eqref{eq:ft} proves minimality. On regular
+points the density is the sum of $1/(\pi|X_h'|)$ over the two
+preimages. The two inverse branches at each simple extremum give
+the stated inverse square root times a positive analytic function.
+\end{proof}
+As $b\downarrow0$, \eqref{eq:producttheta} gives
+$h=\log(2/b)+O(b^2)$, also immediate by comparing the energy to the
+ordinary logarithmic energy of the interval. As $b\to\infty$,
+$h\sim\pi/(2b)$. Indeed rescale $x=bt$ in \eqref{eq:ft}.
+Then $b\mathcal E$ tends on square-integrable densities to
+$\pi\int_{-1}^1\rho^2\dd t$, minimized by the uniform probability
+density. For minimizers the lower bound follows by subsequential
+weak compactness and Fatou's lemma in Fourier variables. In physical
+units $Q/c\sim2/\sqrt\gamma$ at weak coupling, hence $h\sim
+\pi\sqrt\gamma/4$. This large-$k$ statement is not uniform near
+the ideal gas.
+
+\subsection{Reduction to fluctuations of Chebyshev statistics}
+By \cref{lem:map}, $\chi$ is analytic with strictly positive derivative
+on the closed interval. At an endpoint this follows by inverting the
+square-root expansions of the two cumulative distribution functions.
+Consequently $W$ is analytic in a complex neighborhood of the square.
+The potential identity and the arcsine potential give
+\[
+ \int W(t,u)\dd\nu(u)=w_0=\log 2-h.
+\]
+In particular $W-w_0=\sum_{i,j\ge1} W_{ij}T_i(t)T_j(u)$ and the
+coefficients decay exponentially in $i+j$. With
+$X_j=\sum_{a=1}^k T_j(t_a)$ for $j\ge1$, $X_0=0$, set
+\[
+ Z_k(s)=\int_{[-1,1]^k}\prod_{a<b}(t_a-t_b)^2
+                \exp(sX^{\mathsf T}W X)\prod_a\dd t_a,\quad 0\le s\le1,
+\]
+where the matrix in the exponent comprises only the positive indices.
+Changing $p=c\chi(t)$ in \eqref{eq:J} gives exactly
+\begin{equation}\label{eq:jacobi}
+ J_k=(c/(2\pi))^k e^{k^2 w_0} Z_k(1).
+\end{equation}
+Here the Jacobian is essential. Its logarithm equals $W(t,t)$ and
+fills precisely the diagonal missing from the pair sum.
+
+The arcsine expansion
+\[
+ -\log|t-u|=\log 2+2\sum_{j\ge1}\frac{T_j(t)T_j(u)}j
+\]
+holds by Abel summation. For any zero-mass signed measure with
+Chebyshev moments $x_j$, its transported quadratic energy is
+$2\sum x_j^2/j-\sum W_{ij}x_i x_j$. Testing finite Chebyshev
+densities and using \eqref{eq:ft} yields $I-M\ge0$.
+If $M$ had eigenvalue one, the eigenvector would have exponentially
+decaying entries, hence would yield an analytic nonzero Chebyshev
+density times $\nu$ of zero energy, impossible. Since $M$ is
+trace class, there is a uniform $\kappa>0$ with
+$I-sM\ge\kappa I$ for $0\le s\le1$.
+
+We next prove
+\begin{equation}\label{eq:tilt}
+ \frac{Z_k(1)}{Z_k(0)}=\det(I-M)^{-1/2}\left(1+O(k^{-2})\right).
+\end{equation}
+This is a quadratic fluctuation estimate. Ordinary weak convergence
+of finitely many linear statistics would not suffice for the
+exponential weight. We include its proof to control that issue.
+\subsection{Uniform bounds and the fluctuation determinant}
+Use $\mathbb E_s$ for the expectation under $Z_k(s)$ and let
+$D=\diag(1,2,\ldots)$. For any sufficiently small fixed $\delta>0$
+and any fixed positive even integer $p$ we show
+\begin{equation}\label{eq:momentbound}
+ H_p(\delta)=\sum_{j\ge1}e^{-\delta j}\|X_j\|_{L^p(\mathbb P_s)}=O(1)
+\end{equation}
+uniformly in $s$ and $k$.
+
+\paragraph{Initial bound.}
+Regularize the arcsine expansion of $-\log|t-u|$ by replacing each
+$T_j(t)$ with $r^j T_j(t)$, $r=e^{-1/k}$, and use the same
+regularization in $W-w_0$. For $t=\cos\theta$, $u=\cos\varphi$,
+the log kernel is the sum of $\log2$ and
+$-\log|1-e^{\ii(\theta\pm\varphi)}|$ for the two signs.
+The smoothed terms use $r^2 e^{\ii(\theta\pm\varphi)}$.
+Since $|1-r^2 e^{\ii v}|\ge r|1-e^{\ii v}|$, each unsmoothed
+term is bounded below by its smoothed value plus $\log r$.
+The smoothed diagonal is $O(\log(2k))$. The analytic kernel changes
+by $O(k^{-1})$ uniformly. Hence the log of the unnormalized density is
+bounded above by
+\[
+ -k^2\log 2+C k\log(2k)-2\kappa\sum_{j\ge1} r^{2j} X_j^2/j.
+\]
+Jensen's inequality against $\nu^{\otimes k}$ gives
+$\log Z_k(s)\ge-k^2\log2-O(k)$, since $\nu$ has finite entropy,
+the off-diagonal mean of $W-w_0$ is zero and its diagonal is bounded.
+Integrating the upper bound with volume $2^k$ and using this lower
+bound gives an exponential tail for $\sum r^{2j}X_j^2/j$ beyond
+$C'k\log(2k)$. It follows that
+$H_p(\delta)=O_p(\sqrt{k\log(2k)})$ for any fixed $\delta>0$.
+
+\paragraph{Integration by parts.}
+Let $h_l(\cos\theta)=\sin\theta\sin(l\theta)$ and put
+$\mathcal D_l=\sum_a h_l(t_a)\partial_{t_a}$.
+The polynomial $h_l$ vanishes at both endpoints. Two elementary
+identities are
+\begin{align}
+ \mathcal D_l X_m &=\tfrac m2(k\delta_{lm}+X_{|m-l|}-X_{m+l}),\\
+ \sum_{a,b}\frac{h_l(t_a)-h_l(t_b)}{t_a-t_b}
+     &=-2kX_l-2\sum_{j=1}^{l-1}X_j X_{l-j}.
+\end{align}
+The diagonal of the second sum means $h_l'$. The first identity follows
+from the product of sines. For the second, expand
+$\sum_{l\ge1}h_l(t)z^l=z(1-t^2)/(1-2tz+z^2)$ in the divided difference,
+using $\sum_{l\ge1}T_l(t)z^l=(tz-z^2)/(1-2tz+z^2)$.
+Writing $Y=(I-s D W/2)X$, the integrated derivative against a
+polynomial test $F$ therefore gives the exact equation
+\begin{align}
+ 2k\,\mathbb E_s(Y_l F)&=\mathbb E_s(\mathcal D_l F+Q_l F),\label{eq:ibp}\\
+ Q_l&=-2\sum_{j=1}^{l-1}X_j X_{l-j}
+    +s\sum_{i,j\ge1}i W_{ij}(X_{|i-l|}-X_{i+l})X_j.\nonumber
+\end{align}
+It also holds for products of the $Y_l$ by uniform convergence at
+fixed $k$. The inverse of $I-sDW/2$ is the identity plus an exponentially
+decaying matrix, uniformly in $s$. Indeed use
+$D^{1/2}(I-sM)^{-1}D^{-1/2}$ and expand the middle inverse as
+$I+sM+s^2 M(I-sM)^{-1}M$. The same inverse on exponentially weighted
+sequences is valid by absolute convergence for small $\delta$.
+
+Take $F=Y_l^{p-1}$ in \eqref{eq:ibp}. Since
+$|\mathcal D_lY_l|\le C k(l+1)$, H\"older's inequality gives
+\[
+ \|Y_l\|_p\le C_p\sqrt{l+1}+k^{-1}\|Q_l\|_p .
+\]
+The convolution in $Q_l$ sums with the weight $e^{-\delta l}$.
+In the other term use
+$\sum_l e^{-\delta l}\|X_{|i-l|}\|_{2p}\le2e^{\delta i}H_{2p}(\delta)$
+and the same bound for $X_{i+l}$. The inverse estimate now yields
+$H_p(\delta)\le C_p(1+k^{-1}H_{2p}(\delta)^2)$.
+The initial bound improves first to $O_p(\log(2k))$, then to
+\eqref{eq:momentbound}.
+
+\paragraph{Covariance.}
+For a tensor indexed by positive integers write $O_\delta(v)$ when
+the sum of absolute entries with weight $e^{-\delta\sum j}$ is
+$O(v)$. Apply \eqref{eq:ibp} with $F=1$, then with
+$F=X_mX_j$. Inverting in the first index gives
+\[
+ \mathbb E_s X_l=O_\delta(k^{-1}),\qquad
+ \mathbb E_s X_l X_m X_j=O_\delta(k^{-1}).
+\]
+For the second assertion the derivatives proportional to $k$ multiply
+first moments. The other terms use \eqref{eq:momentbound} up to $p=4$.
+A polynomial in the indices, or a sum over decompositions of a fixed
+index, is absorbed by applying the bounds first at $\delta/2$.
+Taking $F=X_m$ then gives
+\[
+ \mathbb E_s XX^{\mathsf T}
+ =\tfrac14(I-sDW/2)^{-1}D+O_\delta(k^{-2}),
+\]
+because the linear and cubic terms on the right have expectations
+$O_\delta(k^{-1})$. Contracting with $W$ yields
+\[
+ \partial_s\log Z_k(s)
+ =\tfrac12\Tr\big(M(I-sM)^{-1}\big)+O(k^{-2}).
+\]
+Integration proves \eqref{eq:tilt}.
+
+\paragraph{The reference integral.}
+Orthogonalizing monomials by the monic Legendre polynomials gives
+\begin{equation}\label{eq:leg}
+ Z_k(0)=k!(2\pi)^k\,2^{-k^2}
+ \prod_{j=1}^k\frac{\Gamma(j)^2}{\Gamma(j-1/2)\Gamma(j+1/2)}
+ =k!(2\pi)^k\,2^{-k^2} k^{-1/4} C_{\rm L}(1+O(k^{-2})).
+\end{equation}
+In fact the logarithm of the $j$th factor is
+$-1/(4j)-1/(8j^2)+O(j^{-3})$. Summation cancels the $1/k$
+term and defines $C_{\rm L}$ as the limit of the product times $k^{1/4}$.
+The Barnes form follows from $G(z+1)=\Gamma(z)G(z)$ and the
+large-argument expansion \cite{DLMF}. Combining
+\eqref{eq:leg}, \eqref{eq:tilt}, \eqref{eq:jacobi} and
+\eqref{eq:transfer} proves \cref{thm:zero}.
+
+\begin{corollary}[Curvature in the order]\label{cor:ratio}
+At zero temperature,
+\begin{equation}
+ \frac{g_{k+1}}{g_k}=\gamma(k+1)^2 e^{-(2k+1)h}
+       \left(1-\frac1{4k}+O_\gamma(k^{-2})\right),\qquad
+ \lim_{k\to\infty}\frac{k^2 g_{k+1}g_{k-1}}{(k+1)^2 g_k^2}=e^{-2h}.
+\end{equation}
+\end{corollary}
+This gives a test of the rate which eliminates the fluctuation
+determinant and $D_0$. A small $h$ gives a long crossover before
+the fixed-$\gamma$ asymptotic applies.

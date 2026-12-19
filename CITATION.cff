@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the research note and identify the project credit owner as 6.3Astra."
+title: "Local correlations in the repulsive Lieb-Liniger gas"
+authors:
+  - name: "6.3Astra"
+type: software
+version: "0.1.0"
+date-released: 2026-12-19

@@ -1,0 +1,141 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,bm,booktabs,graphicx,enumitem}
+\usepackage[margin=25mm,headheight=15pt]{geometry}
+\usepackage[svgnames]{xcolor}
+\usepackage{microtype,fancyhdr,hyperref,cleveref}
+\definecolor{ink}{HTML}{152C42}
+\definecolor{teal}{HTML}{006B69}
+\definecolor{muted}{HTML}{405A73}
+\hypersetup{colorlinks,linkcolor=teal,citecolor=teal,urlcolor=teal,pdfauthor={6.3Astra},pdftitle={Local correlations of the repulsive Lieb--Liniger gas from a single determinant}}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\color{muted}REPULSIVE LIEB--LINIGER GAS}
+\rhead{\small\color{muted}LOCAL CORRELATIONS}
+\cfoot{\small\color{muted}\thepage}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlist{nosep,leftmargin=1.6em}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\bR}{\mathbb R}
+\newcommand{\bC}{\mathbb C}
+\newcommand{\cF}{\mathcal F}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\cK}{\mathcal K}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cR}{\mathcal R}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cW}{\mathcal W}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\ones}{\mathbf 1}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\Doi}[1]{\href{https://doi.org/#1}{doi:\,#1}}
+\newcommand{\Arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:\,#1}}
+\allowdisplaybreaks[2]
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{teal}\bfseries RESEARCH NOTE}\hfill{\small\color{muted}19 December 2026 \enspace / \enspace v0.1.0}
+\par\medskip
+\noindent{\LARGE\bfseries\color{ink} Local correlations of the repulsive\\[3pt] Lieb--Liniger gas from a single determinant\par}
+\medskip
+\noindent{\large\color{muted}An all-order identity, a positive spectrum and thermal response\par}
+\medskip\noindent{\small Credit owner: 6.3Astra \enspace / \enspace CC BY 4.0 \hfill Research draft, not peer reviewed}\par\bigskip
+
+\begin{abstract}
+\noindent
+We give a common Fredholm determinant for two prescriptions for arbitrary
+local $k$-body correlations in the repulsive Lieb--Liniger model. A finite
+column-replacement identity follows from a Cauchy--Vandermonde
+expansion and scalar residue induction. A rank-one commutator then
+gives the recursion obtained from the nonrelativistic sinh-Gordon limit.
+The generating function has only negative zeros, with a trace-class
+product that bounds all contacts. At fixed density the coefficient of
+$T^2$ in each contact is determined by a second density derivative of
+its ground-state value. We also give a fourth-order temperature prescription,
+a finite-size counterpart, an all-order reduction for the direct energy
+loss, and a weak-coupling argument controlling the singular edges.
+\end{abstract}
+\section*{I. Algebraic identity}
+\input{01-problem}
+\input{02-matrix}
+\input{03-continuum}
+\clearpage
+\section*{II. Physical consequences}
+The identity is now established. We next ask what the spectrum of the common determinant implies for particle coincidences in a single thermodynamic state.
+\input{04-spectrum}
+\input{05-response}
+\input{06-insertions}
+\input{07-moments}
+\input{08-weak}
+
+\begin{thebibliography}{99}
+\bibitem{LL}
+E. H. Lieb and W. Liniger, Exact analysis of an interacting Bose gas. I.
+The general solution and the ground state,
+\emph{Phys. Rev.} \textbf{130}, 1605 (1963).
+\Doi{10.1103/PhysRev.130.1605}.
+\bibitem{YY}
+C. N. Yang and C. P. Yang, Thermodynamics of a one-dimensional system
+of bosons with repulsive delta-function interaction,
+\emph{J. Math. Phys.} \textbf{10}, 1115 (1969).
+\Doi{10.1063/1.1664947}.
+\bibitem{Review}
+Z. Ristivojevic, The Lieb--Liniger model,
+\emph{J. Phys. A} \textbf{59}, 373001 (2026).
+\Doi{10.1088/1751-8121/ae6428}, \Arx{2604.24784}, Secs.~13.4--13.5.
+\bibitem{Poz}
+B. Pozsgay, Local correlations in the 1D Bose gas from a scaling limit
+of the XXZ chain, \emph{J. Stat. Mech.} P11017 (2011).
+\Doi{10.1088/1742-5468/2011/11/P11017}, \Arx{1108.6224}.
+\bibitem{BPC}
+A. Bastianello, L. Piroli and P. Calabrese,
+Exact local correlations and full counting statistics for arbitrary
+states of the one-dimensional interacting Bose gas,
+\emph{Phys. Rev. Lett.} \textbf{120}, 190601 (2018).
+\Doi{10.1103/PhysRevLett.120.190601}, \Arx{1802.02115}.
+\bibitem{BP}
+A. Bastianello and L. Piroli, From the sinh-Gordon field theory to
+the one-dimensional Bose gas. Exact local correlations and full
+counting statistics, \emph{J. Stat. Mech.} 113104 (2018).
+\Doi{10.1088/1742-5468/aaeb48}, \Arx{1807.06869}.
+\bibitem{HP}
+A. Hutsalyuk and B. Pozsgay, Integrability breaking in the one-dimensional
+Bose gas. Atomic losses and energy loss,
+\emph{Phys. Rev. E} \textbf{103}, 042121 (2021).
+\Doi{10.1103/PhysRevE.103.042121}, \Arx{2012.15640}.
+\bibitem{Diff}
+Z. Ristivojevic, Method of difference-differential equations for some
+Bethe-ansatz-solvable models,
+\emph{Phys. Rev. A} \textbf{106}, 062216 (2022).
+\Doi{10.1103/PhysRevA.106.062216}, \Arx{2212.07480}.
+\bibitem{PR}
+M. Panfil and Z. Ristivojevic, Local properties of the rapidity
+distribution in the Lieb--Liniger model,
+\emph{Phys. Rev. Lett.} \textbf{135}, 020408 (2025).
+\Doi{10.1103/hpfw-sfw1}, \Arx{2410.12986}.
+\bibitem{GS}
+D. M. Gangardt and G. V. Shlyapnikov, Local correlations in a strongly
+interacting one-dimensional Bose gas,
+\emph{New J. Phys.} \textbf{5}, 79 (2003).
+\Doi{10.1088/1367-2630/5/1/379}, \Arx{cond-mat/0304159}.
+\bibitem{Strong}
+E. J. K. P. Nandani, R. A. R\"omer, S. Tan and X.-W. Guan,
+Higher-order local and non-local correlations for 1D strongly
+interacting Bose gas, \emph{New J. Phys.} \textbf{18}, 055014 (2016).
+\Doi{10.1088/1367-2630/18/5/055014}, \Arx{1602.02494}.
+\end{thebibliography}
+\end{document}

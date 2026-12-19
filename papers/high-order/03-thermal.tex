@@ -1,0 +1,273 @@
+\section{Fixed positive temperature}\label{sec:thermal}
+We allow any filling satisfying
+\begin{equation}\label{eq:tail}
+ \log f(p)=-p^2/T+\nu/T+\zeta(p),\qquad
+ \|\zeta\|_\infty<\infty,\qquad\zeta(p)\to0\quad(|p|\to\infty)
+\end{equation}
+at fixed $T>0$. For the Yang--Yang gas \cite{YY}, $\nu$ is the
+chemical potential. Indeed the convolution correction to $p^2-\nu$
+in the pseudoenergy is bounded and tends to zero, and the Fermi
+denominator changes the log by a bounded term tending to zero.
+A rapidity boost of such a filling has the same contacts.
+Define
+\begin{equation}\label{eq:constants}
+ a=(3\pi/2)^{1/3},\qquad E_0=3a^2/5,\qquad
+ D_*=\frac{a^4}{2\pi^2},\qquad E_2=\frac1{12}-\frac1{4\pi^2}.
+\end{equation}
+\begin{theorem}[Gaussian rapidity tails]\label{thm:thermal}
+Under \eqref{eq:tail} at fixed $c,n,T$,
+\begin{align}
+ -\log g_k
+   &= E_0(c^2/T)^{1/3} k^{5/3}
+      -D_*(c^2/T)^{2/3} k^{4/3}-2k\log k \nonumber\\
+   &\quad+\left(2-\log(c/n)-\nu/T+E_2 c^2/T\right)k+o(k).
+ \label{eq:thermal}
+\end{align}
+\end{theorem}
+The two leading powers are properties of a Gaussian Cauchy ensemble.
+The interaction is the one in the matrix integral of \cite{KKN},
+where a planar solution and strong-coupling expansion are studied.
+Here the particle number and the scaled coupling grow together.
+We provide bounds in that limit, including the normalization at order
+$k$ and the transfer to a physical Fermi filling. The proof only uses
+\eqref{eq:tail}, so the same tail at two different densities retains
+the explicit normalization dependence in \eqref{eq:thermal}.
+
+Set $L=(cTk)^{1/3}$, $\epsilon=c/L$ and $p=Lx$, so
+$k\epsilon^3=c^2/T$. Then
+\begin{align}
+ J_k&=\left(\frac{L e^{\nu/T}}{2\pi}\right)^k \mathcal I_k,\qquad
+ \mathcal I_k=\int_{\bR^k}
+ \exp\left\{-k\epsilon\sum_i x_i^2-\sum_{i<j} V_\epsilon(x_i-x_j)
+                   +\sum_i\zeta(Lx_i)\right\}\prod_i\dd x_i .
+\end{align}
+We prove the following normalization with a sublinear logarithmic error,
+\begin{equation}\label{eq:Ik}
+ \log\mathcal I_k=\log k!+k\log(2\pi\epsilon)
+       -k^2(\epsilon E_0-\epsilon^2 D_*+\epsilon^3 E_2)+o(k).
+\end{equation}
+This implies \eqref{eq:thermal} by \cref{thm:reduce} and Stirling's formula.
+
+\subsection{The macroscopic expansion}
+Let $D=|D_x|$ denote the Fourier multiplier $|\xi|$,
+$R_\epsilon=(1-e^{-\epsilon D})/D$, and use the real-line $L^2$
+pairing $(\cdot,\cdot)$. By \eqref{eq:ft},
+\[
+ \mathcal E_\epsilon(\rho)=
+ \epsilon\int x^2\rho(x)\dd x+\pi(\rho,R_\epsilon\rho)
+\]
+is the continuum energy per $k^2$. The minimizer at leading order
+is $\rho_0=(a^2-x^2)_+/(2\pi)$, of mass one. Indeed
+$x^2+2\pi\rho_0=\max(x^2,a^2)$. The minimum of
+$\int(x^2\rho+\pi\rho^2)$ is $E_0$. For any smooth real
+$\sigma$ supported strictly inside $I=(-a,a)$ with integral zero,
+$\rho=\rho_0+\epsilon\sigma$ is a probability density for small
+$\epsilon$. Fourier expansion and $\rho_0\in H^1(\bR)$ give
+\begin{equation}\label{eq:macro}
+ \mathcal E_\epsilon(\rho)
+ =\epsilon E_0-\epsilon^2\frac{\pi}{2}(\rho_0,D\rho_0)
+  +\pi\epsilon^3\left(\|\sigma\|_2^2-(\sigma,D\rho_0)
+                      +\tfrac16\|\rho_0'\|_2^2\right)+o(\epsilon^3).
+\end{equation}
+The symbol remainder divided by $\epsilon^3$ is dominated by
+a constant times $\xi^2$ and tends to zero pointwise.
+On $I$ the Hilbert transform of $\rho_0'$ gives
+\[
+ D\rho_0(x)=\frac{2a-x\log((a+x)/(a-x))}{\pi^2},\qquad
+ \overline{D\rho_0}:=\frac1{2a}\int_I D\rho_0\,\dd x=\frac a{\pi^2}.
+\]
+Hence $\pi(\rho_0,D\rho_0)/2=D_*$. The infimum of the cubic coefficient
+is attained in the $L^2$ closure of the trial class at
+$\sigma_*=\ones_I(D\rho_0-\overline{D\rho_0})/2$ and equals
+$\pi\|\rho_0'\|^2/6-\pi\|\sigma_*\|^2=E_2$. For instance,
+$\|\rho_0'\|^2=1/\pi$ and the remaining integral follows by twice
+differentiating
+\[
+ \int_{-1}^1 t^2\left(\frac{1+t}{1-t}\right)^z\dd t
+     =\frac{2}{3}(1+2z^2)\frac{\pi z}{\sin\pi z}.
+\]
+The logarithmic singularity of $\sigma_*$ excludes a naive
+pointwise use of the expansion at the endpoints. The lower bound
+on the integral uses the smooth approximants, while the upper bound
+below uses a different trial function in the dual problem.
+
+\subsection{Lower bound by circular blocks}
+We show, for each fixed smooth trial perturbation in \eqref{eq:macro},
+\begin{equation}\label{eq:lower}
+ \log\mathcal I_k\ge \log k!+k\log(2\pi\epsilon)
+                         -k^2\mathcal E_\epsilon(\rho)+o(k)
+\end{equation}
+in the sense of a nonnegative lower limit after subtraction and
+division by $k$. Fix an integer $m$ first. Split $I$ into consecutive
+blocks of probability $\ell_j=m_j/k$ under $\rho$. Use $m_j=m$ except
+possibly one last block with $m\le m_j<2m$. In each block take $m_j$
+points independently of other blocks with joint density
+\[
+ \frac{1}{m_j!}\prod_{r<s}|e^{2\pi\ii u_r}-e^{2\pi\ii u_s}|^2,
+ \qquad 0<u_r<1.
+\]
+Map $u$ to $x=x_j(u)$ by the conditional quantile, and uniformly
+shuffle the labels of all blocks. The block density is normalized by
+orthogonality of the exponentials. Its one- and ordered two-point
+intensities are $m_j$ and $m_j^2-|D_{m_j}(u-v)|^2$, where
+$D_m(t)=\sum_{r=0}^{m-1}e^{2\pi\ii rt}$. Both identities follow by
+expanding the two Vandermonde determinants and integrating out the
+other variables.
+
+Apply Jensen's inequality to the target integrand divided by the
+trial density on its support. The one-body mean is exact, with
+$k\int\rho(x)\zeta(Lx)\dd x=o(k)$. The pair mean gives
+the continuum term plus the within-block deficit. The entropy from
+shuffling and the Jacobian is
+$\log k!+\sum_j m_j\log\ell_j-k\int\rho\log\rho$.
+The log of the circular Vandermonde has zero pair mean against two
+independent uniform variables. Combining its remaining entropy with
+the deficit adds
+\begin{equation}\label{eq:block}
+ \sum_j\int_0^1\!\int_0^1 |D_{m_j}(u-v)|^2
+ \left[\frac12 V_\epsilon(x_j(u)-x_j(v))
+                      +\log|2\sin\pi(u-v)|\right]\dd u\dd v .
+\end{equation}
+For every block away from the two endpoints,
+$|x_j(u)-x_j(v)|\le\ell_j |u-v|/\min_j\rho$, where $\min_j$ denotes
+the block minimum. Use $V_\epsilon(d)/2\ge\log(\epsilon/|d|)$
+in \eqref{eq:block}. The resulting bound per block is
+\[
+ m_j(\log\epsilon-\log\ell_j+\log\min_j\rho + L_{m_j}),\quad
+ L_m=\int_{-1}^1 (1-|t|)\frac{|D_m(t)|^2}{m}
+                \log\frac{|2\sin\pi t|}{|t|}\dd t .
+\]
+For fixed $m$, summing the error in replacing $\log\min_j\rho$ by
+its conditional mean costs $O_m(\log k)$ by the total variation of
+$\log\rho$ outside the two terminal blocks. The trial density is
+a fixed smooth interior perturbation of a parabola with simple edge
+zeros. Thus the two terminal widths are comparable to $k^{-1/2}$
+and the variation estimate is uniform for small $\epsilon$.
+At these blocks use their full width to bound $|x_j(u)-x_j(v)|$
+instead, at cost $O_m(\log k)$, since the circular logarithm is
+integrable. Finally $L_m\to\log(2\pi)$ by the Fej\'er approximate
+identity. The factor $1-|t|$ suppresses the logarithmic singularities
+at $\pm1$ after periodization. Taking first $k\to\infty$ and then
+$m\to\infty$ proves \eqref{eq:lower}. Approximate $\sigma_*$ in
+$L^2$ to get the lower half of \eqref{eq:Ik}.
+\subsection{An operator estimate for the short-scale gas}
+On $L^2(\dd x)$ let $P_\delta$ have convolution kernel
+$1/[2\pi(\delta+\ii(x-y))]$. Its symbol is
+$e^{\delta\xi}\ones_{\xi<0}$. For a bounded integrable $w\ge0$ put
+$T_\delta(w)=P_\delta^{1/2}wP_\delta^{1/2}$ and
+$\mathfrak p(z)=\int_0^\infty\log(1+ze^{-t})\dd t$.
+We need the elementary limit
+\begin{equation}\label{eq:pressure}
+ \lim_{\delta\downarrow0}\delta\log\det(I+T_\delta(w))
+        =\frac{1}{2\pi}\int\mathfrak p(w(x))\dd x.
+\end{equation}
+It holds also for weights converging in $L^1$, because the left
+side before the limit changes by at most $\|w-\tilde w\|_1/(2\pi)$.
+Indeed $\delta\Tr T_\delta(|w-\tilde w|)=\|w-\tilde w\|_1/(2\pi)$,
+and one may differentiate the log determinant on the segment of
+positive operators. The right side has the same continuity bound.
+
+Here is a proof for a fixed weight. The trace of $w^m P_\delta^m$
+in its symmetrized form is $(2\pi m\delta)^{-1}\int w^m$.
+For each fixed $m\ge2$ it differs from $\Tr T_\delta(w)^m$
+by $o(\delta^{-1})$. To commute the factors use
+\[
+ \delta\|[P_\delta,w]\|_{\rm HS}^2=
+ \frac{\delta}{4\pi^2}\int
+ \frac{\|w(\cdot+y)-w(\cdot)\|_2^2}{\delta^2+y^2}\dd y\ \longrightarrow\ 0 .
+\]
+Each trace error has another adjacent pair of bounded powers of
+$w,P_\delta$ with one of each, of Hilbert--Schmidt norm
+$O(\delta^{-1/2})$, after cyclic permutation. The Cauchy--Schwarz
+bound for the trace proves the assertion. Equivalently one may first
+cycle an end factor $P_\delta^{1/2}$ and retain a weighted factor
+at both ends throughout the commutations. Polynomial approximation
+to $\log(1+t)/t$ on $[0,\|w\|_\infty]$, with the trace for $m=1$
+controlling the error, gives \eqref{eq:pressure}.
+We shall use
+\begin{equation}\label{eq:pressure2}
+ 0\le\mathfrak p(e^z)-z^2/2\le\pi^2/6\qquad(z\ge0),
+\end{equation}
+which follows by splitting the integral at $z$.
+
+\subsection{Upper bound by splitting the two length scales}
+Fix $r>0$ and set $\delta=r/k<\epsilon$, so $\delta=O_r(\epsilon^3)$.
+Keep the short part $V_\delta$ exactly. The rest has positive Fourier
+transform $2\pi R$ with $R=(e^{-\delta D}-e^{-\epsilon D})/D$.
+Its diagonal value is $2\log(\epsilon/\delta)$. For any empirical
+probability measure $\omega$ of the $k$ points and smooth trial
+function $h$ in the inverse form domain, completion of the square gives
+\begin{align}
+ k\epsilon\sum_i x_i^2 +\sum_{i<j}(V_\epsilon-V_\delta)(x_i-x_j)
+ &\ge k^2\epsilon\int(x^2+2\pi h)\dd\omega
+      -\pi k^2\epsilon^2(h,R^{-1}h)-k\log(\epsilon/\delta).
+ \label{eq:dualbound}
+\end{align}
+Let $u_0=-\overline{D\rho_0}/2$. Choose a fixed smooth compactly supported
+real $u$ equal to $u_0$ on $I$ and satisfying $u\ge u_0$ everywhere.
+Use the normalized Gaussian of standard deviation $\epsilon^2$ to
+smooth $h_b=(1-\delta/\epsilon)\rho_0+\epsilon u$ and call the result
+$h$. This ensures membership in the inverse form domain. We have
+\begin{align}
+ \epsilon^2(h,R^{-1}h)
+ &=\epsilon\|\rho_0\|^2+
+   \epsilon^2\left(2u_0+\tfrac12(\rho_0,D\rho_0)\right)
+            -\delta\|\rho_0\|^2 \nonumber\\
+ &\quad+\epsilon^3\left[\|u\|^2+(u,D\rho_0)
+                          +\tfrac1{12}\|\rho_0'\|^2\right]+o(\epsilon^3).
+ \label{eq:inverse}
+\end{align}
+Indeed, put $m(z)=z/(1-e^{-z})$. The multiplier in the inverse form,
+including smoothing, is
+\[
+ \frac{\epsilon^2}{\epsilon-\delta}
+        e^{\delta|\xi|-\epsilon^4\xi^2}m((\epsilon-\delta)|\xi|).
+\]
+Use $m(z)=1+z/2+z^2/12+o(z^2)$, with the remainder after the
+linear term bounded by $Cz^2$ on the entire positive axis.
+The exponential is bounded by $\exp(\delta^2/(4\epsilon^4))$.
+Its departure from one is at most $C_r(\delta|\xi|+\epsilon^4\xi^2)$,
+so the constant term is unaffected to order $\epsilon^2$ inside
+the bracket after factoring out $\epsilon$. In the linear term one
+can also use $|e^{\delta|\xi|-\epsilon^4\xi^2}-1|\le
+C_r(\delta+\epsilon^2)|\xi|$. Dominated convergence suffices for
+the quadratic term. All estimates use only $H^1$ regularity of
+$\rho_0,u$, which proves \eqref{eq:inverse}.
+
+Set $b_0=a^2+2\pi\epsilon u_0$ and
+\[
+ w_k(x)=\exp\{\zeta(Lx)-k\epsilon(x^2+2\pi h(x)-b_0)\}.
+\]
+Then $w_k\to\ones_I e^{2\pi r\rho_0}$ in $L^1$. On the interior this
+follows from exact smoothing of a quadratic up to exponentially
+small errors on compact subintervals, and $k\epsilon^5\to0$.
+Outside the interval it follows from $h\ge\epsilon u_0$.
+For domination use the global lower bound for the smoothed parabola
+$(a^2-x^2-\epsilon^4)/(2\pi)$ and $u\ge u_0$ on $I$ and outside,
+and the previous exterior bound for the tails. The convergence of
+$\zeta(Lx)$ is needed only for almost every $x$.
+
+The integral of the remaining short-range gas against $\prod_i w_k(x_i)$
+is $k!(2\pi\delta)^k e_k(T_\delta(w_k))$ by the Cauchy identity.
+Its last factor is at most $\det(I+T_\delta(w_k))$.
+Combining \eqref{eq:pressure}--\eqref{eq:dualbound} gives
+\begin{align}
+ \log\mathcal I_k &\le \log k!+k\log(2\pi\epsilon)
+  -k^2\epsilon b_0+\pi k^2\epsilon^2(h,R^{-1}h)
+  +\pi k r\|\rho_0\|^2+O(k/r)+o_r(k).
+\end{align}
+The $-\delta$ term of \eqref{eq:inverse} cancels the term proportional
+to $kr$, and the two terms in $u_0$ cancel as well. The leading term
+uses $a^2-\pi\|\rho_0\|^2=E_0$. The infimum over the trial class of
+the cubic coefficient on the right is $-E_2$. Indeed complete the
+square as
+\[
+ \pi\left[\|u+D\rho_0/2\|^2-\tfrac16\|\rho_0'\|^2\right].
+\]
+On $I$ the norm contributes $\|\sigma_*\|^2$. Off $I$ one can approximate
+$-D\rho_0/2$ in $L^2$ by the allowed smooth extensions, since there it is
+nonnegative by the singular integral for $D$, with only logarithmic edge
+singularities. Use smooth transitions in shrinking exterior strips and
+a distant cutoff. Taking the limit first in $k$, then optimizing $u$
+and sending $r\to\infty$ proves the upper half of \eqref{eq:Ik}.
+This completes the proof of \cref{thm:thermal}.

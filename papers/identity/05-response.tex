@@ -1,0 +1,249 @@
+\section{Fixed-density response at low temperature}\label{sec:response}
+Here the order $k$ is fixed. The limits in which $k$ grows with $1/T$
+are different. The energy variable is physical, so $T$ has the units
+of rapidity squared. Let $Q$ be the ground-state edge, let $e$ be the
+zero-temperature dressed energy, and put
+\[
+ Z(p)=h_0(p),\qquad K=Z(Q)^2,\qquad
+ v_{\rm s}=\frac{e'(Q)}{Z(Q)}=\frac{2\pi n}{K}.
+\]
+We use the conventional Luttinger parameter $K$ \cite{Review,PR}.
+All density derivatives in this section keep $c$ fixed.
+\begin{theorem}[Thermal curvature]\label{thm:curvature}
+For the physical Yang--Yang solution at any $n,c>0$, with
+$C_k^0=C_k(n,c,0)$,
+\begin{equation}\label{eq:curvature}
+ \boxed{\displaystyle
+ C_k(n,c,T)=C_k^0+\frac{K T^2}{12v_{\rm s}^2}\,
+                    \partial_n^2 C_k^0+O(T^4).}
+\end{equation}
+The statement holds simultaneously for the generating function on
+compact $u$-sets. Equivalently, let $\gamma=c/n$, $\tau=T/n^2$,
+$g=g_k(\gamma,0)$ and let primes on $g$ denote $\gamma$-derivatives.
+Then
+\begin{equation}\label{eq:dimensionless}
+ g_k(\gamma,\tau)=g+\frac{K^3\tau^2}{48\pi^2}
+ \left[k(k-1)g-2(k-1)\gamma g'+\gamma^2g''\right]+O(\tau^4).
+\end{equation}
+\end{theorem}
+The same formula follows heuristically by coupling a source to the
+contact, differentiating the one-mode term $-\pi T^2/(6v_{\rm s})$
+in the free-energy density and using $v_{\rm s}^2=2n\,\partial_n^2
+(E_0/L)$ for a Galilean invariant fluid. We give a derivation within
+the exact integral equations. It needs no deformation of the Hamiltonian
+or assumption of smoothness in a new interaction. For $k=2$ the
+source is just $c$ and this check is exact. In the leading strongly
+repulsive limit $g\propto\gamma^{-k(k-1)}$ \cite{Poz,Strong},
+\eqref{eq:dimensionless} gives the relative correction
+$k^2(k^2-1)\tau^2/(48\pi^2)$ at $K=1$.
+
+\subsection{A cancellation at a moving edge}
+For a functional $F$ of $\mu$ write $F_1(p),F_2(p,q)$ for its first
+and second variations under adding unit point masses. Take
+$F=\cG(u)$ or any of its coefficients with a constant multiplier.
+At the ground measure $\dd\mu_Q=\ones_{[-Q,Q]}\dd p/(2\pi)$ let
+$N(\mu)=C_1$ denote the density functional. If
+$r_\theta=R_\theta\cK_\theta$ denotes its smooth extended kernel,
+put $\Delta(p)=r_0(p,p)-r_\theta(p,p)$. Then
+\begin{align}
+ \cG_1(p)&=\cG\,\Delta(p),\qquad N_1(p)= Z(p)^2,\label{eq:variation1}\\
+ \cG_2(p,q)&=\cG\left[\Delta(p)\Delta(q)+r_0(p,q)r_0(q,p)
+                        -r_\theta(p,q)r_\theta(q,p)\right],
+                   \label{eq:variation2}\\
+ N_2(p,q)&=2Z(p)r_0(p,q)Z(q).\nonumber
+\end{align}
+Indeed adding a mass $t$ at $p$ multiplies the corresponding determinant
+by $1-t r_\theta(p,p)$. Two masses give the analogous $2\times2$
+minor. Differentiating $N=\int R\ones\dd\mu$ gives the formulas for $N$.
+In particular
+\begin{equation}\label{eq:diagonal}
+ F_2(p,p)=2r_0(p,p)F_1(p).
+\end{equation}
+The argument also applies to linear combinations with fixed coefficients.
+Formulas containing $R_\theta$ can first be used near $u=0$ and then
+continued using the entire determinant and its minors.
+
+Let $F^0(n)=F(\mu_Q)$ where $n=N(\mu_Q)$, and form the functional
+$H=F-\partial_n F^0\,N$, with the scalar multiplier frozen at
+the target density. The variation $H_1$ is even by reflection
+and transposition. On a ground interval $[a,b]$ the values of
+$F$ and $N$ depend only on its length, by boost invariance.
+Vary $b$ with $a=-Q$ fixed and evaluate at $b=Q$. Then
+\begin{align}
+ \partial_b N&=K/(2\pi),\qquad \partial_Q N(\mu_Q)=K/\pi,\\
+ \partial_b H&=H_1(Q)/(2\pi)=0,\qquad
+ \partial_b^2 H=\frac{H_1'(Q)}{2\pi}+\frac{H_2(Q,Q)}{(2\pi)^2}
+          =\left(\frac{K}{2\pi}\right)^2\partial_n^2 F^0 .
+ \label{eq:moving}
+\end{align}
+Here $H_1'$ differentiates the probe position with the measure fixed.
+Equation \eqref{eq:diagonal} kills $H_2(Q,Q)$, so
+$H_1'(Q)=K^2\partial_n^2 F^0/(2\pi)$.
+This one-edge derivative avoids a mixed two-edge term.
+
+\subsection{Expansion at a prescribed zero of the dressed energy}
+We supply the details of the expansion, including a prescription for
+the $T^4$ term. Denote the positive zero of the even pseudoenergy by
+$q$. For now hold $q$ fixed and adjust the chemical potential $\nu_T$.
+The Yang--Yang equation \cite{YY} reads
+\begin{align}
+ e_T(p)&=p^2-\nu_T-\int_{\bR}\phi(p-y)\,T\log(1+e^{-e_T(y)/T})
+                      \frac{\dd y}{2\pi},\qquad e_T(q)=0,\label{eq:YY}\\
+ \dd\mu_{q,T}(p)&=\frac{\dd p}{2\pi(1+e^{e_T(p)/T})} .
+\end{align}
+In this subsection all unmarked ground-state objects use the interval
+$[-q,q]$. At zero temperature $e=p^2-\nu_0+\Phi e$, extended
+to the real line by the same equation. The derivative $e'=R(2p)$
+follows by integration by parts. It is positive for $p>0$ because
+the Neumann series on positive arguments uses the nonnegative odd-sector
+kernel $\phi(p-y)-\phi(p+y)$ for $p,y>0$. This establishes simple
+edges and the required signs of $e$.
+
+Write $d_2=\pi^2/6$, $d_4=7\pi^4/360$, $v=e'(q)>0$, and set
+$S(p)=r_0(p,q)+r_0(p,-q)$. We have
+\begin{equation}\label{eq:e2}
+ e_T=e+T^2 E+O(T^4),\qquad
+ E(p)=-\frac{d_2}{2\pi v}
+       \left[S(p)-S(q)\frac{Z(p)}{Z(q)}\right].
+\end{equation}
+In fact $T\log(1+e^{-z/T})-(-z)_+=T\log(1+e^{-|z|/T})$.
+Changing variables to energy at each zero gives a mass $d_2T^2$
+at each edge in the energy coordinate, with an $O(T^4)$ error
+for smooth tests. Inverting $I-\Phi$ and imposing $E(q)=0$ gives
+\eqref{eq:e2}.
+
+For clarity, the expansion is locally uniform in $q>0$ in any fixed
+$C_b^m$ norm of the correction to $p^2$. Indeed, apply the left side
+minus the right side of \eqref{eq:YY}, together with the edge equation,
+to the unknown pair $(e_T-p^2,\nu_T)$ in $C_b^m\times\bR$, $m\ge 2$,
+restricted to even functions. Its derivative in the unknowns at zero
+temperature is $(w,z)\mapsto((I-\Phi)w+z,w(q))$, invertible since
+$Z(q)>0$. The sup-norm inverse also controls the derivatives by smoothing.
+In a small neighborhood the simple edges persist. The finite-$T$
+linearization differs from this derivative by a norm bounded by a
+constant times $T$ plus the size of the neighborhood, since the filling
+differs from the step in $L^1$ by this amount and all kernel derivatives
+are bounded. The fixed-inverse contraction thus gives a unique nearby
+solution with error bounded by a constant times the residual.
+The trial pair from \eqref{eq:e2}, with its chemical potential adjusted
+at the edge, has residual $O(T^4)$. In this check the edge stays at
+$q$ and the negative part on the filled interval is exactly linear.
+These estimates include derivatives in the external rapidity and hold
+uniformly on a compact neighborhood of $Q$. They select the low-temperature
+branch of \eqref{eq:YY}. Uniqueness at given chemical potential follows
+also by the mean-value equation with the averaged filling and its
+strict row-sum bound. The density increases with the chemical potential
+since $-\partial_{\nu_T}e_T=R_T\ones>0$ and $N_1>0$.
+
+For a test function $a$ and an energy $w$ with fixed zeros $\pm q$ put
+\begin{align}
+ \mathcal S_j(w;a)&=\frac{1}{2\pi}\sum_{\xi=\pm q}
+ \left[\left(\frac{1}{w'}\frac{\dd}{\dd p}\right)^j
+       \frac{a(p)}{|w'(p)|}\right]_{p=\xi},\\
+ \mathcal L(a)&=d_2\mathcal S_1(e;a),\qquad
+ \mathcal M(a)=d_4\mathcal S_3(e;a)
+       +d_2\left.\partial_t\mathcal S_1(e+tE;a)\right|_{t=0}.
+ \label{eq:sommer}
+\end{align}
+The two branches are included with their absolute Jacobians.
+The Sommerfeld expansion then reads
+\begin{equation}\label{eq:distribution}
+ (\mu_{q,T}-\mu_q)(a)=T^2\mathcal L(a)+T^4\mathcal M(a)+O(T^6).
+\end{equation}
+To verify it use $z=e_T(p)$ near the two edges and Taylor expand the
+transformed test function. Only odd powers survive against
+$(1+e^{z/T})^{-1}-\ones_{z<0}$, yielding $d_2,d_4$ from the first and
+third moments divided by their factorials. The complement is exponentially
+small for polynomially growing tests. The remainder is uniform for
+tests with five bounded derivatives near the edges and a common polynomial
+growth bound. In particular, the measure difference is $O(T^2)$ against
+smooth tests even though its total variation is $O(T)$.
+
+For $F=\cG$ and $N$, expansion through fourth order at fixed $q$ is
+\begin{equation}\label{eq:fixedzero}
+ F(\mu_{q,T})=F^0+T^2\mathcal L(F_1)
+ +T^4\left[\mathcal M(F_1)+\tfrac12(\mathcal L\otimes\mathcal L)(F_2)\right]+O(T^6).
+\end{equation}
+One justification is Taylor expansion along the segment of measures
+with integral third-order remainder. The first three variation kernels
+have uniformly bounded mixed derivatives of any fixed finite order
+in the probes, by the Fredholm-minor series or the smooth resolvent
+on the segment. Each factor of the signed measure in the remainder
+therefore costs $O(T^2)$ by applying the single-variable estimate
+successively. Uniformity on compact $u$-sets follows by differentiating
+the numerator determinant directly and keeping only $D_0$ in denominators.
+
+\subsection{Restoring the density and computing the fourth order}
+Evaluate the following quantities at $q=Q$. Set
+$n_2=\mathcal L(N_1)$, $B_2=\mathcal L(H_1)$. By \eqref{eq:moving}
+and $H_1(\pm Q)=0$,
+\begin{equation}
+ B_2=\frac{\pi^2}{6}\frac{2H_1'(Q)}{2\pi e'(Q)^2}
+       =\frac{K}{12v_{\rm s}^2}\partial_n^2 F^0.
+\end{equation}
+Restoring fixed density shifts $q$ by
+$-T^2 n_2/(\partial_Q N)+O(T^4)$, which has no second-order effect
+on $H$ by stationarity. This proves \cref{thm:curvature}.
+For a direct existence argument, bracket the prescribed density
+using the uniform expansion for two nearby $q$ and use continuity.
+The smooth ground coefficients may be differentiated in $q$ by
+rescaling the integration interval to $[-1,1]$.
+
+\begin{corollary}[Fourth-order prescription]\label{cor:fourth}
+With $F^0$ and $B_2$ viewed as functions of the ground density,
+\begin{align}
+ F(n,c,T)&=F^0+T^2 B_2+T^4 B_4+O(T^6),\\
+ B_4&=\mathcal M(H_1)+\tfrac12(\mathcal L\otimes\mathcal L)(H_2)
+       -n_2\partial_n B_2-\tfrac12 n_2^2\partial_n^2 F^0 .
+ \label{eq:B4}
+\end{align}
+\end{corollary}
+\begin{proof}
+Use the zero-temperature density $\bar n=N(\mu_q)$ as the parameter
+in \eqref{eq:fixedzero}. At the shifted zero
+$\bar n=n-T^2 n_2+O(T^4)$. The frozen functional $H$ has zero ground
+slope, ground curvature $\partial_n^2 F^0$, and the derivative of its
+fixed-zero second-order coefficient is
+$\partial_n B_2+n_2\partial_n^2 F^0$. Taylor expansion yields
+\eqref{eq:B4}. Since $N$ is fixed, the change in $H$ is exactly the
+change in $F$.
+\end{proof}
+All quantities in \eqref{eq:B4} are computable at $T=0$. The formula
+for $H_2$ includes the mixed term at opposite edges. Discarding that
+term merely because the two edges are far apart in units of $T$ would
+generally change $B_4$.
+
+\subsection{A finite-size counterpart}
+There is a related ground-state expansion on a periodic ring of
+length $L$, keeping $n=N_{\rm part}/L$ fixed. Define the counting
+function
+\[
+ z_L(p)=\frac{1}{2\pi}\left[p+\frac{1}{L}
+            \sum_j 2\arctan\frac{p-p_j}{c}\right].
+\]
+Bethe rapidities sample its inverse at the midpoints of the
+$N_{\rm part}$ equal cells of $[-n/2,n/2]$. Put $q_L=z_L^{-1}(n/2)$.
+The exact quadrature in \cref{sec:continuum} weights each node by
+$1/(2\pi L z_L'(p_j))$. Thus composite midpoint summation gives
+\begin{equation}\label{eq:finiteEuler}
+ (\mu_L-\mu_{q_L})(a)=-\frac{1}{48\pi L^2}
+  \left[\frac{1}{z_L'}\partial_p\left(\frac{a}{z_L'}\right)
+       \right]_{-q_L}^{q_L}+O(L^{-4}).
+\end{equation}
+The remainder is uniform for bounded smooth tests because
+$z_L'\ge1/(2\pi)$, $q_L\le\pi n$ and higher derivatives are uniformly
+bounded. On bounded intervals,
+$2\pi z_L'=1+\int\phi(\cdot-p)\,2\pi z_L'(p)\dd\mu_L(p)$,
+so \eqref{eq:finiteEuler} gives $2\pi z_L'=Z_{q_L}+O(L^{-2})$
+with the required derivatives by the bounded inverse. Applying
+\eqref{eq:finiteEuler} to the density, whose exact finite value is $n$,
+gives $q_L-Q=O(L^{-2})$. As above, expansion of $H$ eliminates the
+shift at leading order. At the two edges $H_1=0$, and we obtain
+\begin{equation}\label{eq:finiteSize}
+ \boxed{\displaystyle
+ C_{k,L}=C_k^0-\frac{K}{12L^2}\,\partial_n^2 C_k^0+O(L^{-4}).}
+\end{equation}
+This is the substitution $T^2\mapsto-v_{\rm s}^2/L^2$ in
+\eqref{eq:curvature}. It is a check on the normalization of the two
+limits. For $k=2$ it also follows by differentiating the ground-state
+Casimir term $-\pi v_{\rm s}/(6L^2)$.

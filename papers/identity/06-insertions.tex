@@ -1,0 +1,148 @@
+\section{A marked rapidity and the energy taken by local loss}\label{sec:loss}
+For $r=1,2$ let $Y_{r,k}$ be $C_k^{\rm P}$ with an extra factor
+$\sum_{i=1}^k p_i^r$ in \eqref{eq:poz}. Thus $Y_{2,k}$ is precisely
+the direct term $\mathcal Y_{E,k}$ of Hutsalyuk and Pozsgay
+\cite[Eqs.~(112), (130)]{HP}. In their conventions the loss of
+energy per unit length is $-G_{\rm loss}(Y_{2,k}+2ck C_{k+1})$.
+Their $g_k$ denotes our \emph{unnormalized} $C_k$. Their explicit
+single-integral reductions of $Y_{2,k}$ cover $k=1,2,3$.
+We give a single factorization for all $k$.
+
+Write $C=\cos\theta$, $s=\sin\theta$, $R_\theta=(I-\cK_\theta)^{-1}$ and
+$M_{ab}=\int p^a[R_\theta p^b](p)\dd\mu(p)$.
+This pairing is bilinear, with the first index on the left.
+\begin{theorem}[Two marked sums]\label{thm:marked}
+For $\mathcal Y_r(u)=\sum_{k\ge1}u^k Y_{r,k}/(k!)^2$, near $u=0$,
+\begin{align}
+ \mathcal Y_1&=\frac{u}{2}\cG(M_{01}+M_{10}),\label{eq:y1}\\
+ \mathcal Y_2&=\frac{u}{3}\cG
+ \left(M_{02}+M_{11}+M_{20}-\frac{cC}{2s}(M_{01}-M_{10})\right)
+ -\frac{cu^2}{3}\cG'''(u).\label{eq:y2}
+\end{align}
+The apparent singularity is removable by transposition. These formulas
+hold for finite sums and for compactly supported or rapidly decreasing
+fillings. With only a finite second moment the same identities hold
+for the limits of the cutoff expressions, independently of the cutoff
+sequence provided the measures and their second moments converge.
+\end{theorem}
+One can compute every order using the same linear solver as for
+\eqref{eq:bpa}--\eqref{eq:bpb}, with right sides $1,p,p^2$.
+For distributions with a finite second but infinite fourth moment,
+read $M_{02}$ as $\int p^2[R_{-\theta}1](p)\dd\mu(p)$.
+At $u=0$ one recovers $Y_{2,1}=\int p^2 h_0(p)\dd\mu(p)$, the energy
+density. Under a uniform boost by $v$ the two expressions transform
+as $\mathcal Y_1\mapsto\mathcal Y_1+vu\cG'$ and
+$\mathcal Y_2\mapsto\mathcal Y_2+2v\mathcal Y_1+v^2u\cG'$.
+
+\subsection{Two polynomial insertions in the color sum}
+Retain the variables of \eqref{eq:colors} and call its invariants
+$A,B$. In this subsection only, brackets $[W]_a$ denote the sum with
+an extra multiplier $W$, with \emph{no} division by $Z_m$.
+Use the two triples
+\[
+ a=(1/2,1/2,h),\quad h=C-1,\qquad
+ b=(U,V,0),\quad U=e^{\ii\theta}/2,\quad V=e^{-\ii\theta}/2 .
+\]
+They have $A=C,\ B=1/4$. Derivatives $Z_A,Z_{AA},\ldots$ hold
+$B$ fixed. Let $S_1=\sum_j\sigma_j$, $S_2=\sum_j\sigma_j^2$,
+$T_1=\sum_j x_j\sigma_j$. Differentiating the weights gives
+\begin{align}
+ [S_1]_a&=0, & [S_1^2-S_2]_a&=-2B Z_B,\qquad
+ [S_1]_b=(U-V)Z_A. \label{eq:spin}
+\end{align}
+For the first two, vary $a_\pm$ by $e^{\pm t}$ for the spin
+moments, and by the same $e^t$ for $S_2$. We also need
+\begin{equation}\label{eq:spin2}
+ [T_1]_a=-\ii B Z_B-\frac{\ii h}{2}Z_{AA}.
+\end{equation}
+To see this, repeat the residue induction. At $x_1=x_2-\ii$ the
+fused pair adds $-\ii$ to $T_1$, reproduced by differentiating
+the factor $B$. When $x_1=x\to\infty$ the old labels give
+$A[T_1]_a$ on $m-1$ nodes. For the new label $\sigma=\pm1$,
+$H_{\sigma0}(x-x_j)=1-\ii\sigma/x+O(x^{-2})$, while all interactions
+with nonzero labels are $1+O(x^{-2})$. The $x\sigma$ term therefore
+adds $-\ii h Z_A$ on the remaining nodes. These are exactly the
+polynomial parts from the right side of \eqref{eq:spin2}, since
+$\partial_A^2(AZ)=AZ_{AA}+2Z_A$. The coincidence poles still cancel.
+This proves \eqref{eq:spin2}, including the trivial base cases.
+
+For $r=1,2$ write $L_r$ for the first variation at $a$ in the
+direction $\delta a_0(x)=x^r$, with the other weights unchanged.
+Write $N_r$ for the first variation at $b$ with
+\begin{equation}\label{eq:inhom}
+ \delta b_+(x)=U g(x),\qquad \delta b_-(x)=-V g(x-\ii),
+ \qquad Ug(x)-Vg(x-\ii)=x^r .
+\end{equation}
+Here $g$ is the unique polynomial of degree at most $r$ when $s\ne0$.
+This choice matches the sum of weights at every point and leaves
+the shifted product $b_+(x-\ii)b_-(x)$ unchanged to first order.
+We claim
+\begin{equation}\label{eq:variation}
+ L_1=N_1,\qquad L_2=N_2+\frac{h}{6}Z_{AAA}.
+\end{equation}
+At a shifted pole the difference satisfies the same fusion recursion
+as $Z$, with no source. To check infinity, the terms varying an old
+label simply give $A(L_r-N_r)$ on the $m-1=\ell$ old nodes.
+For variation of the new label on the left one has
+\[
+ x^r\left[1+\frac{\ii S_1}{x}
+ +\frac{\ii T_1-(S_1^2-S_2)/2}{x^2}+O(x^{-3})\right]_a.
+\]
+On the right,
+$\prod_j H_{\sigma\sigma_j}(x-x_j)
+=1+(\ell-\sigma S_1)/x^2+O(x^{-3})$ for the two nonzero labels.
+The sum of the new variations is $x^r$, their difference has
+leading coefficient $A/(U-V)$, and \eqref{eq:spin} applies.
+The new contributions thus agree for $r=1$. For $r=2$ the constant
+left over after subtraction is
+\[
+ \ii [T_1]_a+B Z_B-\ell Z+A Z_A
+   =\ii [T_1]_a-B Z_B=\frac{h}{2}Z_{AA},
+\]
+since $\ell Z=A Z_A+2B Z_B$ by homogeneity. This is the required
+extra constant from $\partial_A^3(A Z)$. The prefactor $h$ is held
+outside that derivative. Symmetry removes coincidence poles, so
+induction proves \eqref{eq:variation}.
+
+\subsection{Returning to the determinant}
+In the expansion of \eqref{eq:physical} the insertion multiplies the
+variation $L_r$ by $c^r h$. The $Z_{AAA}$ term in \eqref{eq:variation}
+therefore gives $c^2 h^2(-2/c)^3\cG'''/6=-cu^2\cG'''/3$.
+For $N_r$, vary the kernel \eqref{eq:twist} by changing its two
+column weights according to \eqref{eq:inhom}. The logarithmic derivative
+of the determinant is $-\Tr R_\theta\,\delta\cK_\theta$. We may
+discard any commutator $[q(P/c),\cK_\theta]$ in this trace.
+For $x=p/c$, $y=q/c$, $d=x-y$, direct expansion gives, modulo these
+commutators,
+\begin{align}
+ \delta\cK_\theta^{(1)}(p,q)&\equiv\frac{x+y}{c},\\
+ \delta\cK_\theta^{(2)}(p,q)&\equiv
+ \frac{2}{3c}\left(x^2+xy+y^2-\frac{C}{2s}(x-y)\right).
+\end{align}
+For verification write $K=\phi_\theta(p-q)$ and $K'=dK-2s/c$.
+The exact variations are $q_r(y)K'+t_r(y)K$ with
+\begin{align*}
+ q_1&=-y/s+C/(2s^2), & t_1&=1/(2s),\\
+ q_2&=-y^2/s+Cy/s^2-C^2/(2s^3), & t_2&=y/s-C/(2s^2).
+\end{align*}
+For an antiderivative $Q_r$ of $q_r$, use
+$q_r(y)d=Q_r(x)-Q_r(y)+t_r(y)d^2-q_r''d^3/6$
+and $(1+d^2)K=2(C+sd)/c$, discarding also any constant times $dK$.
+Taking the trace reverses the two kernel indices, fixing the sign
+of $M_{01}-M_{10}$. Multiplication by $-c^r h\cG$ proves
+\eqref{eq:y1}--\eqref{eq:y2} for matrices and hence for compact support.
+
+For the last assertion, the kernels $R_\theta-I$ have the continuous
+extensions $r_\theta(p,q)=\phi_\theta(p-q)+
+(\cK_\theta R_\theta\cK_\theta)(p,q)$. They are uniformly bounded
+near $\theta=0$ along a weakly converging sequence with a nonsingular
+limit. Indeed the Fredholm-minor series has the same locally uniform
+Hadamard majorant, with one extra row and column, and the determinants
+stay bounded away from zero. These kernels converge on compact sets
+by equicontinuity and weak convergence. Tightness with the second
+moment now suffices in every $M_{ab}$ used above, and a removable
+division by $s$ preserves convergence on a smaller disk.
+This also applies to the empirical measures of \cref{sec:continuum}
+when their second moments converge. For faster decay the uncut integral
+follows by the same column estimate as in \cref{sec:continuum}, adding
+the polynomial weight. This completes the proof of \cref{thm:marked}.

@@ -1,0 +1,117 @@
+\section{The finite-dimensional identity}\label{sec:finite}
+We first prove an identity with independent diagonal entries. This
+also keeps the continuum argument separate from the algebra.
+Set $x_i=p_i/c$ and
+\begin{equation}\label{eq:kernelB}
+ B_\theta(x,y)=\frac{\cos\theta+(x-y)\sin\theta}{1+(x-y)^2},
+ \quad B_\theta=[B_\theta(x_i,x_j)]_{i,j=1}^m,\quad
+ F(S)=\prod_{\substack{i<j\\ i,j\in S}}\frac{x_j-x_i}{1+(x_j-x_i)^2}.
+\end{equation}
+For $S=\{s_1<\cdots<s_k\}$ let $M[S]$ mean that column $s_j$ of
+$M$ is replaced, in place, by $(x_i^{j-1})_i$. Use the convention
+$F(\varnothing)=1$ and $\det(\varnothing)=1$.
+\begin{lemma}[Column replacement]\label{lem:finite}
+For $X=1-\cos\theta$ and arbitrary diagonal $D$,
+\begin{equation}\label{eq:finite}
+ \det(D-B_\theta)=\sum_{S\subseteq[m]} X^{|S|}F(S)\,
+                       \det\!\big((D-B_0)[S]\big).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Extract on both sides the coefficient of $\prod_{i\notin I}D_{ii}$.
+It is a principal minor on $I$ and only $S\subseteq I$ contribute.
+Removing $(-1)^{|I|}$, it suffices, for any number of nodes, to prove
+\begin{equation}\label{eq:bare}
+ \det B_\theta=\sum_{S}(-X)^{|S|} F(S)\det(B_0[S]).
+\end{equation}
+We work first at distinct generic nodes. Introduce
+\[
+ L_\sigma(d)=\frac{1}{1+\ii\sigma d},\qquad
+ B_\theta(x,y)=\sum_{\sigma=\pm1}\frac{e^{\ii\sigma\theta}}2 L_\sigma(x-y),
+ \qquad w(d)=\frac{d^2}{1+d^2}.
+\]
+Expand every unreplaced column independently. Divide both sides of
+\eqref{eq:bare} by $W=\prod_{i<j}w(x_i-x_j)$.
+The two sides become sums over labels $\sigma_i$ with the \emph{same}
+pair factors,
+\begin{equation}\label{eq:colors}
+ Z_m(a)=\sum_{\sigma_i\in\{+1,-1,0\}}
+      \prod_i a_{\sigma_i}\prod_{i<j}H_{\sigma_i\sigma_j}(x_i-x_j).
+\end{equation}
+The weights $(a_+,a_-,a_0)$ are respectively
+$(e^{\ii\theta}/2,e^{-\ii\theta}/2,0)$ and $(1/2,1/2,-X)$.
+Here a zero label denotes a replaced column. The pair factors are
+\begin{equation}\label{eq:H}
+ H_{\sigma\sigma}=1,\qquad
+ H_{\sigma,-\sigma}(d)=1+\frac{2}{d(d+\ii\sigma)},\qquad
+ H_{\sigma 0}(d)=\frac{d-\ii\sigma}{d},\qquad H_{ab}(d)=H_{ba}(-d)
+\end{equation}
+for $\sigma=\pm1$ in the middle two formulas and $H_{00}=1$.
+
+\smallskip
+\noindent\emph{Verification of the pair factors.}
+Permute rows and columns together to put $T=S^c$ before $S$,
+preserving the order within both sets. Put $y_i=x_i+\ii\sigma_i$ for $i\in T$.
+The Cauchy--Vandermonde formula for columns
+$(\ii\sigma_i)^{-1}/(x-y_i)$ and $1,x,\ldots,x^{|S|-1}$ gives
+\begin{equation}\label{eq:mixed}
+ \det M_{\sigma,S}=\Delta(x_S)
+ \prod_{\substack{i<j\\i,j\in T}}
+ \frac{d_{ij}\,[d_{ij}+\ii(\sigma_i-\sigma_j)]}
+      {(d_{ij}+\ii\sigma_i)(d_{ij}-\ii\sigma_j)}
+ \prod_{i\in T,\,s\in S}\frac{x_i-x_s}{x_i-x_s+\ii\sigma_i},
+\end{equation}
+where $d_{ij}=x_i-x_j$ and
+$\Delta(x_S)=\prod_{i<j\in S}(x_j-x_i)$.
+For a direct check, multiply each row by $P(x)=\prod_{i\in T}(x-y_i)$
+at that row. The first $|T|$ polynomials have degrees at most $|T|-1$.
+The remaining ones are monic of successive degrees starting at $|T|$.
+Thus the ratio of this determinant to the ordinary Vandermonde
+depends only on the first $|T|$ polynomials. Evaluate it on their first
+$|T|$ nodes by the square Cauchy determinant and undo the row factors.
+This yields \eqref{eq:mixed}, including the signs.
+Multiplication by $F(S)$ converts $\Delta(x_S)$ to
+$\prod_{i<j\in S}w(d_{ij})$. Dividing all pairs by $w$ now gives \eqref{eq:H}.
+
+\smallskip
+\noindent\emph{Why the sums agree.}
+In fact $Z_m$ depends on the three weights only through
+$A=a_++a_-+a_0$ and $B=a_+a_-$. Prove this by induction, starting
+with $Z_0=1$ and $Z_1=A$. As a rational function of $x_1$, each
+term has at most simple poles at $x_1=x_j,x_j\pm\ii$ for generic
+other nodes. The poles at coincidences cancel by exchange symmetry
+of the sum. At $x_1=x_2-\ii$ only $(\sigma_1,\sigma_2)=(+,-)$ contributes.
+For any third label $b$, put $y=x_2-x_j$. Direct substitution gives
+\begin{equation}\label{eq:fusion}
+ H_{+b}(y-\ii)H_{-b}(y)
+      =\frac{(y-2\ii)(y+\ii)}{(y-\ii)y}\qquad(b=+,-,0).
+\end{equation}
+Consequently the residue is
+$2\ii B\, Z_{m-2}(x_3,\ldots,x_m)\prod_{j=3}^m
+ [(y_j-2\ii)(y_j+\ii)/((y_j-\ii)y_j)]$ with $y_j=x_2-x_j$.
+The other shifted pole follows by exchanging $1,2$, and all remaining
+ones by permutation. At infinity $Z_m\to A Z_{m-1}$. Hence two
+weight triples with identical $A,B$ give rational functions with
+the same residues and limit, so their difference vanishes. The triples
+above share $A=\cos\theta$ and $B=1/4$. This proves \eqref{eq:bare}
+and then \eqref{eq:finite}. Continuity extends the latter to repeated real nodes.
+\end{proof}
+
+\paragraph{Restoring units.}
+Let $\phi_\theta(d)=\cos\theta\,\phi(d)+\sin\theta\,\psi(d)$,
+$G_\theta=D-[\phi_\theta(p_i-p_j)]$, with $D$ any diagonal matrix
+in these units. Let $G_0[S;p]$ use the powers of $p$ instead of $x$.
+Set $F_c(S)=\prod_{i<j\in S}(p_j-p_i)/((p_j-p_i)^2+c^2)$.
+The powers $c^{k(k-1)/2}$ from $F(S)$ cancel those from changing
+the polynomial columns. The missing $k$ kernel prefactors supply
+$(2/c)^k$. We obtain
+\begin{equation}\label{eq:physical}
+ \boxed{\displaystyle \det G_\theta
+   =\sum_{S\subseteq[m]}u^{|S|} F_c(S)\,\det G_0[S;p].}
+\end{equation}
+This is polynomial even if $G_0$ is singular. For $D_{ii}=L+\sum_j
+\phi(p_i-p_j)$ at distinct real Bethe rapidities on a ring, $G_0$
+is the Gaudin matrix. Comparing with the finite-volume sum in
+\cite[Eq.~(5.6)]{Poz} and \cite[Eqs.~(106)--(110)]{HP} gives the
+whole finite-volume generating polynomial as $\det G_\theta/\det G_0$.
+In this application the diagonal $D$ is \emph{held fixed} under the twist.

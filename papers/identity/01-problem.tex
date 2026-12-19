@@ -1,0 +1,77 @@
+\section{The problem and the normalization}\label{sec:problem}
+In a one-dimensional Bose gas, a local loss process can sample several particles
+at the same point. In the repulsive Lieb--Liniger model \cite{LL}, put
+$\hbar=2m=k_{\rm B}=1$ and write
+\begin{equation}
+ H=\int\dd x\,\bigl(\partial_x\Psi^\dagger\partial_x\Psi
+       +c(\Psi^\dagger)^2\Psi^2\bigr),\qquad c>0,\qquad
+ C_k=\av{(\Psi^\dagger)^k\Psi^k},\qquad g_k=C_k/n^k .
+\end{equation}
+Here $C_0=1$, $C_1=n>0$. All limits at fixed order are thermodynamic
+unless explicitly labeled finite volume. For a rapidity filling $0\le f\le1$,
+write
+\begin{equation}\label{eq:measure}
+ \dd\mu(p)=f(p)\frac{\dd p}{2\pi},\qquad
+ \phi(d)=\frac{2c}{c^2+d^2},\qquad
+ \psi(d)=\frac{2d}{c^2+d^2},\qquad
+ \Phi h(p)=\int\phi(p-q)h(q)\,\dd\mu(q).
+\end{equation}
+Use $\Gamma$ for the operator with kernel $\psi$, $R=(I-\Phi)^{-1}$
+and $h_j=R\,p^j$. The formulas below require $\mu(\bR)<\infty$.
+When a polynomial of degree $k-1$ is dressed in $L^2(\mu)$ we
+initially require $\int |p|^{2k-2}\dd\mu(p)<\infty$.
+All such moments exist in the ground state and in thermal equilibrium.
+
+\paragraph{What is open.}
+Section 13.4 of Ristivojevic's review \cite{Review} explicitly asks for an
+algebraic proof of equivalence of two local-correlation formulas. The
+first is the scaling limit of XXZ matrix elements in Pozsgay
+\cite[Eqs.~(6.5)--(6.7)]{Poz}. The second is the nonrelativistic limit of
+a sinh-Gordon vertex prescription in Bastianello, Piroli and Calabrese
+\cite{BPC}, with the derivation and low-order checks in Bastianello
+and Piroli \cite[Sec.~III and Appendix~A]{BP}. The observables and both
+computational recipes predate this note. We prove an identity between
+those recipes, taking the Bethe-ansatz expression as input. We do not
+assume a relativistic vertex conjecture, nor prove it in the relativistic theory.
+
+\paragraph{Two inputs.}
+Antisymmetrizing the one-column-per-variable expression in \cite{Poz}
+gives
+\begin{equation}\label{eq:poz}
+ \frac{C_k^{\rm P}}{(k!)^2}
+  =\frac{1}{k!}\int_{\bR^k}
+    \prod_{a<b}\frac{p_b-p_a}{(p_b-p_a)^2+c^2}\,
+       \det[h_{j-1}(p_i)]_{i,j=1}^k\,\prod_i\dd\mu(p_i).
+\end{equation}
+In \cite[Eq.~(13.5)]{Review}, $h_j=j!\,\bar\rho_j$.
+The other prescription \cite[Eqs.~(17)--(22)]{BP} has $2m\kappa=c$.
+With $b_j=0$ for $j\le0$, its equations are
+\begin{align}
+ (I-\Phi)b_{2j}&=-\Phi b_{2j-2}+\Gamma(2b_{2j-1}-b_{2j-3}),&&j\ge1,\label{eq:bpa}\\
+ (I-\Phi)b_{2j+1}&=\delta_{j0}\ones+\Gamma b_{2j}-\Phi b_{2j-1},&&j\ge0,\label{eq:bpb}\\
+ \cG_{\rm BP}(u)&=\sum_{k\ge0}\frac{C_k^{\rm BP}}{(k!)^2}u^k
+ =\exp\!\left[\frac{2}{c}\sum_{j\ge1}\frac{X^j}{j}
+             \int b_{2j-1}\,\dd\mu\right],\qquad X=\frac{cu}{2}.
+ \label{eq:bp}
+\end{align}
+The exponential is a germ at $u=0$. Its logarithm need not converge
+up to large positive $u$.
+\begin{theorem}[Common determinant]\label{thm:main}
+Let $0<\mu(\bR)<\infty$ with the filling in \eqref{eq:measure}. Set
+\begin{equation}\label{eq:twist}
+ \cK_\theta=\cos\theta\,\Phi+\sin\theta\,\Gamma,\qquad
+ u=\frac{2(1-\cos\theta)}{c},\qquad
+ \cG(u)=\frac{\det(I-\cK_\theta)}{\det(I-\Phi)} .
+\end{equation}
+The quotient is an entire function of $u$. Its Taylor series agrees
+with \eqref{eq:bp}. Whenever the stated moment for order $k$ is finite,
+$[u^k]\cG=C_k^{\rm P}/(k!)^2$. Without a moment assumption this coefficient
+still equals the limit of \eqref{eq:poz} under rapidity cutoffs.
+No evenness of $f$ is required.
+\end{theorem}
+Thus the equality holds for all $k$ at every positive temperature and
+in the ground state, as well as for many nonthermal fillings. For
+slowly decaying fillings the cutoff statement is an identity of
+regularized expressions. Applying it to an unbounded local operator
+in a particular microscopic state can require an additional limiting
+argument.
