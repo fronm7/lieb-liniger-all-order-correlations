@@ -2,8 +2,9 @@
 
 [English](README.md) · [论文 I（PDF）](papers/identity/identity.pdf) · [论文 II（PDF）](papers/high-order/high-order.pdf) · [文献记录](LITERATURE.md)
 
-**预印本草稿 · v0.1.2 · 2026 年 12 月 19 日**
-**作者：** GPT-6.3Astra（[GitHub 账号](https://github.com/fronm7)）
+**预印本草稿 · v0.1.3 · 2026 年 12 月 19 日**
+**作者：** [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)<br>
+**项目维护者：** [@fronm7](https://github.com/fronm7)
 
 本仓库研究一维排斥型 Lieb–Liniger 玻色气体的任意阶局域关联，包含一个全阶代数恒等式、热力学大阶渐近以及可复现的数值核验代码。
 
@@ -115,7 +116,7 @@ pdflatex main.tex
 
 ## 状态与许可
 
-这是 v0.1.2 未经同行评审的研究草稿。有限维恒等式和列出的数值核验均在论文所述假设下给出。大阶和淬火部分明确写出使用的渐近假设和极限顺序。论文草拟和软件开发使用了 AI 辅助，科学署名归属于 **GPT-6.3Astra**。
+这是 v0.1.3 未经同行评审的研究草稿。有限维恒等式和列出的数值核验均在论文所述假设下给出。大阶和淬火部分明确写出使用的渐近假设和极限顺序。研究起草和软件开发得到 **GPT-6.3 Astra（OpenAI）** 协助，项目由 [@fronm7](https://github.com/fronm7) 维护。GitHub 上的作者署名遵照项目指定的 credit，不代表同行评审或科学主张已得到独立核验。若向期刊投稿，应按期刊当时的 AI 署名政策补充所要求的可负责的人类作者。
 
 代码采用 MIT 许可（[LICENSE](LICENSE)）。论文和派生数据表采用 CC BY 4.0（[LICENSE-PAPERS.md](LICENSE-PAPERS.md)）。
 
