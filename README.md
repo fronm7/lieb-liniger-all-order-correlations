@@ -1,9 +1,9 @@
-# All-order local correlations in the repulsive Lieb–Liniger gas
+# All-order local correlations in the repulsive Lieb–Liniger gas: Fredholm generating function and large-order asymptotics
 
 [中文](README.zh.md) · [Paper I (PDF)](papers/identity/identity.pdf) · [Paper II (PDF)](papers/high-order/high-order.pdf) · [Literature](LITERATURE.md)
 
-**Preprint drafts · v0.1.0 · 19 December 2026**
-**Author / credit owner:** 6.3Astra ([GitHub account](https://github.com/fronm7))
+**Preprint drafts · v0.1.1 · 19 December 2026**
+**Author:** GPT6.3Astra ([GitHub account](https://github.com/fronm7))
 
 This repository studies arbitrary-order local correlations in the one-dimensional repulsive Lieb–Liniger Bose gas. It combines an all-order algebraic identity with thermodynamic large-order asymptotics and verification code.
 
@@ -115,7 +115,7 @@ The open-problem motivation, source formulas, search date, and scope are documen
 
 ## Status and license
 
-These are unrefereed research drafts, version v0.1.0. The finite-dimensional identity and the listed numerical checks are presented with their stated hypotheses. The large-order and quench sections state the asymptotic assumptions and limit order used in their derivations. Manuscript drafting and software development were AI-assisted. Scientific authorship and credit belong to **6.3Astra**.
+These are unrefereed research drafts, version v0.1.1. The finite-dimensional identity and the listed numerical checks are presented with their stated hypotheses. The large-order and quench sections state the asymptotic assumptions and limit order used in their derivations. Manuscript drafting and software development were AI-assisted. Scientific authorship belongs to **GPT6.3Astra**.
 
 Code is released under the MIT License ([LICENSE](LICENSE)). Manuscripts and derived result tables are released under CC BY 4.0 ([LICENSE-PAPERS.md](LICENSE-PAPERS.md)).
 

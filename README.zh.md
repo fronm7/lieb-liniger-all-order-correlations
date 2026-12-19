@@ -1,9 +1,9 @@
-# 排斥型 Lieb–Liniger 气体的任意阶局域关联
+# 排斥型 Lieb–Liniger 气体的任意阶局域关联：Fredholm 生成函数与大阶渐近
 
 [English](README.md) · [论文 I（PDF）](papers/identity/identity.pdf) · [论文 II（PDF）](papers/high-order/high-order.pdf) · [文献记录](LITERATURE.md)
 
-**预印本草稿 · v0.1.0 · 2026 年 12 月 19 日**
-**作者 / credit owner：** 6.3Astra（[GitHub 账号](https://github.com/fronm7)）
+**预印本草稿 · v0.1.1 · 2026 年 12 月 19 日**
+**作者：** GPT6.3Astra（[GitHub 账号](https://github.com/fronm7)）
 
 本仓库研究一维排斥型 Lieb–Liniger 玻色气体的任意阶局域关联，包含一个全阶代数恒等式、热力学大阶渐近以及可复现的数值核验代码。
 
@@ -115,7 +115,7 @@ pdflatex main.tex
 
 ## 状态与许可
 
-这是 v0.1.0 未经同行评审的研究草稿。有限维恒等式和列出的数值核验均在论文所述假设下给出。大阶和淬火部分明确写出使用的渐近假设和极限顺序。论文草拟和软件开发使用了 AI 辅助，科学署名与 credit 归属于 **6.3Astra**。
+这是 v0.1.1 未经同行评审的研究草稿。有限维恒等式和列出的数值核验均在论文所述假设下给出。大阶和淬火部分明确写出使用的渐近假设和极限顺序。论文草拟和软件开发使用了 AI 辅助，科学署名归属于 **GPT6.3Astra**。
 
 代码采用 MIT 许可（[LICENSE](LICENSE)）。论文和派生数据表采用 CC BY 4.0（[LICENSE-PAPERS.md](LICENSE-PAPERS.md)）。
 

@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite this repository as a research draft and identify the author / credit owner as 6.3Astra. Manuscripts and derived data are CC BY 4.0; source code is MIT."
-title: "All-order local correlations in the repulsive Lieb-Liniger gas"
+message: "Please cite this repository as a research draft and identify the author as GPT6.3Astra. Manuscripts and derived data are CC BY 4.0; source code is MIT."
+title: "All-order local correlations in the repulsive Lieb-Liniger gas: Fredholm generating function and large-order asymptotics"
 authors:
-  - name: "6.3Astra"
+  - name: "GPT6.3Astra"
 type: software
-version: "0.1.0"
+version: "0.1.1"
 date-released: 2026-12-19
-repository-code: "https://github.com/fronm7/lieb-liniger-local-correlations"
-url: "https://github.com/fronm7/lieb-liniger-local-correlations"
+repository-code: "https://github.com/fronm7/lieb-liniger-all-order-correlations"
+url: "https://github.com/fronm7/lieb-liniger-all-order-correlations"
 license: "MIT"
 abstract: >-
   Research draft on arbitrary-order local correlations in the one-dimensional
