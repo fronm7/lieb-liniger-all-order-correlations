@@ -45,20 +45,23 @@ $$
 
 证明分为四步。
 
-1. 用列替换行列式、Cauchy–Vandermonde 恒等式和留数归纳证明有限维恒等式。
-2. 取 Fredholm 极限，恢复 Pozsgay 多重积分。
-3. 扭曲核满足快度乘法算符 $P$ 的对易子关系。
+**1. 有限维恒等式。** 用列替换行列式、Cauchy–Vandermonde 恒等式和留数归纳证明。
 
-   $$
-   c\,\partial_\theta K_\theta=[P,K_\theta]-2\sin\theta\,|1\rangle\langle1|
-   $$
+**2. Fredholm 极限。** 取 Fredholm 极限，恢复 Pozsgay 多重积分。
 
-   对数行列式求导时，对易子项在迹下消失，留下秩一预解式配对。
+**3. 扭曲核的迹恒等式。** 扭曲核满足快度乘法算符 $P$ 的对易子关系。
 
-   $$
-   \frac{d}{du}\log\mathcal G(u)=\langle 1,(I-K_\theta)^{-1}1\rangle_{L^2(d\mu)}
-   $$
-4. 将预解式按 $\sin\theta$ 的奇偶幂展开，得到 Bastianello–Piroli 递推。
+$$
+c\,\partial_\theta K_\theta=[P,K_\theta]-2\sin\theta\,|1\rangle\langle1|
+$$
+
+其中 $P$ 是快度乘法算符。对数行列式求导时，对易子项在迹下消失，留下秩一预解式配对：
+
+$$
+\frac{d}{du}\log\mathcal G(u)=\langle 1,(I-K_\theta)^{-1}1\rangle_{L^2(d\mu)}
+$$
+
+**4. 预解式展开。** 将预解式按 $\sin\theta$ 的奇偶幂展开，得到 Bastianello–Piroli 递推。
 
 整个证明不要求 $f(p)=f(-p)$。矩条件和极限条件写在论文中。第 4 节以后利用共同行列式研究谱乘积、关联不等式、低温响应和弱耦合展开。
 

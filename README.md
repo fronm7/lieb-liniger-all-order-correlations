@@ -45,20 +45,23 @@ Two exact representations of local $k$-body correlations were known. Pozsgay obt
 
 The proof has four steps.
 
-1. A finite column-replacement determinant is reduced by Cauchy–Vandermonde algebra and a residue induction.
-2. The finite identity is passed to Fredholm determinants and recovers Pozsgay’s multiple integral.
-3. The twisted kernel obeys the rapidity-commutator relation.
+**1. Finite-dimensional identity.** A column-replacement determinant is reduced by Cauchy–Vandermonde algebra and a residue induction.
 
-   $$
-   c\,\partial_\theta K_\theta=[P,K_\theta]-2\sin\theta\,|1\rangle\langle1|
-   $$
+**2. Fredholm limit.** The finite identity is passed to Fredholm determinants and recovers Pozsgay’s multiple integral.
 
-   Here $P$ multiplies by rapidity. The commutator disappears under the trace, leaving the rank-one resolvent pairing.
+**3. Twisted-kernel trace identity.** The twisted kernel obeys the rapidity-commutator relation.
 
-   $$
-   \frac{d}{du}\log\mathcal G(u)=\langle 1,(I-K_\theta)^{-1}1\rangle_{L^2(d\mu)}
-   $$
-4. Expanding the resolvent into even and odd powers of $\sin\theta$ gives exactly the Bastianello–Piroli recursion.
+$$
+c\,\partial_\theta K_\theta=[P,K_\theta]-2\sin\theta\,|1\rangle\langle1|
+$$
+
+Here $P$ multiplies by rapidity. The commutator disappears under the trace, leaving the rank-one resolvent pairing.
+
+$$
+\frac{d}{du}\log\mathcal G(u)=\langle 1,(I-K_\theta)^{-1}1\rangle_{L^2(d\mu)}
+$$
+
+**4. Resolvent expansion.** Expanding the resolvent into even and odd powers of $\sin\theta$ gives exactly the Bastianello–Piroli recursion.
 
 No evenness assumption on $f$ is used. The moment and limiting conditions are stated in the paper. Sections 4 onward use the common determinant to derive spectral products, contact inequalities, low-temperature response, and weak-coupling expansions.
 
