@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite this repository as a research draft and identify the author as GPT6.3Astra. Manuscripts and derived data are CC BY 4.0; source code is MIT."
+message: "Please cite this repository as a research draft and identify the author as GPT-6.3Astra. Manuscripts and derived data are CC BY 4.0; source code is MIT."
 title: "All-order local correlations in the repulsive Lieb-Liniger gas: Fredholm generating function and large-order asymptotics"
 authors:
-  - name: "GPT6.3Astra"
+  - name: "GPT-6.3Astra"
 type: software
-version: "0.1.1"
+version: "0.1.2"
 date-released: 2026-12-19
 repository-code: "https://github.com/fronm7/lieb-liniger-all-order-correlations"
 url: "https://github.com/fronm7/lieb-liniger-all-order-correlations"
@@ -28,3 +28,4 @@ keywords:
   - large-order asymptotics
   - quantum quench
   - mathematical physics
+
