@@ -10,6 +10,8 @@
   <link rel="canonical" href="https://fronm7.github.io/lieb-liniger-all-order-correlations/">
   <link rel="sitemap" type="application/xml" href="sitemap.xml">
   <link rel="stylesheet" href="styles.css">
+  <script>window.MathJax = {tex: {inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']]}, options: {skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']}};</script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
   <title>All-order Lieb-Liniger correlations | Fredholm determinant</title>
 </head>
 <body>
@@ -35,8 +37,8 @@
     <section class="lead" aria-labelledby="central-result">
       <article class="panel">
         <h2 id="central-result">Central result</h2>
-        <p>For a repulsive Lieb-Liniger gas with rapidity filling <code>0 ≤ f(p) ≤ 1</code> and finite measure <code>dμ(p) = f(p) dp/(2π)</code>, define the symmetric and antisymmetric kernels <code>Φ</code> and <code>Γ</code>, and set <code>K<sub>θ</sub> = cos(θ) Φ + sin(θ) Γ</code>.</p>
-        <span class="equation">G(u) = det(I − K<sub>θ</sub>) / det(I − Φ), &nbsp; u = 2(1 − cos θ)/c</span>
+        <p>For a repulsive Lieb-Liniger gas with rapidity filling \(0 \leq f(p) \leq 1\) and finite measure \(\mathrm{d}\mu(p)=\frac{f(p)}{2\pi}\,\mathrm{d}p\), define the symmetric and antisymmetric kernels \(\Phi\) and \(\Gamma\), and set \(K_\theta=\cos\theta\,\Phi+\sin\theta\,\Gamma\).</p>
+        <div class="equation">\[\begin{aligned} \mathcal{G}(u) &amp;= \frac{\det(I-K_\theta)}{\det(I-\Phi)}, \\ u &amp;= \frac{2(1-\cos\theta)}{c}. \end{aligned}\]</div>
         <p>Under the hypotheses stated in Paper I, the Taylor coefficients of this determinant agree order by order with Pozsgay's XXZ-scaling multiple-integral formula and the Bastianello-Piroli sinh-Gordon recursion. The result establishes an identity between the two prescriptions.</p>
         <p class="note">The paper states the moment assumptions, cutoff interpretation, and limiting steps explicitly. The construction does not assume an even filling function.</p>
       </article>
@@ -56,19 +58,19 @@
           <span class="tag">Paper I · proof</span>
           <h3>Local correlations of the repulsive Lieb-Liniger gas from a single determinant</h3>
           <p>A finite column-replacement determinant is proved using Cauchy-Vandermonde algebra and residue induction. A Fredholm limit gives the integral representation. A rank-one commutator identity then yields the recursion.</p>
-          <p>The coefficient identity is <code>[u<sup>k</sup>]G(u) = C<sub>k</sub>/(k!)²</code> when the stated order-<code>k</code> moment is finite.</p>
+          <p>The coefficient identity is \([u^k]\mathcal{G}(u)=\frac{C_k}{(k!)^2}\) when the stated order-\(k\) moment is finite.</p>
           <p><a href="paper-i.html">Paper I overview</a> · <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/releases/download/v0.1.3/identity.pdf">Download PDF</a></p>
         </article>
         <article class="card">
           <span class="tag">Paper I · consequences</span>
           <h3>Spectrum, contact bounds, and thermal response</h3>
           <p>The determinant's positive-operator factorization yields a trace-class product and a positive spectral representation. The draft derives contact inequalities, a low-temperature response formula, a finite-size counterpart, and weak-coupling estimates under its stated assumptions.</p>
-          <p>One reported bound is <code>g<sub>k</sub> ≤ k!(g<sub>2</sub>/2)<sup>k−1</sup></code> for <code>k ≥ 2</code>.</p>
+          <p>One reported bound is \(g_k \leq k!\left(\frac{g_2}{2}\right)^{k-1}\) for \(k \geq 2\).</p>
         </article>
         <article class="card">
           <span class="tag">Paper II · asymptotic extension</span>
           <h3>High-order coincidences in the repulsive Lieb-Liniger gas</h3>
-          <p>Taking the thermodynamic limit first, the companion draft studies <code>k → ∞</code>. It reports ground-state <code>k²</code> scaling, fixed-temperature <code>k<sup>5/3</sup></code> scaling for Gaussian rapidity tails, and a temperature-order crossover.</p>
+          <p>Taking the thermodynamic limit first, the companion draft studies \(k\to\infty\). It reports ground-state \(k^2\) scaling, fixed-temperature \(k^{5/3}\) scaling for Gaussian rapidity tails, and a temperature-order crossover.</p>
           <p>It also treats algebraic tails and an interaction-quench extension, with hypotheses and limit order stated in the paper.</p>
           <p><a href="paper-ii.html">Paper II overview</a> · <a href="https://github.com/fronm7/lieb-liniger-all-order-correlations/releases/download/v0.1.3/high-order.pdf">Download PDF</a></p>
         </article>
