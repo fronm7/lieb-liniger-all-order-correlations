@@ -123,6 +123,8 @@ pdflatex main.tex
 
 The open-problem motivation, source formulas, search date, and scope are documented in [LITERATURE.md](LITERATURE.md). Machine-readable citation metadata are in [CITATION.cff](CITATION.cff).
 
+A [companion study of the low-temperature free energy](https://github.com/fronm7/lieb-liniger-free-energy) asks how Bethe backflow between particle–hole pairs contributes to the T⁴ term in the same gas. It addresses §13.3 of Ristivojevic’s review.
+
 ## Status and license
 
 These are unrefereed research drafts, version v0.1.3. The finite-dimensional identity and the listed numerical checks are presented with their stated hypotheses. The large-order and quench sections state the asymptotic assumptions and limit order used in their derivations. Research drafting and software development were assisted by **GPT-6.3 Astra (OpenAI)**. The project is maintained by [@fronm7](https://github.com/fronm7). This GitHub author attribution follows the project's requested credit. It does not represent peer review or independent verification of the scientific claims. Before submitting to a journal, check its current AI-authorship policy and identify any required accountable human author.

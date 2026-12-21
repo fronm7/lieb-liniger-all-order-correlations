@@ -123,6 +123,8 @@ pdflatex main.tex
 
 开放问题背景、原始公式、检索日期和范围写在 [LITERATURE.md](LITERATURE.md)。机器可读引用信息见 [CITATION.cff](CITATION.cff)。
 
+[低温自由能的配套研究](https://github.com/fronm7/lieb-liniger-free-energy/blob/main/README.zh.md)讨论 Ristivojevic 综述第 13.3 节提出的另一个问题，考察 Bethe 回流引起的粒子–空穴对之间的相互作用如何改变自由能的 T⁴ 项。
+
 ## 状态与许可
 
 这是 v0.1.3 未经同行评审的研究草稿。有限维恒等式和列出的数值核验均在论文所述假设下给出。大阶和淬火部分明确写出使用的渐近假设和极限顺序。研究起草和软件开发得到 **GPT-6.3 Astra（OpenAI）** 协助，项目由 [@fronm7](https://github.com/fronm7) 维护。GitHub 上的作者署名遵照项目指定的 credit，不代表同行评审或科学主张已得到独立核验。若向期刊投稿，应按期刊当时的 AI 署名政策补充所要求的可负责的人类作者。
